@@ -10,7 +10,7 @@ When starting a new notebook, the following workflow is recommended
      - Select people you’d like to review it
      - Post it in slack and ask for feedback
 4. Contribute to someone’s draft PR
-     - Checkout the notebook-name branch you want to review or contribute to using git fetch and then git checkout --track origin/notebook-name
+     - Checkout the notebook-name branch you want to review or contribute to using git fetch and then `git checkout --track origin/notebook-name`
      - Commit and push any changes you make, which will become part of the open draft PR
 5. Once you’re ready to merge, change from draft PR to full PR and either merge, or ask a reviewer to do a final check before merging.
 6. Delete the branch (or keep it around if you/others intend to do more work on this notebook!)
