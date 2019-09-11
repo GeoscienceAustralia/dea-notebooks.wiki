@@ -1,3 +1,6 @@
+## Guide to contributing new notebooks through Git
+https://github.com/GeoscienceAustralia/dea-notebooks/wiki/DEA-notebooks-refresh:-contributing-new-notebooks-through-git
+
 ## Stage 1
 
 ### Frequently_Used_Code
