@@ -7,7 +7,7 @@ https://github.com/GeoscienceAustralia/dea-notebooks/wiki/DEA-notebooks-refresh:
 Short, simple, reproducible examples of code required to perform simple but commonly used tasks. End goal is a ‘recipe book’ of useful code that users can copy-paste into their analyses.
 
 * Simple best-practice DC load with explanation of all important dc.load arguments - Imam/Kirill
-* Load_clearlandsat - Robbi (#350)
+* Load_clearlandsat - Robbi ([#350](https://github.com/GeoscienceAustralia/dea-notebooks/pull/350))
 * Applying fmask cloud mask (flag definitions/cloud masking, possible buffering) - Imam
 * Calculating band indices (e.g. NDWI, NDVI) - Ness/Bex?
 * Generating a geomedian - Chad
