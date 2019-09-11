@@ -33,6 +33,7 @@ Short, simple, reproducible examples of code required to perform simple but comm
 * Writing to netcdf - Bex?
 
 # Stage 2
+(when a selection of `Frequently_used_code` notebooks are ready)
 
 ## DEA_Datasets
 Reference or tutorial style notebooks aimed at introducing DEA’s datasets, and how to load/access/analyse them. Where possible, aimed at the beginner level.
