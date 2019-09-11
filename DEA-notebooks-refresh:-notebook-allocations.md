@@ -40,8 +40,8 @@ Reference or tutorial style notebooks aimed at introducing DEA’s datasets, and
 * Landsat 5/7/8 (Collection Upgrade) - RBT
 * Sentinel 2 - Claire K
 * Annual geomedians - Dale/Cate/Sean?
-* WOFS - Belle/Bex
-* Fractional Cover - Fang
+* WOFS - Belle/Bex?
+* Fractional Cover - Fang?
 * ITEM - RBT
 * HLTC - RBT
 * NIDEM - RBT
