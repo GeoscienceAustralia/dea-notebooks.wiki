@@ -19,18 +19,18 @@ Short, simple, reproducible examples of code required to perform simple but comm
 * Parallelised processing with Dask - Kirill
 * Virtual products - Imam
 * Vectorising/rastering - Claire K
-* Tasseled Cap (e.g. exceedance) - Bex?
+* Tasseled Cap (e.g. calculating exceedance) - Bex?
 * Reading/writing shapefiles - Ness
 * Matching/concatenating datasets - Caitlin/Leo
 * Image segmentation - Chad
-* Conditional reclassification
-* Wofs bitmask- Belle
-* CRS/map projections
-* Interpolation/resampling 
-* Spatial joins/merges
+* Using the Wofs bitmask- Belle?
 * Extracting contours - RBT
 * Regression on geospatial data - RBT
 * Writing to netcdf - Bex?
+* Conditional reclassification
+* CRS/map projections
+* Interpolation/resampling 
+* Spatial joins/merges
 
 ## Stage 2 (when a selection of `Frequently_used_code` notebooks are ready)
 
