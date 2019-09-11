@@ -1,5 +1,7 @@
 ## Guide to contributing DEA-notebooks refresh notebooks through Git
-https://github.com/GeoscienceAustralia/dea-notebooks/wiki/DEA-notebooks-refresh:-contributing-new-notebooks-through-git
+* `develop` branch to add notebooks to: https://github.com/GeoscienceAustralia/dea-notebooks/tree/develop
+* Template notebook: https://github.com/GeoscienceAustralia/dea-notebooks/blob/develop/DEA_notebooks_template.ipynb
+* https://github.com/GeoscienceAustralia/dea-notebooks/wiki/DEA-notebooks-refresh:-contributing-new-notebooks-through-git
 
 ## Stage 1
 
