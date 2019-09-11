@@ -1,6 +1,6 @@
-# Stage 1
+## Stage 1
 
-## Frequently_Used_Code
+### Frequently_Used_Code
 Short, simple, reproducible examples of code required to perform simple but commonly used tasks. End goal is a ‘recipe book’ of useful code that users can copy-paste into their analyses.
 
 * Simple best-practice DC load with explanation of all important dc.load arguments - Imam/Kirill
@@ -32,10 +32,9 @@ Short, simple, reproducible examples of code required to perform simple but comm
 * Regression on geospatial data - RBT
 * Writing to netcdf - Bex?
 
-# Stage 2
-(when a selection of `Frequently_used_code` notebooks are ready)
+## Stage 2 (when a selection of `Frequently_used_code` notebooks are ready)
 
-## DEA_Datasets
+### DEA_Datasets
 Reference or tutorial style notebooks aimed at introducing DEA’s datasets, and how to load/access/analyse them. Where possible, aimed at the beginner level.
 
 * Landsat 5/7/8 (Collection Upgrade) - RBT
