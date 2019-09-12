@@ -4,7 +4,7 @@ When starting a new notebook, the following workflow is recommended
 1. Checkout a new branch for your notebook using `git checkout -b notebook-notebookname develop`
      - Including `develop` means that you’ll checkout the right directory structure
      - Replace `notebookname` with a simple unique name for the notebook you’re working on. The `notebook-` preface will help people find branches where we’re making new notebooks for the overhaul
-2. Do your work, regularly committing to the `notebook-name` branch
+2. Do your work, regularly committing to the `notebook-notebookname` branch
 3. When you’re ready for feedback, raise a draft PR
      - Make sure you set it to merge from `notebook-notebookname` to `develop` (rather than `master`)
      - Select people you’d like to review it
