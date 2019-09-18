@@ -19,8 +19,7 @@
   * Finish testing notebooks, including FrontierSI notebooks for NCI compliance
   * Move meeting to 10:30am on Thursday
 
-The Google sheets page is here (If people find it super annoying, we can easily move everything except the notebooks stocktake to a Doc instead)
-https://docs.google.com/spreadsheets/d/1p9jq-FNJx9X1ovX7W7JdViBpk1lTvy1pkI_yDWJMmEY/edit#gid=0 
+The Google sheets page is here https://docs.google.com/spreadsheets/d/1p9jq-FNJx9X1ovX7W7JdViBpk1lTvy1pkI_yDWJMmEY/edit#gid=0 
 
 
 ## Notes from Erin Telfer regarding ANU
@@ -85,6 +84,56 @@ Notes from today’s meeting:
 * PEP8 linter on Sandbox? https://github.com/mlshapiro/jupyterlab-flake8
 
 * Possible action: all to list key simple steps that they regularly use. E.g. load data, concatenate, apply a mask, subset data, groupby, different aspects of plotting. Idea would be to potentially make something like a gallery page (http://xarray.pydata.org/en/stable/auto_gallery/index.html)
+
+## Minutes: 29/08/2019
+
+This was a really productive meeting. Thank you to everyone involved!
+We made great progress agreeing on a directory structure and template with good discussion about our docs materials.
+
+* Directory structure
+    * Proceed with suggestion # 2
+    * There is value in interlinking notebooks within the repository. Live links are likely to become unwieldy to maintain. The tags used in the current repo, or something akin to this, may be the best way to achieve interlinking while minimising maintenance.
+    * The ‘Scaling up’ section: uncertainty as to whether this should sit in a folder on its own, merge into one or more of the earlier folders or sit outside of the notebook environment in the docs. Continue this discussion in the future including approaching Kirrill for incorporation of some of his dask notebooks.
+    * To reproduce the ordering achieved by the existing numerical structure in the current repo, Claire K nominated an alphabetical nomenclature to suit the new structure as follows:
+        * Beginners Guide to the DEA
+        * DEA datasets
+        * Frequently used code snippets
+        * More complicated examples
+        * Scripts
+        * Supplementary data
+    * Brainstormed a list of commonly used analysis techniques for inclusion in the new directory structure (See list below under Suggestion #2).
+    * Commonly used analysis techniques could be showcased in a docs gallery page that would serve dual purpose of demonstrating techniques and linking between notebooks that use the technique
+* Notebook template
+    * Git refresher would be useful 
+    * The nominated template was accepted. Once published on github, can be supplemented as required.
+    * Explore versioning options for notebooks that are cross compatible with the sandbox and NCI. Published notebooks to include versioning control in the form of either:
+        * dea environment
+        * Dea version
+        * Module list
+    * Base of notebooks to include technical details such as versioning, licence etc
+    * Caitlin has found a PEP8 resource suitable for use with Jupyter labs that might be suitable for use on both the NCI and sandbox. If found suitable, Santosh can add this to the DEA modules.
+* GitHub
+    * Be mindful that the new development branch is destined to become the new master so all content pushed to the branch should be ‘master-ready’ and reviews should be thorough to reflect this
+    * We should draft and add a checklist to the git review process. This would replace (or complement) the need to include one in the notebook template.
+* Read the docs
+    * Caitlin keen to ensure that all docs updates operate smoothly with the notebooks updates
+    * Imam keen to split the digitalearthau repository. The Dev guide contains material that is better suited to dev.dea.ga.gov.au
+    * There are currently two versions of the DEA docs: in the digitalearthau repo and at docs.dea.ga.gov.au. Consensus to migrate to a single dea docs environment at docs.dea.ga.gov.au
+* Actions
+    * Caitlin to update the github dev branch with the new directory structure 
+    * Claire K to lock down the branch.
+    * Robbi to publish the template on the git dev branch
+    * Draft a checklist to add to the git review process
+    * Caitlin to talk to Damien to propose a revised docs structure
+    * All to test the PEP8 linter for use in Jupyter Labs on NCI and sandbox
+
+* Next week
+    * Latest version of notebook and pull request templates
+    * Python autoformatters installed on Sandbox: autopep8/black/YAPF
+    * Discuss transitioning default VDI notebook environment from tree to Labs
+    * Identify notebooks to prioritise for refresh
+    * Start to allocate tasks for the notebook refresh
+
 
 
 
