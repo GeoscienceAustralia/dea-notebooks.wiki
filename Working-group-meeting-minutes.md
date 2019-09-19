@@ -134,6 +134,37 @@ We made great progress agreeing on a directory structure and template with good 
     * Identify notebooks to prioritise for refresh
     * Start to allocate tasks for the notebook refresh
 
+## Minutes: 05/09/2019
+
+* Notebooks
+    * New directory structure reflected in Github development branch
+    * Ensure that only compatible notebooks are cloned from the repository to the sandbox. (Tags that denote NCI and sanbox compatibility can possibly help to achieve this)
+    * Include a tag noting whether the notebook is collection 2 or 3 compliant
+* Pull-request template
+    * Imam helped to setup a pull request template to advise authors and reviewers during pull request process.
+    * Add an action item to the template to check for consistent formatting and compliance against pep8.
+* Style
+    * The current linter formats on both NCI and sandbox
+    * The associated formatters are varying in how strictly they format
+    * Decision: notebooks must be minimum pep8 compliant. It is acceptable to use any of the pep8 based formatters currently available.
+* Read the docs
+    * Thanks Damian for transitioning us to our own repository: dea-docs. Git workflow should be the same as for dea-notebooks
+    * Caitlin has begun re-writing the Jupyter guide
+    * Decision: Jupyter Labs to become the default opening environment on NCI and sandbox. This will ensure that the user guide instructions and imagery that is pulled from the notebooks is consistent for users on either the NCI or sandbox platforms.
+* Refresh
+    * Begin refresh process by building the Frequently-used-code section/cookbook. Later on, more complicated case studies can be developed using snippets from this section.
+    * Snippets are to be developed using a ‘lite’ version of the current template. Introductory material from template still required but only minimally. Licensing, contact details etc to remain at end of notebook.
+    * To do: explore gallery options. What format does sphinx require to publish galleries from git?
+    * Goal: draft the Frequently-used-code snippets during sprint 2
+    * Responsibility assigned to snippets (see list below)
+    * Snippets should be drafted using a default product for consistency where possible (possibly surface reflectance)
+* Actions
+    * Give further consideration to tags structure. Update current list of tags (including topics such as nci or sandbox compliance, collection compatibility etc)
+    * Update pull request template with pep8 compliance and format consistency
+    * Explore gallery options for Frequently-used-code snippets
+    * Draft Frequently-used-code snippets over next fortnight
+    * Find authors for unassigned topics in Frequently-used-code
+
 
 
 
