@@ -50,7 +50,7 @@ Notes from today’s meeting:
 ## Agenda: 29/08/2019
 
 * Settle on a directory structure
-* Notebook Template https://github.com/GeoscienceAustralia/dea-notebooks/blob/robbibt/DEA-notebooks_template.ipynb
+* Notebook Template https://github.com/GeoscienceAustralia/dea-notebooks/blob/develop/DEA_notebooks_template.ipynb
     * Anything missing?
     * Standard code snippets	
     * Where? In the same notebook or somewhere else?
