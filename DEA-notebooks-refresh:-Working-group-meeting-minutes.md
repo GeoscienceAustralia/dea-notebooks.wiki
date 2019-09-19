@@ -21,21 +21,6 @@
 
 The Google sheets page is here https://docs.google.com/spreadsheets/d/1p9jq-FNJx9X1ovX7W7JdViBpk1lTvy1pkI_yDWJMmEY/edit#gid=0 
 
-
-## Notes from Erin Telfer regarding ANU
-
-I just met with Pablo from ANU about the DEA/NCI training.
-
-I showed Pablo the DEA-repo (which the group within ANU were already aware of) and the FrontierSI portal and then I told him about the sandbox/cloud cube. A couple of notes:
-
-1) They are in the process of planning a two day training course where they teach VDI/NCI access, basic python/Jupyter/matplotlib, DEA API basics, how to use DEA data, and then case studies. They plan to have material ready towards the end of September. There are still some details that we are working out around students and the timing of when the first training sessions will be held.
-
-2) ANU are pretty happy to work at standardising material so that the three resources (DEA-repo, FrontierSI , and ANU) are similar. I showed Pablo some of the notebooks and he is happy to base his material on our workflows, and then update stuff at a later point once we have updated/standardised.
-
-3) They are happy to record a training session and then put it on Youtube. Pablo did say that they would like to run a couple of sessions to polish the material before they record it, so they are expecting this to occur later within the year.
-
-4) We discussed linking our websites together so that users can access information about using DEA on NCI or sandbox platforms. Pablo is happy to mention the sandbox and link to the portal from within the github/read the docs page and for Frontier to link to their github/read the docs page. He's also happy to discuss ways that we can work together to make accessing the DEA more efficient. (edited)
-
 ## Minutes: 22/08/2019
 
 Today’s meeting revealed some important resources that should be used as part of the notebooks refresh process as well as identifying a number of key issues that require further discussion in the coming weeks.
