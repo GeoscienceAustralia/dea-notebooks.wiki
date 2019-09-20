@@ -34,6 +34,8 @@ Short, simple, reproducible examples of code required to perform simple but comm
 #### Unclaimed
 * Writing to netcdf - Bex?
 * Applying Wofs bitmask- Belle?
+* Loading netcdfs into xarray
+* Loading geotiffs into xarray
 * Conditional reclassification
 * CRS/map projections
 * Interpolation/resampling 
