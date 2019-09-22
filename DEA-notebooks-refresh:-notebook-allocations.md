@@ -8,6 +8,8 @@
 ## Frequently_used_code
 Short, simple, reproducible examples of code required to perform simple but commonly used tasks. End goal is a ‘recipe book’ of useful code that users can copy-paste into their analyses.
 
+Feel free to add any extra notebooks/ideas to this list!
+
 * Simple best-practice DC load with explanation of all important dc.load arguments - Imam/Kirill
 * ~~load_ard - Robbi~~ ([#350](https://github.com/GeoscienceAustralia/dea-notebooks/pull/350))
 * Applying fmask cloud mask (flag definitions/cloud masking, possible buffering) - Imam
