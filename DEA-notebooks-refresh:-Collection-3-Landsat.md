@@ -31,3 +31,16 @@ data = dc.load(product = 'ga_ls5t_ard_3',
 
 print(data)
 ```
+```
+<xarray.Dataset>
+Dimensions:     (time: 3, x: 137, y: 159)
+Coordinates:
+  * time        (time) datetime64[ns] 1989-01-13T23:50:33.098754 ... 1989-01-29T23:50:25.082071
+  * y           (y) float64 -3.575e+06 -3.575e+06 ... -3.579e+06 -3.579e+06
+  * x           (x) float64 9.5e+05 9.5e+05 9.5e+05 ... 9.54e+05 9.54e+05
+Data variables:
+    nbart_blue  (time, y, x) int16 1257 1242 1273 1288 ... 1322 1306 1273 1290
+    fmask       (time, y, x) uint8 5 5 5 5 5 5 5 5 5 5 5 ... 5 5 5 5 5 5 5 5 5 5
+Attributes:
+    crs:      EPSG:3577
+```
