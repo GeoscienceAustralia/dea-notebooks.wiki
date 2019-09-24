@@ -33,10 +33,10 @@ Feel free to add any extra notebooks/ideas to this list!
 * Image segmentation - Chad
 * Extracting contours - RBT
 * Regression on geospatial data - RBT
+* Applying Wofs bitmask- Belle
 
 #### Unclaimed
 * Writing to netcdf - Bex?
-* Applying Wofs bitmask- Belle?
 * Loading netcdfs into xarray
 * Loading geotiffs into xarray
 * Conditional reclassification
@@ -50,9 +50,9 @@ Reference or tutorial style notebooks aimed at introducing DEA’s datasets, and
 * Landsat 5/7/8 (Collection Upgrade) - RBT
 * Sentinel 2 - Claire K
 * ITEM/HLTC/NIDEM - RBT
+* Fractional Cover - Fang
+* WOFS - Belle
 
 #### Unclaimed
 * Annual geomedians - Dale/Cate/Sean?
-* WOFS - Belle/Bex/Cate/Ben?
-* Fractional Cover - Fang?
 * S2 temporal cloudmask - Peter T/Imam? (might need to wait until data is ready)
