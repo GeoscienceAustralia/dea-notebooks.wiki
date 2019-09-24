@@ -41,8 +41,10 @@ Feel free to add any extra notebooks/ideas to this list!
 * Loading netcdfs into xarray
 * Conditional reclassification
 * CRS/map projections
-* Interpolation/resampling 
+* Interpolation/spatial resampling 
 * Spatial joins/merges
+* Connecting via a custom config (in notebook cell)
+* Applying a hillshade - Alex L?
 
 ## DEA_datasets
 Reference or tutorial style notebooks aimed at introducing DEA’s datasets, and how to load/access/analyse them. Where possible, aimed at the beginner level.
