@@ -1,11 +1,12 @@
 ## Helpful info
+* Link to [DEA Sandbox](https://app.sandbox.dea.ga.gov.au/)
 * [Guide to using Git on the Sandbox](https://github.com/GeoscienceAustralia/dea-notebooks/wiki/Guide-to-using-Git-on-the-DEA-Sandbox)
 * [Guide to contributing DEA-notebooks refresh notebooks through Git](https://github.com/GeoscienceAustralia/dea-notebooks/wiki/DEA-notebooks-refresh:-contributing-new-notebooks-through-git)
 * [Guide to loading Collection 3 Landsat](https://github.com/GeoscienceAustralia/dea-notebooks/wiki/DEA-notebooks-refresh:-Collection-3-Landsat)
-* [`develop` branch to add notebooks to](https://github.com/GeoscienceAustralia/dea-notebooks/tree/develop)
 * [Template notebook](https://github.com/GeoscienceAustralia/dea-notebooks/blob/develop/DEA_notebooks_template.ipynb)
+* [`develop` branch to add notebooks to](https://github.com/GeoscienceAustralia/dea-notebooks/tree/develop)
 * If you find any datasets or packages missing from the NCI or DEA Sandbox, [record them here](https://github.com/GeoscienceAustralia/dea-notebooks/issues/344)
-* Link to [DEA Sandbox](https://app.sandbox.dea.ga.gov.au/)
+
 
 ## Frequently_used_code
 Short, simple, reproducible examples of code required to perform simple but commonly used tasks. End goal is a ‘recipe book’ of useful code that users can copy-paste into their analyses.
