@@ -12,7 +12,7 @@ Short, simple, reproducible examples of code required to perform simple but comm
 Feel free to add any extra notebooks/ideas to this list!
 
 * Simple best-practice DC load with explanation of all important dc.load arguments - Imam/Kirill
-* ~~load_ard - Robbi~~ ([#350](https://github.com/GeoscienceAustralia/dea-notebooks/pull/350))
+* ~~load_ard - RBT~~ ([#350](https://github.com/GeoscienceAustralia/dea-notebooks/pull/350))
 * Applying fmask cloud mask (flag definitions/cloud masking, possible buffering) - Imam
 * Calculating band indices (both manually e.g. `(ds.red - ds.blue)` and using `calculate_indices`) - Ness/Bex
 * Generating a geomedian - Chad
@@ -21,7 +21,7 @@ Feel free to add any extra notebooks/ideas to this list!
 * Making animations - RBT
 * Pixel drill - Claire K
 * Polygon drill/masking xarray with a polygon - Claire K/Bex
-* Working with time / summarising with groupby - RBT
+* Working with time / summarising with groupby - RBT (#366)
 * Integrating external data (e.g. tide/river guage) - RBT
 * Lazy loading with Dask - Kirill
 * Parallelised processing with Dask - Kirill
