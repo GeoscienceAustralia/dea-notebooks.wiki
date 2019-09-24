@@ -34,11 +34,11 @@ Feel free to add any extra notebooks/ideas to this list!
 * Extracting contours - RBT
 * Regression on geospatial data - RBT
 * Applying Wofs bitmask- Belle
+* Loading geotiffs into xarray - Cate
 
 #### Unclaimed
 * Writing to netcdf - Bex?
 * Loading netcdfs into xarray
-* Loading geotiffs into xarray
 * Conditional reclassification
 * CRS/map projections
 * Interpolation/resampling 
