@@ -40,7 +40,7 @@ Feel free to add any extra notebooks/ideas to this list!
 * Lazy loading with Dask - Kirill?
 * Random forest classification (simple example)
 * Loading netcdfs into xarray
-* CRS/map projections
+* CRS/map projections/things to do with geobox
 * Interpolation/spatial resampling 
 * Spatial joins/merges
 * Connecting via a custom config (in notebook cell)
