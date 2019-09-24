@@ -5,7 +5,7 @@
 3. Get set up with [Git on the DEA Sandbox](https://github.com/GeoscienceAustralia/dea-notebooks/wiki/Guide-to-using-Git-on-the-DEA-Sandbox)
 4. Create a new temporary branch for your work based on the `develop` branch; see [Guide to contributing DEA notebook refresh notebooks through git](https://github.com/GeoscienceAustralia/dea-notebooks/wiki/DEA-notebooks-refresh:-contributing-new-notebooks-through-git)
 5. Copy and rename the [DEA Notebooks template notebook](https://github.com/GeoscienceAustralia/dea-notebooks/blob/develop/DEA_notebooks_template.ipynb), and use this to write up your notebook
-6. If you're using Landsat for the notebook, use [Collection Upgrade/Collection 3 Landsat](https://github.com/GeoscienceAustralia/dea-notebooks/wiki/DEA-notebooks-refresh:-Collection-3-Landsat)
+6. If you're using Landsat for the notebook, use [Collection 3 Landsat](https://github.com/GeoscienceAustralia/dea-notebooks/wiki/DEA-notebooks-refresh:-Collection-3-Landsat) data so notebooks are compatible with the Collection Upgrade
 
 ### Other
 * [Working group minutes and agendas](https://github.com/GeoscienceAustralia/dea-notebooks/wiki/DEA-notebooks-refresh:-Working-group-meeting-minutes)
