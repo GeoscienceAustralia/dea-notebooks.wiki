@@ -21,7 +21,7 @@ Feel free to add any extra notebooks/ideas to this list!
 * Making animations - RBT
 * Pixel drill - Claire K
 * Polygon drill/masking xarray with a polygon - Claire K/Bex
-* Working with time / summarising with groupby - RBT (#366)
+* Working with time / summarising with groupby - RBT [(#366)](https://github.com/GeoscienceAustralia/dea-notebooks/pull/366)
 * Integrating external data (e.g. tide/river guage) - RBT
 * Lazy loading with Dask - Kirill
 * Parallelised processing with Dask - Kirill
