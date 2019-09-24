@@ -34,12 +34,12 @@ Feel free to add any extra notebooks/ideas to this list!
 * Regression on geospatial data - RBT
 * Applying Wofs bitmask- Belle
 * Loading geotiffs into xarray - Cate
+* Loading netcdfs into xarray - Cate
 
 #### Unclaimed
 * Writing to netcdf - Bex?
 * Lazy loading with Dask - Kirill?
 * Random forest classification (simple example)
-* Loading netcdfs into xarray
 * CRS/map projections/things to do with geobox
 * Interpolation/spatial resampling in xarray
 * Spatial joins/merges using geopandas
