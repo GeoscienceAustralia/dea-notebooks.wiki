@@ -38,8 +38,8 @@ Feel free to add any extra notebooks/ideas to this list!
 #### Unclaimed
 * Writing to netcdf - Bex?
 * Lazy loading with Dask - Kirill?
+* Random forest classification (simple example)
 * Loading netcdfs into xarray
-* Conditional reclassification
 * CRS/map projections
 * Interpolation/spatial resampling 
 * Spatial joins/merges
