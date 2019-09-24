@@ -1,6 +1,6 @@
 ## DEA-notebooks refresh
 ### Getting started guide
-1. Have a look at the [`develop` branch on DEA notebooks](https://github.com/GeoscienceAustralia/dea-notebooks/tree/develop); we'll be adding notebooks to the `DEA_datasets`, `Frequently_used_code` and `Real_world_examples` directories
+1. Have a look at the [`develop` branch on DEA notebooks](https://github.com/GeoscienceAustralia/dea-notebooks/tree/develop); we'll be mainly adding notebooks to the `DEA_datasets`, `Frequently_used_code` and `Real_world_examples` directories
 2. Check the [Notebook allocations](https://github.com/GeoscienceAustralia/dea-notebooks/wiki/DEA-notebooks-refresh:-notebook-allocations) page to find a notebook to work on (or think up a new one)
 3. Get set up with [Git on the DEA Sandbox](https://github.com/GeoscienceAustralia/dea-notebooks/wiki/Guide-to-using-Git-on-the-DEA-Sandbox)
 4. Create a new temporary branch for your work based on the `develop` branch; see [Guide to contributing DEA notebook refresh notebooks through git](https://github.com/GeoscienceAustralia/dea-notebooks/wiki/DEA-notebooks-refresh:-contributing-new-notebooks-through-git)
