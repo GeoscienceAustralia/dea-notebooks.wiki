@@ -41,8 +41,8 @@ Feel free to add any extra notebooks/ideas to this list!
 * Random forest classification (simple example)
 * Loading netcdfs into xarray
 * CRS/map projections/things to do with geobox
-* Interpolation/spatial resampling 
-* Spatial joins/merges
+* Interpolation/spatial resampling in xarray
+* Spatial joins/merges using geopandas
 * Connecting via a custom config (in notebook cell)
 * Applying a hillshade - Alex L?
 
