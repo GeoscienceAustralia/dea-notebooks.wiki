@@ -44,7 +44,7 @@ Feel free to add any extra notebooks/ideas to this list!
 * Interpolation/spatial resampling in xarray
 * Spatial joins/merges using geopandas
 * Connecting via a custom config (in notebook cell)
-* Applying a hillshade - Alex L?
+* Plotting and hillshading DEM data - Abhijeet K?
 
 ## DEA_datasets
 Reference or tutorial style notebooks aimed at introducing DEA’s datasets, and how to load/access/analyse them. Where possible, aimed at the beginner level.
