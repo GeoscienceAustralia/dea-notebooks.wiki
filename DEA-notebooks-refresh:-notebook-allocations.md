@@ -12,10 +12,20 @@
 
 These notebooks will cover the basics from:
 
-* using Jupyter labs/notebooks - Claire P
-* basic Python - Claire P
-* accessing DEA - Claire P
-* running a simple DEA query - Claire P
+* Getting started on NCI
+* Getting started on DEA sandbox - Caitlin
+* Introduction to Jupyter notebooks - Claire P
+* Introduction to Open Data Cube
+  * ODC structure
+  * Key commands
+   * Listing available products/measurements
+   * Loading data
+* Basic analysis
+  * Retrieve and visualise data
+* Other training materials
+  *ANU
+  *FrontierSI
+  *NCI
 
 ## Frequently_used_code
 Short, simple, reproducible examples of code required to perform simple but commonly used tasks. End goal is a ‘recipe book’ of useful code that users can copy-paste into their analyses.
@@ -79,3 +89,12 @@ These notebooks should:
 * Be based around a specific scientific/management/business goal/problem, and with a useful end product/output (e.g. framed around a use case/narrative)
 
 * Present more complex workflows often involving multiple analysis steps and/or multiple datasets (ideally using techniques available in `Frequently_used_code` notebooks)
+
+* Agriculture - Caitlin
+* Coastal erosion monitoring  - Caitlin
+* Intertidal elevation modelling  - Caitlin
+* Shipping lanes  - Caitlin
+* Water classification with SAR  - Caitlin
+* Change detection with hypothesis testing - Caitlin
+* Chlorophyll detection with NDCI - Caitlin
+
