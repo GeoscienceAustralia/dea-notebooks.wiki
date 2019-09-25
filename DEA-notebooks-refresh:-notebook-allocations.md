@@ -17,15 +17,13 @@ These notebooks will cover the basics from:
 * Introduction to Jupyter notebooks - Claire P
 * Introduction to Open Data Cube
   * ODC structure
-  * Key commands
-   * Listing available products/measurements
-   * Loading data
+  * Key commands (incl listing available products/measurements and loading data)
 * Basic analysis
   * Retrieve and visualise data
 * Other training materials
-  *ANU
-  *FrontierSI
-  *NCI
+  * ANU
+  * FrontierSI
+  * NCI
 
 ## Frequently_used_code
 Short, simple, reproducible examples of code required to perform simple but commonly used tasks. End goal is a ‘recipe book’ of useful code that users can copy-paste into their analyses.
