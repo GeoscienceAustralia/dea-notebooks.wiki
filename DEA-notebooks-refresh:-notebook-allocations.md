@@ -96,3 +96,7 @@ These notebooks should:
 * Change detection with hypothesis testing - Caitlin
 * Chlorophyll detection with NDCI - Caitlin
 
+## Scripts
+Scripts to support common tasks for dea-notebooks users.
+
+* Classification tools - Richard & Sean
