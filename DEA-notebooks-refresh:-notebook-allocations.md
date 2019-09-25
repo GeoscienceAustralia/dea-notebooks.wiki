@@ -35,12 +35,12 @@ Feel free to add any extra notebooks/ideas to this list!
 * Applying fmask cloud mask (flag definitions/cloud masking, possible buffering) - Imam
 * Calculating band indices (both manually e.g. `(ds.red - ds.blue)` and using `calculate_indices`) - Ness/Bex
 * Generating a geomedian - Chad
-* Writing to geotiff - Chad
+* ~~~Writing to geotiff - Chad~~ ([#371](https://github.com/GeoscienceAustralia/dea-notebooks/pull/371))
 * Plotting rgb - Claire K
 * Making animations - RBT
 * Pixel drill - Claire K
 * Polygon drill/masking xarray with a polygon - Claire K/Bex
-* Working with time / summarising with groupby - RBT [(#366)](https://github.com/GeoscienceAustralia/dea-notebooks/pull/366)
+* ~~Working with time / summarising with groupby - RBT~~ [(#366)](https://github.com/GeoscienceAustralia/dea-notebooks/pull/366)
 * Integrating external data (e.g. tide/river guage) - RBT
 * Parallelised processing with Dask - Kirill
 * Virtual products - Imam
