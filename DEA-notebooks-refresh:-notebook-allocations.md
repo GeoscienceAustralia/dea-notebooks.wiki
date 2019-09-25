@@ -8,6 +8,14 @@
 * [Excel page of existing notebooks](https://docs.google.com/spreadsheets/d/1p9jq-FNJx9X1ovX7W7JdViBpk1lTvy1pkI_yDWJMmEY/edit#gid=0)
 * If you find any datasets or packages missing from the NCI or DEA Sandbox, [record them here](https://github.com/GeoscienceAustralia/dea-notebooks/issues/344)
 
+## Beginners Guide
+
+These notebooks will cover the basics from:
+
+* using Jupyter labs/notebooks - Claire P
+* basic Python - Claire P
+* accessing DEA - Claire P
+* running a simple DEA query - Claire P
 
 ## Frequently_used_code
 Short, simple, reproducible examples of code required to perform simple but commonly used tasks. End goal is a ‘recipe book’ of useful code that users can copy-paste into their analyses.
@@ -61,3 +69,13 @@ Reference or tutorial style notebooks aimed at introducing DEA’s datasets, and
 #### Unclaimed
 * Annual geomedians - Dale/Cate/Sean?
 * S2 temporal cloudmask - Peter T/Imam? (might need to wait until data is ready)
+
+## Real-world examples
+
+These notebooks feature demonstrations of how Digital Earth Australia can be used to address various problems.
+
+These notebooks should:
+
+* Be based around a specific scientific/management/business goal/problem, and with a useful end product/output (e.g. framed around a use case/narrative)
+
+* Present more complex workflows often involving multiple analysis steps and/or multiple datasets (ideally using techniques available in `Frequently_used_code` notebooks)
