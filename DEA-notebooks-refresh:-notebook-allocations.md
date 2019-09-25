@@ -5,6 +5,7 @@
 * [Guide to loading Collection 3 Landsat](https://github.com/GeoscienceAustralia/dea-notebooks/wiki/DEA-notebooks-refresh:-Collection-3-Landsat)
 * [Template notebook](https://github.com/GeoscienceAustralia/dea-notebooks/blob/develop/DEA_notebooks_template.ipynb)
 * [`develop` branch to add notebooks to](https://github.com/GeoscienceAustralia/dea-notebooks/tree/develop)
+* [Excel page of existing notebooks](https://docs.google.com/spreadsheets/d/1p9jq-FNJx9X1ovX7W7JdViBpk1lTvy1pkI_yDWJMmEY/edit#gid=0)
 * If you find any datasets or packages missing from the NCI or DEA Sandbox, [record them here](https://github.com/GeoscienceAustralia/dea-notebooks/issues/344)
 
 
