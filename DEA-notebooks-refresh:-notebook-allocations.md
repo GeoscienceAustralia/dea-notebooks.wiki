@@ -54,9 +54,9 @@ Feel free to add any extra notebooks/ideas to this list!
 * Applying Wofs bitmask- Belle
 * Loading geotiffs into xarray - Cate
 * Loading netcdfs into xarray - Cate
+* Writing to netcdf - Ben
 
 #### Unclaimed
-* Writing to netcdf - Ben
 * Lazy loading with Dask - Kirill?
 * Random forest classification (simple example)
 * CRS/map projections/things to do with geobox
