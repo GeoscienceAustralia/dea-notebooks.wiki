@@ -56,7 +56,7 @@ Feel free to add any extra notebooks/ideas to this list!
 * Loading netcdfs into xarray - Cate
 
 #### Unclaimed
-* Writing to netcdf - Bex?
+* Writing to netcdf - Ben
 * Lazy loading with Dask - Kirill?
 * Random forest classification (simple example)
 * CRS/map projections/things to do with geobox
