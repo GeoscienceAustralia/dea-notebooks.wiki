@@ -10,16 +10,24 @@
 
 ## Beginners Guide
 
-These notebooks will cover the basics from:
+The following notebooks will enable new users to get started with the DEA API:
 
 * Getting started on NCI
 * Getting started on DEA sandbox - Caitlin
 * Introduction to Jupyter notebooks - Claire P
 * Introduction to Open Data Cube
   * ODC structure
-  * Key commands (incl listing available products/measurements and loading data)
+  * Link to ODC repo's
+* Introduction to DEA
+  * Review sensors
+  * Discuss data formats e.g. CRS, band names etc
+  * xarray
+* Introduction to products
+* Introduction to measurements
+* Introduction to loading data/querying
+* Introduction to plotting
 * Basic analysis
-  * Retrieve and visualise data
+  * Retrieval, basic filtering and visualisation of data
 * Other training materials
   * ANU
   * FrontierSI
