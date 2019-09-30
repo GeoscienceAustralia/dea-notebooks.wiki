@@ -37,7 +37,7 @@ Review the parts of your notebook that load data, and add tags only for loaded d
 * `HLTC`
 
 ### DEA scripts
-Review the part of your notebook that imports functions from the Scripts directory.
+Review the part of your notebook that imports functions from the `Scripts` directory.
 Add tags for the script files you use.
 * `dea_plotting`
 * `dea_datahandling`
