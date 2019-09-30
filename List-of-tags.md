@@ -9,10 +9,11 @@ Please add any new tags here so others can use them.
 
 ## The Tags cell
 This appears at the bottom of the [DEA notebooks template](https://github.com/GeoscienceAustralia/dea-notebooks/blob/develop/DEA_notebooks_template.ipynb).
-Note that the raw cell isn't displayed by GitHub, but will appear when working in JupyterLab. 
+Note that the raw cell isn't displayed by GitHub, but will appear when working in JupyterLab.
+It will have the following form: 
 
 ```
-**Tags**: :index:`sandbox compatible`, :index:`case study`, :index:`dea_datahandling`, :index:`dea_bandindices`, :index:`dea_plotting`, :index:`Sentinel-2`, :index:`NDVI`, :index:`forestry`, :index:`image differencing`
+**Tags**: :index:`sandbox compatible`, :index:`dea_datahandling`, :index:`sentinel 2`, :index:`NDVI`
 ```
 
 ## Example tags
