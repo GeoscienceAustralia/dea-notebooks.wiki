@@ -66,6 +66,7 @@ Note that band indices (e.g. NDVI) and other acronyms should be capitalised wher
 * `cloud masking`
 * `dask`
 * `geomedian`
+* `GeoTIFF`
 * `intertidal`
 * `machine learning`
 * `NDVI`
