@@ -10,3 +10,4 @@
 
 ### Other
 * [Working group minutes and agendas](https://github.com/GeoscienceAustralia/dea-notebooks/wiki/DEA-notebooks-refresh:-Working-group-meeting-minutes)
+* [List of tags]
