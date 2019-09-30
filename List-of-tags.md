@@ -1,1 +1,45 @@
-Tags for notebooks
+In order for people to easily find notebooks of interest, the final cell in all notebooks should be the Tags cell. 
+This allows us to compile an index page where they can quickly open notebooks associated with a particular tag.
+
+For this to work well, tags need to be consistently formatted and kept to a minimum where possible.
+For tags, use all lower-case (unless the tag is an acronym), separate words with spaces (unless its the name of an imported module), and re-use existing tags.
+
+## The Tags cell
+
+```
+**Tags**: :index:`sandbox compatible`, :index:`case study`, :index:`dea_datahandling`, :index:`dea_bandindices`, :index:`dea_plotting`, :index:`Sentinel-2`, :index:`NDVI`, :index:`forestry`, :index:`image differencing`
+```
+
+## Example tags
+
+### Datasets
+Review the parts of your notebook that load data, and add tags only for loaded data.
+* `landsat 8`
+* `landsat 5`
+* `sentinel 2`
+* `WOfS`
+* `WOFLs`
+* `fractional cover`
+
+### DEA scripts
+Review the part of your notebook that imports functions from the Scripts directory.
+Add tags for the script files you use.
+* `dea_plotting`
+* `dea_datahandling`
+* `dea_bandindices`
+* `dea_coastaltools`
+* `dea_spatialtools`
+
+### Custom functions
+Review the part of your notebook that imports functions from the Scripts directory.
+Add tags for the custom functions you import.
+* `load_ard`
+* `rgb`
+* `display_map`
+* `calculate_indices`
+
+### Environments
+Review which environments (Sandbox and NCI) your notebook runs on.
+Add tags to indicate compatibility.
+* `sandbox compatible`
+* `NCI compatible`
