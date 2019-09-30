@@ -1,6 +1,7 @@
 ## Helpful info
 * Link to [DEA Sandbox](https://app.sandbox.dea.ga.gov.au/)
 * [Getting started guide (best place to start)](https://github.com/GeoscienceAustralia/dea-notebooks/wiki#getting-started-guide)
+* Other useful links
     * [Guide to using Git on the Sandbox](https://github.com/GeoscienceAustralia/dea-notebooks/wiki/Guide-to-using-Git-on-the-DEA-Sandbox)
     * [Guide to contributing DEA-notebooks refresh notebooks through Git](https://github.com/GeoscienceAustralia/dea-notebooks/wiki/DEA-notebooks-refresh:-contributing-new-notebooks-through-git)
     * [Guide to loading Collection 3 Landsat](https://github.com/GeoscienceAustralia/dea-notebooks/wiki/DEA-notebooks-refresh:-Collection-3-Landsat)
