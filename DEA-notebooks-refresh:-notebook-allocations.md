@@ -1,16 +1,18 @@
-## Helpful info
+## Getting started
 * Link to [DEA Sandbox](https://app.sandbox.dea.ga.gov.au/)
 * [Getting started guide (best place to start)](https://github.com/GeoscienceAustralia/dea-notebooks/wiki#getting-started-guide)
-* Other useful links
-    * [Guide to using Git on the Sandbox](https://github.com/GeoscienceAustralia/dea-notebooks/wiki/Guide-to-using-Git-on-the-DEA-Sandbox)
-    * [Guide to contributing DEA-notebooks refresh notebooks through Git](https://github.com/GeoscienceAustralia/dea-notebooks/wiki/DEA-notebooks-refresh:-contributing-new-notebooks-through-git)
-    * [Guide to loading Collection 3 Landsat](https://github.com/GeoscienceAustralia/dea-notebooks/wiki/DEA-notebooks-refresh:-Collection-3-Landsat)
-    * [Template notebook](https://github.com/GeoscienceAustralia/dea-notebooks/blob/develop/DEA_notebooks_template.ipynb)
-    * [`develop` branch to add notebooks to](https://github.com/GeoscienceAustralia/dea-notebooks/tree/develop)
-    * [Excel page of existing notebooks](https://docs.google.com/spreadsheets/d/1p9jq-FNJx9X1ovX7W7JdViBpk1lTvy1pkI_yDWJMmEY/edit#gid=0)
+
+### Other useful links
+* [Guide to using Git on the Sandbox](https://github.com/GeoscienceAustralia/dea-notebooks/wiki/Guide-to-using-Git-on-the-DEA-Sandbox)
+* [Guide to contributing DEA-notebooks refresh notebooks through Git](https://github.com/GeoscienceAustralia/dea-notebooks/wiki/DEA-notebooks-refresh:-contributing-new-notebooks-through-git)
+* [Guide to loading Collection 3 Landsat](https://github.com/GeoscienceAustralia/dea-notebooks/wiki/DEA-notebooks-refresh:-Collection-3-Landsat)
+* [Template notebook](https://github.com/GeoscienceAustralia/dea-notebooks/blob/develop/DEA_notebooks_template.ipynb)
+* [`develop` branch to add notebooks to](https://github.com/GeoscienceAustralia/dea-notebooks/tree/develop)
+* [Excel page of existing notebooks](https://docs.google.com/spreadsheets/d/1p9jq-FNJx9X1ovX7W7JdViBpk1lTvy1pkI_yDWJMmEY/edit#gid=0)
 * If you find any datasets or packages missing from the NCI or DEA Sandbox, [record them here](https://github.com/GeoscienceAustralia/dea-notebooks/issues/344)
 
-## Beginners Guide
+## Notebook categories
+### Beginners_guide
 
 The following notebooks will enable new users to get started with the DEA API:
 
@@ -35,7 +37,7 @@ The following notebooks will enable new users to get started with the DEA API:
   * FrontierSI
   * NCI
 
-## Frequently_used_code
+### Frequently_used_code
 Short, simple, reproducible examples of code required to perform simple but commonly used tasks. End goal is a ‘recipe book’ of useful code that users can copy-paste into their analyses.
 
 Feel free to add any extra notebooks/ideas to this list!
@@ -75,7 +77,7 @@ Feel free to add any extra notebooks/ideas to this list!
 * Connecting via a custom config (in notebook cell)
 * Plotting and hillshading DEM data - Abhijeet K?
 
-## DEA_datasets
+### DEA_datasets
 Reference or tutorial style notebooks aimed at introducing DEA’s datasets, and how to load/access/analyse them. Where possible, aimed at the beginner level.
 
 * Landsat 5/7/8 (Collection Upgrade) - RBT
@@ -88,7 +90,7 @@ Reference or tutorial style notebooks aimed at introducing DEA’s datasets, and
 * Annual geomedians - Dale/Cate/Sean?
 * S2 temporal cloudmask - Peter T/Imam? (might need to wait until data is ready)
 
-## Real-world examples
+### Real_world_examples
 
 These notebooks feature demonstrations of how Digital Earth Australia can be used to address various problems.
 
@@ -105,7 +107,7 @@ Notebooks:
 * Change detection with hypothesis testing - Caitlin
 * Chlorophyll detection with NDCI - Caitlin
 
-## Scripts
+### Scripts
 Scripts to support common tasks for dea-notebooks users.
 
 * Classification tools - Richard & Sean
