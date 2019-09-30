@@ -4,7 +4,12 @@ This allows us to compile an index page where they can quickly open notebooks as
 For this to work well, tags need to be consistently formatted and kept to a minimum where possible.
 For tags, use all lower-case (unless the tag is an acronym), separate words with spaces (unless its the name of an imported module), and re-use existing tags.
 
+During the rewrite, the examples below should be treated as the existing tags list.
+Please add any new tags here so others can use them.
+
 ## The Tags cell
+This appears at the bottom of the [DEA notebooks template](https://github.com/GeoscienceAustralia/dea-notebooks/blob/develop/DEA_notebooks_template.ipynb).
+Note that the raw cell isn't displayed by GitHub, but will appear when working in JupyterLab. 
 
 ```
 **Tags**: :index:`sandbox compatible`, :index:`case study`, :index:`dea_datahandling`, :index:`dea_bandindices`, :index:`dea_plotting`, :index:`Sentinel-2`, :index:`NDVI`, :index:`forestry`, :index:`image differencing`
@@ -43,3 +48,29 @@ Review which environments (Sandbox and NCI) your notebook runs on.
 Add tags to indicate compatibility.
 * `sandbox compatible`
 * `NCI compatible`
+
+### Purpose, functionality and analysis
+Review the key functionality and analysis in your notebook and write no more than five tags to capture its purpose.
+Tags should be one or two words.
+Think about what will be most helpful to others and read existing tags to make sure there's no duplication. 
+It's ok to create a new tag if you can't find an existing one that captures your notebook's purpose.
+Note that band indices should be capitalised.
+* `animation`
+* `beginner`
+* `change detection`
+* `cloud masking`
+* `dask`
+* `geomedian`
+* `intertidal`
+* `machine learning`
+* `NDVI`
+* `NetCDF`
+* `phenology`
+* `pixel quality`
+* `polygon drill`
+* `real world`
+* `regression`
+* `shapefile`
+* `statistics`
+* `time series`
+* `widgets`
