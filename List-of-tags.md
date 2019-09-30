@@ -59,7 +59,7 @@ Review the key functionality and analysis in your notebook and write no more tha
 Tags should be one or two words.
 Think about what will be most helpful to others and read existing tags to make sure there's no duplication. 
 It's ok to create a new tag if you can't find an existing one that captures your notebook's purpose.
-Note that band indices (e.g. NDVI) and other acronyms should be capitalised where appropriate.
+Note that band indices (e.g. `NDVI`) and other official acronyms (e.g. `WOfS`, `GeoTIFF`, `NetCDF`) should be capitalised where appropriate.
 * `animation`
 * `beginner`
 * `change detection`
