@@ -68,6 +68,7 @@ Note that band indices (e.g. `NDVI`) and other official acronyms (e.g. `WOfS`, `
 * `geomedian`
 * `GeoTIFF`
 * `intertidal`
+* `image compositing`
 * `machine learning`
 * `NDVI`
 * `NetCDF`
@@ -79,4 +80,6 @@ Note that band indices (e.g. `NDVI`) and other official acronyms (e.g. `WOfS`, `
 * `shapefile`
 * `statistics`
 * `time series`
+* `tide modelling`
 * `widgets`
+* `waterline extraction`
