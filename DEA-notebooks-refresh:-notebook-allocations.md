@@ -46,7 +46,7 @@ Feel free to add any extra notebooks/ideas to this list!
 * ~~load_ard - RBT~~ ([#350](https://github.com/GeoscienceAustralia/dea-notebooks/pull/350))
 * Applying fmask cloud mask (flag definitions/cloud masking, possible buffering) - Imam
 * Calculating band indices (both manually e.g. `(ds.red - ds.blue)` and using `calculate_indices`) - Ness/Bex
-* Generating a geomedian - Chad
+* ~~Generating a geomedian~~ - Chad
 * ~~Writing to geotiff - Chad~~ ([#371](https://github.com/GeoscienceAustralia/dea-notebooks/pull/371))
 * Plotting rgb - Claire K
 * Making animations - RBT
@@ -76,6 +76,7 @@ Feel free to add any extra notebooks/ideas to this list!
 * Spatial joins/merges using geopandas
 * Connecting via a custom config (in notebook cell)
 * Plotting and hillshading DEM data - Abhijeet K?
+* Image compositing using xarray methods
 
 ### DEA_datasets
 Reference or tutorial style notebooks aimed at introducing DEA’s datasets, and how to load/access/analyse them. Where possible, aimed at the beginner level.
