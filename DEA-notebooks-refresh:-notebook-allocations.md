@@ -100,12 +100,12 @@ These notebooks should:
 
 Notebooks:
 * Agriculture - Caitlin
-* Coastal erosion monitoring  - RBT
+* ~~Coastal erosion monitoring  - RBT~~
 * Intertidal elevation modelling  - RBT
 * Shipping lanes  - Caitlin
 * Water classification with SAR  - Caitlin
-* Change detection with hypothesis testing - Caitlin
-* Chlorophyll detection with NDCI - Caitlin
+* ~~Change detection with hypothesis testing - Caitlin~~
+* ~~Chlorophyll detection with NDCI - Caitlin~~
 
 ### Scripts
 Scripts to support common tasks for dea-notebooks users.
