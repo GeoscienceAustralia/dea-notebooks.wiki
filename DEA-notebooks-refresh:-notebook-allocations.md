@@ -60,7 +60,7 @@ Feel free to add any extra notebooks/ideas to this list!
 * Tasseled Cap (e.g. calculating exceedance) - Bex
 * Reading/writing shapefiles - Ness
 * Matching/concatenating datasets - Caitlin/Leo
-* Image segmentation - Chad
+* ~~Image segmentation~~ - Chad
 * Extracting contours - RBT
 * Regression on geospatial data - RBT
 * Applying Wofs bitmask- Belle
