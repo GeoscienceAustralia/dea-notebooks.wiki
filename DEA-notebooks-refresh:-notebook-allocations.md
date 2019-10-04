@@ -56,7 +56,7 @@ Feel free to add any extra notebooks/ideas to this list!
 * ~~Integrating external data (e.g. tide/river guage) - RBT~~ [(#373)](https://github.com/GeoscienceAustralia/dea-notebooks/pull/373)
 * Parallelised processing with Dask - Kirill
 * Virtual products - Imam
-* Vectorising/rastering - Claire K
+* ~~Vectorising/rastering - Chad~~
 * Tasseled Cap (e.g. calculating exceedance) - Bex
 * Reading/writing shapefiles - Ness
 * Matching/concatenating datasets - Caitlin/Leo
