@@ -59,8 +59,13 @@ To get your own copy of the repo:
     * You can update your branch by checking it out, then typing `git pull`
     * You should regularly do this for the `develop` branch
 * If you're planning to perform a PR, update the branch you want to merge to, and then merge it into your own branch to check for conflicts, for example:
-    * `git checkout develop`
-    * `git pull`
-    * `git checkout branch_to_work_on`
-    * `git merge develop`
-    * When the text message pops up to give the commit a name, it will be in the Vi editor. To accept the default message, hit `Esc` on your keyboard, followed by `:wq`
+
+    `git checkout develop`
+
+    `git pull`
+
+    `git checkout branch_to_work_on`
+
+    `git merge develop`
+
+* When the text message pops up to give the commit a name, it will be in the Vi editor. To accept the default message, hit `Esc` on your keyboard, followed by `:wq`
