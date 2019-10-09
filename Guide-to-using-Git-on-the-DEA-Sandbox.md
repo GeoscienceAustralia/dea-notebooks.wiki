@@ -16,7 +16,9 @@ To get your own copy of the repo:
 6. Checkout the `develop` branch to see the new notebooks structure by typing `git checkout --track origin/develop`
 
 ## Starting a new branch
-1. Start a new branch (using `develop` as the base) by typing `git checkout -b branch_to_work_on develop`
+1. Start a new branch (using `develop` as the base) by typing:
+
+ `git checkout -b branch_to_work_on develop`
 
 ## Working on an existing branch
 1. Checkout an exsiting branch by typing `git checkout --track origin/branch_to_work_on`
