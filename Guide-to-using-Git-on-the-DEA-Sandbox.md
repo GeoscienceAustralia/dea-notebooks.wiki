@@ -8,12 +8,18 @@ However, for development and review, you'll need your own copy of the dea-notebo
 
 To get your own copy of the repo:
 1. Open a terminal from the JupyterLab Launcher
-2. Make a new directory to work in by typing `mkdir dev`
+2. Make a new directory to work in by typing: `mkdir dev`
     * You should see the `dev` directory appear in the file structure
+
 3. Enter the new directory by typing `cd dev`
-4. Clone the notebooks repository by typing `git clone https://github.com/GeoscienceAustralia/dea-notebooks.git`
+4. Clone the notebooks repository by typing:
+
+ `git clone https://github.com/GeoscienceAustralia/dea-notebooks.git`
+
 5. Enter the notebooks directory by typing `cd dea-notebooks`
-6. Checkout the `develop` branch to see the new notebooks structure by typing `git checkout --track origin/develop`
+6. Checkout the `develop` branch to see the new notebooks structure by typing:
+
+ `git checkout --track origin/develop`
 
 ## Starting a new branch
 1. Start a new branch (using `develop` as the base) by typing:
@@ -21,16 +27,22 @@ To get your own copy of the repo:
  `git checkout -b branch_to_work_on develop`
 
 ## Working on an existing branch
-1. Checkout an exsiting branch by typing `git checkout --track origin/branch_to_work_on`
+1. Checkout an exsiting branch by typing:
+
+ `git checkout --track origin/branch_to_work_on`
 
 ## Committing changes and pushing to GitHub
 1. See which files you've changed by typing `git status`
 2. See the changes to notebooks by clicking the `git` extension button in the notebook
 3. Add the files you want to commit by typing `git add` followed by the filenames you want to add or `--all` to add everything
-4. Commit the files with a message by typing `git commit -m "Simple commit message"`
-    * Add additional comments by including more `-m ""` statements: `git commit -m "Descriptive title" -m "- Change 1" -m "- Change 2"`
+4. Commit the files with a message by typing:
+
+ `git commit -m "Simple commit message"`
+
 5. Push your changes by typing `git push`
-    * If this is the first push from this branch, you'll need to type `git push --set-upstream origin branch_to_work_on`
+    * If this is the first push from this branch, you'll need to type:
+
+ `git push --set-upstream origin branch_to_work_on`
 
 ## Staying up-to-date
 * You should regularly run `git fetch` to check if your branch is behind what's on GitHub
