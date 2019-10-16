@@ -153,4 +153,28 @@ We made great progress agreeing on a directory structure and template with good 
 
 
 
+•	Notebooks template
+o	Was this useful to have?
+o	Is there anything still missing from it?
+o	Anything that was annoying or overly prescriptive
+
+•	Directory structure
+o	Do we feel the current directory structure is sufficient for the notebooks we’ve made?
+
+•	DEA Notebooks hackathon
+o	Was this useful?
+o	Any improvements?
+
+•	Ongoing work
+o	What are some things that still need to be done?
+o	How can we dedicate time to these items among other work?
+o	What are the highest-priority items?
+
+•	Balance between notebooks acting as a reference and being interactive
+o	One of the goals was that notebooks could be used both in the DEA documentation and in the Sandbox/NCI environments
+o	Have we been able to achieve this or are there better ways to address these two needs?
+
+
+
+
 
