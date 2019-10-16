@@ -70,7 +70,7 @@ Feel free to add any extra notebooks/ideas to this list!
 * ~~Image segmentation~~ - Chad
 * ~~Extracting contours - RBT~~
 * Regression on geospatial data - RBT
-* Applying Wofs bitmask- Belle
+* ~~Applying Wofs bitmask~~- Belle
 * ~~Loading geotiffs into xarray~~ - Cate
 * ~~Loading netcdfs into xarray~~ - Cate
 * Writing to netcdf - Ben
