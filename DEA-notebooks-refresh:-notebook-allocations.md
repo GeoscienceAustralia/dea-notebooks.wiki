@@ -71,8 +71,8 @@ Feel free to add any extra notebooks/ideas to this list!
 * ~~Extracting contours - RBT~~
 * Regression on geospatial data - RBT
 * Applying Wofs bitmask- Belle
-* Loading geotiffs into xarray - Cate
-* Loading netcdfs into xarray - Cate
+* ~~Loading geotiffs into xarray~~ - Cate
+* ~~Loading netcdfs into xarray~~ - Cate
 * Writing to netcdf - Ben
 
 #### Unclaimed
