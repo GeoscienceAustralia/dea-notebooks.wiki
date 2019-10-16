@@ -16,30 +16,28 @@
 
 The following notebooks will enable new users to get started with the DEA API:
 
-* 01_Getting started on DEA sandbox
-* 02_Getting started on NCI
-* 03_Introduction to Jupyter notebooks - Claire P (see pull request)
+* 01_Introduction to Jupyter notebooks - Claire P (see pull request)
   * Running a cell
   * Types of Jupyter cells
   * Exporting as a .py script
-* 04_Introduction to Open Data Cube (ODC structure, Link to ODC repo's?)
-* 05_Introduction to DEA - Claire P (in progress)
+* 02_Introduction to DEA - Claire P (in progress)
+  * Intro to ODC (short paragraph, link to docs)
   * Review sensors
   * Analysis ready data (at least, introduce NBAR, NBART, OA)
   * Discuss data formats e.g. CRS, band names etc
-* 06_Introduction to products and measurements - Claire P (see pull request)
+* 03_Introduction to products and measurements - Claire P (see pull request)
   * How to connect to a datacube
   * List products
   * List measurements
-* 07_Introduction to querying - Claire P (see pull request)
+* 04_Introduction to querying - Claire P (see pull request)
   * Loading data
   * How to read your xarray.Dataset
   * Customising the `dc.load` function 
-* 08_Introduction to plotting - Claire P (see pull request)
+* 05_Introduction to plotting - Claire P (see pull request)
   * View your location pre-query
   * Run a query
   * View imagery (using rgb function)
-* 09_Basic analysis
+* 06_Basic analysis
   * Retrieval, basic filtering and visualisation of data
 * Other training materials (notebooks or folder perhaps?)
   * ANU
