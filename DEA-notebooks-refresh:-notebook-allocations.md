@@ -51,7 +51,7 @@ Feel free to add any extra notebooks/ideas to this list!
 
 * Simple best-practice DC load with explanation of all important dc.load arguments - Kirill
 * ~~load_ard - RBT~~ ([#350](https://github.com/GeoscienceAustralia/dea-notebooks/pull/350))
-* Applying fmask cloud mask (flag definitions/cloud masking, possible buffering) - Imam
+* ~~Applying fmask cloud mask (flag definitions/cloud masking, possible buffering)~~ - Imam
 * ~~Calculating band indices (both manually e.g. `(ds.red - ds.blue)` and using `calculate_indices`) -Bex~~
 * ~~Generating a geomedian~~ - Chad
 * ~~Writing to geotiff - Chad~~ ([#371](https://github.com/GeoscienceAustralia/dea-notebooks/pull/371))
