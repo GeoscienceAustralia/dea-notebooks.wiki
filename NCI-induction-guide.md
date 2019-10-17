@@ -16,8 +16,9 @@ Join Open Data Cube slack (https://opendatacube.slack.com)
     * Request to join the `wd8`, `rs0`, `if87`, `fk4` and `r78` projects
 * Follow instructions here to set up the Virtual Desktop Infrastructure/VDI, and set up DEA (http://geoscienceaustralia.github.io/digitalearthau/connect/install.html)
 
-### Join github with GA email;
-https://github.com/GeoscienceAustralia/dea-notebooks 
+## DEA Notebooks
+Repository for Digital Earth Australia Jupyter Notebooks: tools and workflows for geospatial analysis with Open Data Cube and xarray: https://github.com/GeoscienceAustralia/dea-notebooks 
+* Join github with GA email
 
 ### ssh key set up for git hub account:
 https://help.github.com/en/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent
