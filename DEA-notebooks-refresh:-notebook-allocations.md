@@ -56,7 +56,7 @@ Feel free to add any extra notebooks/ideas to this list!
 * ~~Generating a geomedian~~ - Chad
 * ~~Writing to geotiff - Chad~~ ([#371](https://github.com/GeoscienceAustralia/dea-notebooks/pull/371))
 * Plotting rgb - Claire K
-* Making animations - RBT
+* ~~Making animations~~ - RBT
 * Pixel drill - Claire K
 * Polygon drill/masking xarray with a polygon - Claire K/Bex/Ness
 * ~~Working with time / summarising with groupby - RBT~~ [(#366)](https://github.com/GeoscienceAustralia/dea-notebooks/pull/366)
