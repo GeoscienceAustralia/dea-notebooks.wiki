@@ -1,5 +1,8 @@
 ## General background
-* National Map (https://nationalmap.gov.au/)
+* Explore the DEA products in National Map (https://nationalmap.gov.au/)
+    * "Add data" > "Surface Water and Marine > Satellite Images"
+    * "Add data" > "Surface Water and Marine > Coastal"
+    * "Add data" > "Surface Water and Marine > Water Observations from Space"
 * Landsat satellite program (https://landsat.gsfc.nasa.gov/)
 * Sentinel-2 satellite program (https://en.wikipedia.org/wiki/Copernicus_Programme)
 * Fundamentals of remote sensing (https://register.gotowebinar.com/register/5274323579896872193)
