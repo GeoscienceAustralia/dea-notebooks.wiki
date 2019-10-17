@@ -65,6 +65,8 @@ Note that band indices (e.g. `NDVI`) and other official acronyms (e.g. `WOfS`, `
 * `change detection`
 * `cloud masking`
 * `dask`
+* `exporting data`
+* `external data`
 * `geomedian`
 * `GeoTIFF`
 * `intertidal`
