@@ -79,6 +79,7 @@ Note that band indices (e.g. `NDVI`) and other official acronyms (e.g. `WOfS`, `
 * `polygon drill`
 * `real world`
 * `regression`
+* `reprojecting data`
 * `shapefile`
 * `statistics`
 * `time series`
