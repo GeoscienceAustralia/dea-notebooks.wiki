@@ -81,6 +81,7 @@ Note that band indices (e.g. `NDVI`) and other official acronyms (e.g. `WOfS`, `
 * `regression`
 * `reprojecting data`
 * `shapefile`
+* `spatial interpolation`
 * `statistics`
 * `time series`
 * `tide modelling`
