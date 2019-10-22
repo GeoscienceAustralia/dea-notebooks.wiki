@@ -4,7 +4,6 @@
 
 ### Other useful links
 * [Guide to using Git on the Sandbox](https://github.com/GeoscienceAustralia/dea-notebooks/wiki/Guide-to-using-Git-on-the-DEA-Sandbox)
-* [Guide to contributing DEA-notebooks refresh notebooks through Git](https://github.com/GeoscienceAustralia/dea-notebooks/wiki/DEA-notebooks-refresh:-contributing-new-notebooks-through-git)
 * [Guide to loading Collection 3 Landsat](https://github.com/GeoscienceAustralia/dea-notebooks/wiki/DEA-notebooks-refresh:-Collection-3-Landsat)
 * [Template notebook](https://github.com/GeoscienceAustralia/dea-notebooks/blob/develop/DEA_notebooks_template.ipynb)
 * [`develop` branch to add notebooks to](https://github.com/GeoscienceAustralia/dea-notebooks/tree/develop)
