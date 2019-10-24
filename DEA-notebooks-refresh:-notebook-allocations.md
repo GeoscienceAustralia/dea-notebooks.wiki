@@ -88,7 +88,7 @@ Feel free to add any extra notebooks/ideas to this list!
 Reference or tutorial style notebooks aimed at introducing DEA’s datasets, and how to load/access/analyse them. Where possible, aimed at the beginner level.
 
 * Landsat 5/7/8 (Collection Upgrade) - RBT
-* Sentinel 2 - Claire K
+* ~~Sentinel 2~~ - Chad
 * ITEM/HLTC/NIDEM - RBT
 * Fractional Cover - Fang
 * WOFS - Belle
