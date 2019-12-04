@@ -1,12 +1,12 @@
-Using `git` to manage files on `dea-notebooks` is highly recommended because it makes it easy to stay up to date with the latest versions of functions and code, and makes it impossible to lose your work. However, it is possible to do most tasks online on Github by uploading and modifying files directly. Just like the command line `git` workflow, all changes to files on the repository will need to be submitted as a “pull request” to be reviewed before being added to the `master` branch, but the Github will automatically guide you through this process in a reasonably straightforward way.
+Using [`git` to manage files on `dea-notebooks`](https://github.com/GeoscienceAustralia/dea-notebooks/wiki/Guide-to-using-DEA-Notebooks-with-git) is highly recommended because it makes it easy to stay up to date with the latest versions of functions and code, and makes it impossible to lose your work. However, it is possible to do most tasks online on Github by uploading and modifying files directly. Just like the command line `git` workflow, all changes to files on the repository will need to be submitted as a “pull request” to be reviewed before being added to the `master` branch, but the Github will automatically guide you through this process in a reasonably straightforward way.
 
 ## Getting the entire dea-notebooks directory onto your PC/VDI:
 1. On `dea-notebooks`, click "Clone or download" on top-right.
-2. Click "Download ZIP" and unzip to your desired location.
+2. Click ["Download ZIP"](https://github.com/GeoscienceAustralia/dea-notebooks/archive/master.zip) and unzip to your desired location.
 
 ## Adding a new notebook or file:
 
-1. On Github, browse to the location you would like to upload your file (e.g. `dea-notebooks/DEA_datasets`).
+1. On Github, browse to the location you would like to upload your file (e.g. [`dea-notebooks/DEA_datasets`](https://github.com/GeoscienceAustralia/dea-notebooks/tree/master/DEA_datasets)).
 2. Click "Upload files" and drag and drop or select the notebook/file.
 3. At the bottom of the page, add a commit title and description outlining what you have changed. Leave the commit as "Create a new branch for this commit and start a pull request", then hit "Commit changes".
 4. Finally, add any extra info on the next "Open a pull request" screen, optionally assign a reviewer, and then "Create pull request". 
