@@ -1,6 +1,6 @@
-Using [`git` to manage files on `dea-notebooks`](https://github.com/GeoscienceAustralia/dea-notebooks/wiki/Guide-to-using-DEA-Notebooks-with-git) is highly recommended because it makes it easy to stay up to date with the latest versions of functions and code, and makes it impossible to lose your work. However, it is possible to do most tasks online on Github by uploading and modifying files directly. Just like the command line `git` workflow, all changes to files on the repository will need to be submitted as a “pull request” to be reviewed before being added to the `master` branch, but the Github will automatically guide you through this process in a reasonably straightforward way.
+Using [`git` to manage files on `dea-notebooks`](https://github.com/GeoscienceAustralia/dea-notebooks/wiki/Guide-to-using-DEA-Notebooks-with-git) is highly recommended because it makes it easy to stay up to date with the latest versions of functions and code, and makes it impossible to lose your work. However, it is possible to do most tasks online on Github by uploading and modifying files directly. Just like the command line `git` workflow, all changes to files on the `master` branch of the repository will need to be submitted as a “pull request” to be reviewed before being added to the `master` branch, but the Github will automatically guide you through this process in a reasonably straightforward way.
 
-## Getting the entire dea-notebooks directory onto your PC/VDI:
+## Getting the entire dea-notebooks directory onto your PC (or the VDI):
 1. On `dea-notebooks`, click "Clone or download" on top-right.
 2. Click ["Download ZIP"](https://github.com/GeoscienceAustralia/dea-notebooks/archive/master.zip) and unzip to your desired location.
 
