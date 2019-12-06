@@ -3,8 +3,8 @@ This guide covers how to get set up, along with how to use git for development a
 
 The guide is currently split into two sections (these will be eventually streamlined into a single guide):
 
-1. [Guide to using Git on the NCI](https://github.com/GeoscienceAustralia/dea-notebooks/wiki/Guide-to-using-DEA-Notebooks-with-git#guide-to-using-git-on-the-dea-sandbox)
-2. [Guide to using Git on the DEA Sandbox](https://github.com/GeoscienceAustralia/dea-notebooks/wiki/Guide-to-using-DEA-Notebooks-with-git#guide-to-using-git-on-the-nci)
+1. [Guide to using Git on the DEA Sandbox](https://github.com/GeoscienceAustralia/dea-notebooks/wiki/Guide-to-using-DEA-Notebooks-with-git#guide-to-using-git-on-the-dea-sandbox)
+2. [Guide to using Git on the NCI](https://github.com/GeoscienceAustralia/dea-notebooks/wiki/Guide-to-using-DEA-Notebooks-with-git#guide-to-using-git-on-the-nci)
 
 ***
 
