@@ -171,7 +171,7 @@ The process for completing a `pull` request may seem complicated, so if you are 
 
 9. `git status`. You should see that you are on the temp branch, and the files you have moved across are listed in red as untracked. Double check that these files are in one of the default `dea-notebook` directories, and not in a folder of your own naming.
 
-10. `git add <file>`. Repeat this for every file that you want to publish. **Make sure to add the `README.rst` files you have updated as well!** (see the `Updating the .rst file to point to your new files`_ section above)! If you do a ``git status` here, you should now see the list of files in green ready to be committed.
+10. `git add <file>`. Repeat this for every file that you want to publish. **Make sure to add the `README.rst` files you have updated as well!** (see the `Updating the .rst file to point to your new files`_ section above)! If you do a `git status` here, you should now see the list of files in green ready to be committed.
 
 11. `git commit -m "Short explanation of the files being added"`
 
@@ -181,7 +181,7 @@ The process for completing a `pull` request may seem complicated, so if you are 
 
 14. The `Open a pull request` page will show the `base` as `master` and the `compare` as your temp branch. If you did `git pull` at step three, this should mean that there are no conflicts, and you can automatically merge (hopefully).
 
-15. Add a comment to the pull request, and click `Create pull request`
+15. Make sure you have addressed each of the checklist items in the pull request. Add a comment to the pull request, and click `Create pull request`.
 
 ## Revising a pull request
 
