@@ -11,12 +11,12 @@ The guide is currently split into two sections (these will be eventually streaml
 # Guide to using Git on the DEA Sandbox
 
 ## Setup
-Open launch, the sandbox is pre-populated with notebooks from the `dea-notebooks` repo.
+On launch, the sandbox is pre-populated with notebooks from the `dea-notebooks` repo.
 Specifically, with copies of the notebooks in the `DEA_Sandbox` folder on the master branch.
 However, for development and review, you'll need your own copy of the `dea-notebooks` repo that won't be overwritten by the sandbox's launch behavior.
 
 To get your own copy of the repository:
-1. Open a terminal from the JupyterLab Launcher
+1. Open a terminal from the JupyterLab Launcher (click the "+" New Launcher button on the top-left of JupyterLab, then click "Other > Terminal")
 2. Make a new directory to work in by typing:
 
     `mkdir dev`
