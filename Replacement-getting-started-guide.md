@@ -9,7 +9,7 @@
 # Getting started on the NCI
 
 1. Register for an account on the NCI [using the guide here](http://geoscienceaustralia.github.io/digitalearthau/connect/account.html)
-2. Request to join the `wd8`, `rs0`, `if87`, `fk4`, `r78`, `xu18` projects
+2. Pay particular attention to the [NCI Data Access Groups](https://github.com/GeoscienceAustralia/dea-docs/blob/develop/setup/NCI/account.rst#data-access) section. Joining these NCI projects allows you to have access to DEA's satellite datasets and derived products.
 3. Follow instructions here to [set up the Virtual Desktop Infrastructure/VDI and install DEA](http://geoscienceaustralia.github.io/digitalearthau/connect/install.html)
 4. Follow either of the following guides to get started with git or Github:
     * [DEA notebooks using git](https://github.com/GeoscienceAustralia/dea-notebooks/wiki/Guide-to-using-DEA-Notebooks-with-git): Git is a version-control software designed to help track changes to files and collaborate with multiple users on a project. Using git is the recommended workflow for working with `dea-notebooks` as it makes it easy to stay up to date with the latest versions of functions and code, and makes it impossible to lose your work.
