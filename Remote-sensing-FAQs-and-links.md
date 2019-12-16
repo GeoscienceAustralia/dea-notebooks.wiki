@@ -1,5 +1,3 @@
-# Remote sensing FAQs and links 
-
 ## Measuring light with satellites to create data
 
 ### **What is a spectrometer?**
