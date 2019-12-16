@@ -1,4 +1,6 @@
-# Useful links
+# Digital Earth Australia Notebooks wiki
+
+## Useful links
 
 * The [Digital Earth Australia User Guide](https://docs.dea.ga.gov.au/)
 * Join the [Open Data Cube slack](https://opendatacube.slack.com). This is a friendly and active community of Open Data Cube users who are always happy to help answer any questions about DEA, Open Data Cube, `xarray` and Python!
@@ -6,7 +8,7 @@
     * [DEA Explorer](https://explorer.dea.ga.gov.au/ls5_fc_albers) for browsing the data that is available within DEA's NCI environment
     * [DEA Sandbox Explorer](https://explorer.sandbox.dea.ga.gov.au/ls5_fc_albers) for browsing the data that is available within DEA's Sandbox environment
 
-# Getting started on the DEA Sandbox
+## Getting started on the DEA Sandbox
 
 1. Sign up to the DEA Sandbox JupyterLab environment using your email and log in [using the guide here](http://geoscienceaustralia.github.io/digitalearthau/setup/sandbox.html). This may take ~5 minutes if this is the first time signing in to the Sandbox.
 2. One you are logged in to the Sandbox, you will be presented with a selection of ready-made Jupyter notebooks in the Sandbox's built-in file browser which will walk you through getting started with DEA. Browse to find a notebook you want to run (e.g. `Beginners_guide/01_Jupyter_notebooks.ipynb` and double-click to launch it.
@@ -19,7 +21,7 @@
 6. When you're happy with the notebook, push it to Github and [create a pull request](https://github.com/GeoscienceAustralia/dea-notebooks/pulls).
 
 
-# Getting started on the NCI
+## Getting started on the NCI
 
 1. Register for an account on the NCI [using the guide here](http://geoscienceaustralia.github.io/digitalearthau/connect/account.html)
     * Pay particular attention to the [NCI Data Access Groups](https://docs.dea.ga.gov.au/connect/account.html#id2) step of the guide. Joining these NCI projects allows you to have access to DEA's satellite datasets and derived products.
