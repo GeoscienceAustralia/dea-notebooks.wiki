@@ -13,7 +13,7 @@ Join Open Data Cube slack (https://opendatacube.slack.com)
 
 ## Getting set up with Digital Earth Australia on the NCI 
 * Register for an account on the NCI using the guide here (http://geoscienceaustralia.github.io/digitalearthau/connect/account.html)
-    * Request to join the `wd8`, `rs0`, `if87`, `fk4` and `r78` projects
+    * Request to join the `wd8`, `rs0`, `if87`, `fk4`, `r78`, `xu18` projects
 * Follow instructions here to set up the Virtual Desktop Infrastructure/VDI, and set up DEA (http://geoscienceaustralia.github.io/digitalearthau/connect/install.html)
 
 ## DEA Notebooks
