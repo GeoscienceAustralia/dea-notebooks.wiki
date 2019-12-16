@@ -7,6 +7,11 @@
 * The DEA NCI and Sandbox environments both contain slightly different datasets. To see what data is available, use:
     * [DEA Explorer](https://explorer.dea.ga.gov.au/ls5_fc_albers) for browsing the data that is available within DEA's NCI environment
     * [DEA Sandbox Explorer](https://explorer.sandbox.dea.ga.gov.au/ls5_fc_albers) for browsing the data that is available within DEA's Sandbox environment
+* Explore DEA products in [National Map](https://nationalmap.gov.au/)
+    * "Explore data" > "Satellite Images"
+    * "Explore data" > "Marine and Oceans > Coastal"
+    * "Explore data" > "Water > Water Observations from Space"
+    * "Explore data" > "Vegetation > Fractional Cover/Mangroves"
 
 ## Getting started on the DEA Sandbox
 
