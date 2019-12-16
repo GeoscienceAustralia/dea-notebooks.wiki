@@ -1,6 +1,6 @@
 # Collaboration tools
 
-* Join the [Open Data Cube slack](https://opendatacube.slack.com). This is a friendly and active community of Open Data Cube users who are always happy to help answer any questions about DEA, Open Data Cube, xarray and Python!
+* Join the [Open Data Cube slack](https://opendatacube.slack.com). This is a friendly and active community of Open Data Cube users who are always happy to help answer any questions about DEA, Open Data Cube, `xarray` and Python!
 
 # Getting started on the DEA Sandbox
 
@@ -12,7 +12,7 @@
 2. Request to join the `wd8`, `rs0`, `if87`, `fk4`, `r78`, `xu18` projects
 3. Follow instructions here to [set up the Virtual Desktop Infrastructure/VDI and install DEA](http://geoscienceaustralia.github.io/digitalearthau/connect/install.html)
 4. Follow either of the following guides to get started with git or Github:
-    * [DEA notebooks using git](https://github.com/GeoscienceAustralia/dea-notebooks/wiki/Guide-to-using-DEA-Notebooks-with-git): Git is a version-control software designed to help track changes to files and collaborate with multiple users on a project. Using git is the recommended workflow for working with dea-notebooks as it makes it easy to stay up to date with the latest versions of functions and code, and makes it impossible to lose your work.
+    * [DEA notebooks using git](https://github.com/GeoscienceAustralia/dea-notebooks/wiki/Guide-to-using-DEA-Notebooks-with-git): Git is a version-control software designed to help track changes to files and collaborate with multiple users on a project. Using git is the recommended workflow for working with `dea-notebooks` as it makes it easy to stay up to date with the latest versions of functions and code, and makes it impossible to lose your work.
     * [DEA notebooks using Github](https://github.com/GeoscienceAustralia/dea-notebooks/wiki/Guide-to-using-DEA-Notebooks-with-the-Github-website): Alternatively, the Github website can be used to upload and modify the dea-notebooks repository directly. This can be a good way to get started with `dea-notebooks`.
 
 
