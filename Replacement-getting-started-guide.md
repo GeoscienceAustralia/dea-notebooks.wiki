@@ -1,5 +1,6 @@
 # Useful links
 
+* The [Digital Earth Australia User Guide](https://docs.dea.ga.gov.au/)
 * Join the [Open Data Cube slack](https://opendatacube.slack.com). This is a friendly and active community of Open Data Cube users who are always happy to help answer any questions about DEA, Open Data Cube, `xarray` and Python!
 * The DEA NCI and Sandbox environments both contain slightly different datasets. To see what data is available, use:
     * [DEA Explorer](https://explorer.dea.ga.gov.au/ls5_fc_albers) for browsing the data that is available within DEA's NCI environment
