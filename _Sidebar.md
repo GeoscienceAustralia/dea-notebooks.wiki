@@ -5,4 +5,4 @@
 
 # Other resources
 * [NCI induction guide](https://github.com/GeoscienceAustralia/dea-notebooks/wiki/NCI-induction-guide)
-* [Remote sensing FAQs and links](https://github.com/GeoscienceAustralia/dea-notebooks/wiki/Remote-Sensing-FAQs-and-links)
+* [Remote sensing FAQs and links](https://github.com/GeoscienceAustralia/dea-notebooks/wiki/Remote-sensing-FAQs-and-links)
