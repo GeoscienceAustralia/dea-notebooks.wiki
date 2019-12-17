@@ -33,7 +33,9 @@ To get your own copy of the repository:
 
     `cd dea-notebooks`
 
-6. Checkout the `develop` branch to see the new notebooks structure by typing:
+#### Optional: getting access to the revised and updated notebooks and code on the `develop` branch of `dea-notebooks`
+
+6. The `dea-notebooks` repository is in the process of being overhauled to make all our code more consistent and easier to use. The [`develop` branch located here](https://github.com/GeoscienceAustralia/dea-notebooks/tree/develop) will soon become the default; for now you can checkout the `develop` branch to see the new notebooks structure by typing:
 
     `git checkout --track origin/develop`
 
