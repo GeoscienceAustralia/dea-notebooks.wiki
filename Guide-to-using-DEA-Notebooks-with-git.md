@@ -111,7 +111,7 @@ Make sure you change the `base:` dropdown to set it to merge `branch_to_work_on`
 To get started with `dea-notebooks` using command line git on the NCI, the first step is to clone this repository to a suitable location. This will most likely be a location you can access on the VDI, so you can easily work with your notebooks. Note that this repo is likely to become quite large, so make sure you have enough space in the location you clone the repository to (i.e. probably not your home directory, but your directory on `/g/data` should be perfect). 
 
 ## To clone the repo (on the VDI):
-You need to have a GitHub account in order to clone the dea-notebooks repository. If you do not have one, you can sign up [here](https://github.com). If you haven't used GitHub on the VDI before, you will need to set up some SSH keys before you will be able to clone the repository. To set up the SSH keys, follow the instructions [here](https://help.github.com/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent/), and then [add the newly generated key to your GitHub account](https://help.github.com/articles/adding-a-new-ssh-key-to-your-github-account/). 
+You need to have a GitHub account in order to clone the dea-notebooks repository. If you do not have one, you can sign up [here](https://github.com). If you haven't used GitHub on the VDI before, you will need to set up some SSH keys before you will be able to clone the repository. To set up the SSH keys, follow the instructions [here] (https://help.github.com/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent/) to generate an ssh key pair in your home directory on the vdi. You will need to generate the key, register it with your ssh agent, and then [add the newly generated id_rsa.pub public key to your GitHub account](https://help.github.com/articles/adding-a-new-ssh-key-to-your-github-account/). Once you have added the public key to your GitHub account you might need to message @robbibt, @BexDunn or another repository collaborator to give you permissions to this repository. You can message on slack as well if you are having trouble cloning the repository and your error sounds like `Permission denied (publickey).`.
 
 Once you have set up GitHub on the VDI, follow these steps:
 
@@ -125,7 +125,9 @@ Once you have set up GitHub on the VDI, follow these steps:
 
 * Use the command `git status` (at any time) to check which branch you are on and any changes you have made. You should see that you are automatically on the `master` branch. This is the published branched of the repository. 
 
-* To create your own branch, type `git checkout -b <yourname>` (where `<yourname>` will be the name of the new branch).
+* to update your local copy of the `master` branch to match the remote copy of the master branch, type `git pull origin master`. This says 'pull the master branch changes to the origin, where the origin is where you are now, the local copy of the master branch'.
+
+* To create your own branch, type `git checkout -b <yourname>` (where `<yourname>` will be the name of the new branch). Please note that wherever the branch is created from will be the 'base' branch for your new branch, _at that point in time_ , so if you create from master you will get all the nice master notebooks to start with. Git won't automatically update your branch for you, so any changes to the remote copy of master that happen after you create your branch you will need to merge in later.  
 
 * You will automatically be changed to your new branch (you can use `git status` to check this). Any changes you make here will not affect the other branches of the repository. 
 
