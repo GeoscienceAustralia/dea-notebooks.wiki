@@ -23,7 +23,7 @@
 
 1. Register for an account on the NCI [using the guide here](https://docs.dea.ga.gov.au/setup/NCI/account.html)
     * Pay particular attention to the [NCI Data Access Groups](https://docs.dea.ga.gov.au/setup/NCI/account.html#id2) step of the guide. Joining these NCI projects allows you to have access to DEA's satellite datasets and derived products.
-    * At minimum, we recommend joining these projects: 
+    * At minimum, we recommend joining: 
         * `wd8` (to use the Virtual Desktop Intrastructure)
         * `if87` (to use the latest Sentinel-2 data)
         * `xu18` (to use the latest Landsat data)
