@@ -15,15 +15,15 @@
 
 ## Getting started on the DEA Sandbox
 
-1. Sign up to the DEA Sandbox JupyterLab environment using your email and log in [using the guide here](https://github.com/GeoscienceAustralia/dea-docs/blob/develop/setup/sandbox.rst). This may take ~5 minutes if this is the first time signing in to the Sandbox.
+1. Sign up to the DEA Sandbox JupyterLab environment using your email and log in [using the guide here](https://docs.dea.ga.gov.au/setup/sandbox.html). This may take ~5 minutes if this is the first time signing in to the Sandbox.
 2. One you are logged in to the Sandbox, you will be presented with a selection of ready-made Jupyter notebooks in the Sandbox's built-in file browser which will walk you through getting started with DEA. Browse to find a notebook you want to run (e.g. `Tutorial/01_Jupyter_notebooks.ipynb` and double-click to launch it.
 3. Follow one of the options in [Advanced: contributing back](https://github.com/GeoscienceAustralia/dea-notebooks/wiki#advanced-contributing-back) to start writing your own notebooks or contribute back to the repository using `git` or Github.
 
 ## Getting started on the NCI
 
-1. Register for an account on the NCI [using the guide here](http://geoscienceaustralia.github.io/digitalearthau/connect/account.html)
-    * Pay particular attention to the [NCI Data Access Groups](https://docs.dea.ga.gov.au/connect/account.html#id2) step of the guide. Joining these NCI projects allows you to have access to DEA's satellite datasets and derived products.
-2. Follow instructions here to [set up the Virtual Desktop Infrastructure/VDI and install DEA](http://geoscienceaustralia.github.io/digitalearthau/connect/install.html)
+1. Register for an account on the NCI [using the guide here](https://docs.dea.ga.gov.au/setup/NCI/account.html)
+    * Pay particular attention to the [NCI Data Access Groups](https://docs.dea.ga.gov.au/setup/NCI/account.html#id2) step of the guide. Joining these NCI projects allows you to have access to DEA's satellite datasets and derived products.
+2. Follow instructions here to [set up the Virtual Desktop Infrastructure/VDI and install DEA](https://docs.dea.ga.gov.au/setup/NCI/install.html)
 3. Follow one of the options in [Advanced: contributing back](https://github.com/GeoscienceAustralia/dea-notebooks/wiki#advanced-contributing-back) to start writing your own notebooks or contribute back to the repository using `git` or Github.
 
 ## Advanced: contributing back
