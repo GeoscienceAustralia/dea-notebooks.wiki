@@ -23,6 +23,12 @@
 
 1. Register for an account on the NCI [using the guide here](https://docs.dea.ga.gov.au/setup/NCI/account.html)
     * Pay particular attention to the [NCI Data Access Groups](https://docs.dea.ga.gov.au/setup/NCI/account.html#id2) step of the guide. Joining these NCI projects allows you to have access to DEA's satellite datasets and derived products.
+    * At minimum, we recommend joining these projects: 
+        * `wd8` (to use the Virtual Desktop Intrastructure)
+        * `if87` (to use the latest Sentinel-2 data)
+        * `xu18` (to use the latest Landsat data)
+        * `rs0` (to use legacy Landsat data)
+        * `fk4` (to use derived DEA products, e.g. WOfS, Fractional Cover, NIDEM)
 2. Follow instructions here to [set up the Virtual Desktop Infrastructure/VDI and install DEA](https://docs.dea.ga.gov.au/setup/NCI/install.html)
 3. Follow one of the options in [Advanced: contributing back](https://github.com/GeoscienceAustralia/dea-notebooks/wiki#advanced-contributing-back) to start writing your own notebooks or contribute back to the repository using `git` or Github.
 
