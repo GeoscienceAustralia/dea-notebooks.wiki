@@ -36,14 +36,9 @@ To get your own copy of the repository:
 
 
 ## Starting a new branch
-1. Start a new branch (using `develop` as the base) by typing:
+1. Start a new branch (using `develop` as the base) by typing the command below (replace `branch_to_work_on` with a name of your choice)
 
     `git checkout -b branch_to_work_on develop`
-
-## Working on an existing branch
-1. Checkout an existing branch by typing:
-
-    `git checkout --track origin/branch_to_work_on`
 
 ## Committing changes and pushing to GitHub
 1. See which files you've changed by typing:
@@ -65,12 +60,33 @@ To get your own copy of the repository:
 
 > If this is your first time using `dea-notebooks`, you will probably receive a `remote: Permission to GeoscienceAustralia/dea-notebooks.git denied` error. To resolve this, an existing member of `dea-notebooks` will need to invite you to the repository (`Settings > Collaborators and Teams > Search by username, full name or email address > Add Collaborator`)
 
-## Creating a pull request
+## Creating a pull request to add content to `develop`
+
+Work can be added to the `develop` branch using a "pull request". A pull request will take all changes made to a branch and merge this into another branch (typically, `develop`). Because we don't always want all changes on a branch to be merged in, we need to first create a temporary pull request branch containing only the changes we want.
+
+### Creating a temporary pull request branch
+
+1. `git checkout develop`
+
+3. `git pull` (this will avoid merge conflicts later on by getting the latest version of the `develop` branch)
+
+4. Create a new temporary branch where the files you want to publish will be placed (change `<temp_branch_name>` to a name of your choice):
+
+    `git checkout -b temp_branch_name develop` 
+
+6. Now you need to copy the files (e.g. `file_path`) you want to publish from your main branch (e.g. `branch_to_work_on` that we created above) to this new temporary branch:
+
+    `git checkout branch_to_work_on -- file_path` 
+
+7. Push the temporary branch up to Github so we can create a pull request:
+
+    `git push`
+
+### Creating a pull request
 
 1. When you’ve pushed your changes and are ready for feedback, visit the pull requests page on the DEA Notebooks repository: 
 
     https://github.com/GeoscienceAustralia/dea-notebooks/pulls
-
 
 2. Your recent push should appear in yellow. Click the green "Compare and make pull request" button to the right.
 3. This will take you to the 'Open pull request' page.
