@@ -66,17 +66,18 @@ Work can be added to the `develop` branch using a "pull request". A pull request
 
 ### Creating a temporary pull request branch
 
-1. `git checkout develop`
+1. Avoid merge conflicts later on by getting the latest version of the `develop` branch:
 
-3. `git pull` (this will avoid merge conflicts later on by getting the latest version of the `develop` branch)
+    `git checkout develop`
+    `git pull`
 
-4. Create a new temporary branch where the files you want to publish will be placed (change `<temp_branch_name>` to a name of your choice):
+4. Create a new temporary branch where the files you want to publish will be placed (change `temp_branch_name` to a name of your choice that describes the changes you are making):
 
     `git checkout -b temp_branch_name develop` 
 
-6. Now you need to copy the files (e.g. `file_path`) you want to publish from your main branch (e.g. `branch_to_work_on` that we created above) to this new temporary branch:
+6. Copy the files (e.g. `Scripts/dea_datahandling.py`) you want to publish from your main branch (e.g. `branch_to_work_on` that we created above) to this new temporary branch:
 
-    `git checkout branch_to_work_on -- file_path` 
+    `git checkout branch_to_work_on -- Scripts/dea_datahandling.py` 
 
 7. Push the temporary branch up to Github so we can create a pull request:
 
@@ -88,7 +89,7 @@ Work can be added to the `develop` branch using a "pull request". A pull request
 
     https://github.com/GeoscienceAustralia/dea-notebooks/pulls
 
-2. Your recent push should appear in yellow. Click the green "Compare and make pull request" button to the right.
+2. The name of the temporary branch you just pushed should appear in yellow. Click the green "Compare and make pull request" button to the right.
 3. This will take you to the 'Open pull request' page.
 4. Add a description of your changes, and select people you’d like to review it
 5. Post it in Slack and ask for feedback
