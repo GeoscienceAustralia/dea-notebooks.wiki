@@ -103,8 +103,7 @@ Work can be added to the `develop` branch using a "pull request". A pull request
 2. Commit and push any changes you make, which will become part of the open pull request
 
 ## Staying up-to-date
-* You should regularly run `git fetch` to check if your branch is behind what's on GitHub
-    * You can update your branch by checking it out, then typing `git pull`
+* You can update your branch by checking it out, then typing `git pull`
     * You should regularly do this for the `develop` branch
 * If you're planning to perform a pull request, update the branch you want to merge to, and then merge it into your own branch to check for conflicts, for example:
 
@@ -116,7 +115,7 @@ Work can be added to the `develop` branch using a "pull request". A pull request
 
     `git merge develop`
 
-* When the text message pops up to give the commit a name, it will be in the Vi editor. To accept the default message, hit `Esc` on your keyboard, followed by `:wq`
+* When the text message pops up to give the merge commit a name, it will be in the Vi editor. To accept the default message, hit `Esc` on your keyboard, followed by `:wq`
 
 
 # Guide to using Git on the NCI
