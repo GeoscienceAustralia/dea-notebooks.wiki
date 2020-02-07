@@ -83,7 +83,7 @@ Work can be added to the `develop` branch using a "pull request". A pull request
 
     `git push`
 
-### Creating a pull request
+### Creating a pull request on Github
 
 1. When you’ve pushed your changes and are ready for feedback, visit the pull requests page on the DEA Notebooks repository: 
 
