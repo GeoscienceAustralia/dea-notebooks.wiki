@@ -33,17 +33,9 @@ To get your own copy of the repository:
 
     `cd dea-notebooks`
 
-#### Recommended: getting access to the revised and updated notebooks and code on the `develop` branch of `dea-notebooks`
-
-6. The [`develop` branch located here](https://github.com/GeoscienceAustralia/dea-notebooks/tree/develop) has become the default, with the master branch containing the 'stable release' built and tested code; you can checkout the `develop` branch by typing:
-
-    `git checkout --track origin/develop`
 
 ## Starting a new branch
 1. Start a new branch (using `develop` as the base) by typing:
-    * If you are working on the Notebook refresh, name your `branch_to_work_on` in the following format: `notebook-notebookname`. 
-Replace `notebookname` with a simple unique name for the notebook you’re working on. 
-The `notebook-` preface will help people find branches where we’re making new notebooks for the overhaul
 
     `git checkout -b branch_to_work_on develop`
 
@@ -67,6 +59,10 @@ The `notebook-` preface will help people find branches where we’re making new 
     * If this is the first push from this branch, you'll need to type:
 
     `git push --set-upstream origin branch_to_work_on`
+
+6. Enter your username and password to complete the push.
+
+> If this is your first time using `dea-notebooks`, you will probably receive a `remote: Permission to GeoscienceAustralia/dea-notebooks.git denied` error. To resolve this, an existing member of `dea-notebooks` will need to invite you to the repository (`Settings > Collaborators and Teams > Search by username, full name or email address > Add Collaborator`)
 
 ## Creating a pull request
 
