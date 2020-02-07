@@ -92,7 +92,7 @@ Work can be added to the `develop` branch using a "pull request". A pull request
 2. The name of the temporary branch you just pushed should appear in yellow. Click the green "Compare and make pull request" button to the right.
 3. This will take you to the 'Open pull request' page.
 4. Add a description of your changes, and select people you’d like to review it
-5. Post it in Slack and ask for feedback
+5. [Post it in Slack and ask for feedback](https://opendatacube.slack.com/)
 
 ## Contributing to someone else's pull request
 
