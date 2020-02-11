@@ -107,13 +107,12 @@ Work can be added to the `develop` branch using a "pull request". A pull request
     * You should regularly do this for the `develop` branch
 * To get the latest updates from the `develop` branch back into your own branch, follow the steps below (this can also be useful to check for conflicts between your branch and `develop`):
 
-    `git checkout develop`
-
-    `git pull`
-
-    `git checkout branch_to_work_on`
-
-    `git merge develop`
+    ```
+    git checkout develop
+    git pull
+    git checkout branch_to_work_on
+    git merge develop
+    ```
 
 * When the text message pops up to give the merge commit a name, it will be in the Vi editor. To accept the default message, hit `Esc` on your keyboard, followed by `:wq`
 
