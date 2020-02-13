@@ -58,7 +58,7 @@ To get your own copy of the repository:
 
 6. Enter your Github username and password to complete the push. If you do not have a Github account, [create one here](https://github.com/join).
 
-> If this is your first time using `dea-notebooks`, you will probably receive a `remote: Permission to GeoscienceAustralia/dea-notebooks.git denied` error. To resolve this, an existing member of `dea-notebooks` will need to invite you to the repository (`Settings > Collaborators and Teams > Search by username, full name or email address > Add Collaborator`)
+> **Important:** If this is your first time using `dea-notebooks`, you will probably receive a `remote: Permission to GeoscienceAustralia/dea-notebooks.git denied` error. To resolve this, an existing member of `dea-notebooks` will need to invite you to the repository (`Settings > Collaborators and Teams > Search by username, full name or email address > Add Collaborator`)
 
 ## Creating a pull request to add content to `develop`
 
