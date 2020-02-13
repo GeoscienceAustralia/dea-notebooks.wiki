@@ -68,8 +68,10 @@ Work can be added to the `develop` branch using a "pull request". A pull request
 
 1. Avoid merge conflicts later on by getting the latest version of the `develop` branch:
 
-    `git checkout develop`
-    `git pull`
+    ```
+    git checkout develop
+    git pull
+    ```
 
 4. Create a new temporary branch where the files you want to publish will be placed (change `temp_branch_name` to a name of your choice that describes the changes you are making):
 
