@@ -73,7 +73,7 @@ Work can be added to the `develop` branch using a "pull request". A pull request
     git pull
     ```
 
-4. Create a new temporary branch where the files you want to publish will be placed (change `temp_branch_name` to a name of your choice that describes the changes you are making):
+4. Create a new temporary branch that is an exact copy of `develop`. This is where the files you want to publish will be placed (change `temp_branch_name` to a simple name of your choice that describes the changes you are making):
 
     `git checkout -b temp_branch_name develop` 
 
