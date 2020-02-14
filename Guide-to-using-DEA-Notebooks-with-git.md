@@ -64,7 +64,7 @@ To get your own copy of the repository:
 
 Work can be added to the `develop` branch using a "pull request". A pull request will take all changes made to a branch and merge this into another branch (typically, `develop`). Because we don't always want all changes on a branch to be merged in, we need to first create a temporary pull request branch containing only the changes we want.
 
-### Creating a temporary pull request branch
+### Creating a temporary pull request branch containing new work
 
 1. Avoid merge conflicts later on by getting the latest version of the `develop` branch:
 
@@ -73,17 +73,25 @@ Work can be added to the `develop` branch using a "pull request". A pull request
     git pull
     ```
 
-4. Create a new temporary branch that is an exact copy of `develop`. This is where the files you want to publish will be placed (change `temp_branch_name` to a simple name of your choice that describes the changes you are making):
+2. Create a new temporary branch that is an exact copy of `develop`. This is where the files you want to publish will be placed (change `temp_branch_name` to a simple name of your choice that describes the changes you are making):
 
     `git checkout -b temp_branch_name develop` 
 
-6. Copy the files (e.g. `Scripts/dea_datahandling.py`) you want to publish from your main branch (e.g. `branch_to_work_on` that we created above) to this new temporary branch:
+3. Copy the files (e.g. `Scripts/dea_datahandling.py`) you want to publish from your main branch (e.g. `branch_to_work_on` that we created above) to this new temporary branch:
 
     `git checkout branch_to_work_on -- Scripts/dea_datahandling.py` 
 
-7. Push the temporary branch up to Github so we can create a pull request:
+4. The new file (e.g. `Scripts/dea_datahandling.py`) will be added to the staging area of temp_branch_name, check using:
 
-    `git push`
+    `git status`
+
+5. Commit the new file using:
+
+    `git commit -m 'your_message'` 
+
+6. Push the temporary branch up to Github so we can create a pull request:
+
+    `git push --set-upstream origin temp_branch_name`
 
 ### Creating a pull request on Github
 
