@@ -17,7 +17,7 @@
 
 1. Sign up to the DEA Sandbox JupyterLab environment using your email and log in [using the guide here](https://docs.dea.ga.gov.au/setup/sandbox.html). This may take ~5 minutes if this is the first time signing in to the Sandbox.
 2. One you are logged in to the Sandbox, you will be presented with a selection of ready-made Jupyter notebooks in the Sandbox's built-in file browser which will walk you through getting started with DEA. Browse to find a notebook you want to run (e.g. `Tutorial/01_Jupyter_notebooks.ipynb` and double-click to launch it.
-3. Follow the instructions in [Using git with `dea-notebooks`](https://github.com/GeoscienceAustralia/dea-notebooks/wiki#using-git-with-dea-notebooks) to start writing your own notebooks or contribute back to the repository using `git` or Github.
+3. Follow the instructions in [Using git with DEA Notebooks](https://github.com/GeoscienceAustralia/dea-notebooks/wiki#using-git-with-dea-notebooks) to start writing your own notebooks or contribute back to the repository using `git` or Github.
 
 ## Getting started on the NCI
 
@@ -30,7 +30,7 @@
         * `rs0` (to use legacy Landsat data)
         * `fk4` (to use derived DEA products, e.g. WOfS, Fractional Cover, NIDEM)
 2. Follow instructions here to [set up the Virtual Desktop Infrastructure/VDI and install DEA](https://docs.dea.ga.gov.au/setup/NCI/install.html)
-3. Follow the instructions in [Using git with `dea-notebooks`](https://github.com/GeoscienceAustralia/dea-notebooks/wiki#using-git-with-dea-notebooks) to start writing your own notebooks or contribute back to the repository using `git` or Github.
+3. Follow the instructions in [Using git with DEA Notebooks](https://github.com/GeoscienceAustralia/dea-notebooks/wiki#using-git-with-dea-notebooks) to start writing your own notebooks or contribute back to the repository using `git` or Github.
 
 ## Using git with DEA Notebooks
 
