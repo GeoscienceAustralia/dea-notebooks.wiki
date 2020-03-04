@@ -17,7 +17,7 @@
 
 1. Sign up to the DEA Sandbox JupyterLab environment using your email and log in [using the guide here](https://docs.dea.ga.gov.au/setup/sandbox.html). This may take ~5 minutes if this is the first time signing in to the Sandbox.
 2. One you are logged in to the Sandbox, you will be presented with a selection of ready-made Jupyter notebooks in the Sandbox's built-in file browser which will walk you through getting started with DEA. Browse to find a notebook you want to run (e.g. `Tutorial/01_Jupyter_notebooks.ipynb` and double-click to launch it.
-3. Follow one of the options in [Advanced: contributing back](https://github.com/GeoscienceAustralia/dea-notebooks/wiki#advanced-contributing-back) to start writing your own notebooks or contribute back to the repository using `git` or Github.
+3. Follow one of the options in [Advanced: using git](https://github.com/GeoscienceAustralia/dea-notebooks/wiki#advanced-using-git) to start writing your own notebooks or contribute back to the repository using `git` or Github.
 
 ## Getting started on the NCI
 
@@ -30,9 +30,9 @@
         * `rs0` (to use legacy Landsat data)
         * `fk4` (to use derived DEA products, e.g. WOfS, Fractional Cover, NIDEM)
 2. Follow instructions here to [set up the Virtual Desktop Infrastructure/VDI and install DEA](https://docs.dea.ga.gov.au/setup/NCI/install.html)
-3. Follow one of the options in [Advanced: contributing back](https://github.com/GeoscienceAustralia/dea-notebooks/wiki#advanced-contributing-back) to start writing your own notebooks or contribute back to the repository using `git` or Github.
+3. Follow one of the options in [Advanced: using git](https://github.com/GeoscienceAustralia/dea-notebooks/wiki#advanced-using-git) to start writing your own notebooks or contribute back to the repository using `git` or Github.
 
-## Advanced: contributing back
+## Advanced: using git
 
 1. The previous steps allow you to load and run existing notebooks. To be able to write your own analyses and contribute back to the `dea-notebooks` repository, follow either of the following guides on either the NCI or Sandbox to get started with git or Github:
     * [DEA notebooks using git](https://github.com/GeoscienceAustralia/dea-notebooks/wiki/Guide-to-using-DEA-Notebooks-with-git): Git is a version-control software designed to help track changes to files and collaborate with multiple users on a project. Using git is the recommended workflow for working with `dea-notebooks` as it makes it easy to stay up to date with the latest versions of functions and code, and makes it impossible to lose your work.
