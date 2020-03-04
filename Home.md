@@ -32,7 +32,7 @@
 2. Follow instructions here to [set up the Virtual Desktop Infrastructure/VDI and install DEA](https://docs.dea.ga.gov.au/setup/NCI/install.html)
 3. Follow one of the options in [Advanced: using git](https://github.com/GeoscienceAustralia/dea-notebooks/wiki#advanced-using-git) to start writing your own notebooks or contribute back to the repository using `git` or Github.
 
-## Advanced: using git
+## Using git with `dea-notebooks`
 
 1. The previous steps allow you to load and run existing notebooks. To be able to write your own analyses and contribute back to the `dea-notebooks` repository, follow either of the following guides on either the NCI or Sandbox to get started with git or Github:
     * [DEA notebooks using git](https://github.com/GeoscienceAustralia/dea-notebooks/wiki/Guide-to-using-DEA-Notebooks-with-git): Git is a version-control software designed to help track changes to files and collaborate with multiple users on a project. Using git is the recommended workflow for working with `dea-notebooks` as it makes it easy to stay up to date with the latest versions of functions and code, and makes it impossible to lose your work.
