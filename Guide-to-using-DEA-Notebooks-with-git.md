@@ -60,6 +60,12 @@ To get your own copy of the repository:
 
 > **Important:** If this is your first time using `dea-notebooks`, you will probably receive a `remote: Permission to GeoscienceAustralia/dea-notebooks.git denied` error. To resolve this, an existing member of `dea-notebooks` will need to invite you to the repository (`Settings > Collaborators and Teams > Search by username, full name or email address > Add Collaborator`)
 
+> **Important:** If you get the error message: `remote: Invalid username or password.
+fatal: Authentication failed for 'https://github.com/GeoscienceAustralia/dea-notebooks.git/'` You will need to complete the following before trying to push:
+
+7. Go to your git account settings by logging in to github, clicking your profile picture in the top right corner of the screen > `Settings > Developer Settings > Personal Access Tokens > Generate New Token`. Save the token (a string of letters and numbers) in a safe file somewhere (like in a password manager). If you lose this you can just regenerate it again. Now you can `git push` and when git asks for your user name and password in the sandbox you enter your GitHub username e.g. `BexDunn` and instead of entering your GitHub password, enter your token string e.g. `3i4htrou3wiht9873yp98tysiduhgiusdhfouyho87rtiouhihrego7wery` 
+
+
 ## Creating a pull request to add content to `develop`
 
 Work can be added to the `develop` branch using a "pull request". A pull request will take all changes made to a branch and merge this into another branch (typically, `develop`). Because we don't always want all changes on a branch to be merged in, we need to first create a temporary pull request branch containing only the changes we want.
