@@ -27,7 +27,7 @@ To get your own copy of the repository:
 
 4. Clone the notebooks repository by typing:
 
-    `git clone --depth 1 https://github.com/GeoscienceAustralia/dea-notebooks.git`
+    `git clone https://github.com/GeoscienceAustralia/dea-notebooks.git`
 
 
 5. Enter the notebooks directory by typing:
