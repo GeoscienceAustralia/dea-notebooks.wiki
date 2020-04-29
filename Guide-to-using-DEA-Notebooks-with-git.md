@@ -11,9 +11,10 @@ The guide is currently split into two sections:
 # Guide to using Git on the DEA Sandbox
 
 ## Setup
-On launch, the sandbox is pre-populated with notebooks from the `dea-notebooks` repo.
-Specifically, with copies of the notebooks in the `DEA_Sandbox` folder on the master branch.
-However, for development and review, you'll need your own copy of the `dea-notebooks` repo that won't be overwritten by the sandbox's launch behavior. **WARNING** if you don't do this, you'll lose all your stuff when the repo gets updated, which happens at unpredictable intervals.
+On launch, the sandbox is pre-populated with notebooks from the `master` branch of the `dea-notebooks` repository.
+However, for development and review, you'll need your own copy of the `dea-notebooks` repository that won't be overwritten by the Sandbox's launch behavior. 
+
+> **Warning:** If you do not create a new copy of the `dea-notebooks` repository, any changes you make to notebooks or code will be lost each time you launch the Sandbox.
 
 To get your own copy of the repository:
 1. Open a terminal from the JupyterLab Launcher (click the "+" New Launcher button on the top-left of JupyterLab, then click "Other > Terminal")
