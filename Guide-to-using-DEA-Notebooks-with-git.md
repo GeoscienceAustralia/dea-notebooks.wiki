@@ -35,6 +35,17 @@ To get your own copy of the repository:
 
     `cd dea-notebooks`
 
+## Getting latest updates
+
+If you just cloned the repository, you should have an up-to-date set of notebooks. 
+However, it is worth using `git pull` regularly to keep your repository up to date.
+
+First we check out the `develop` branch, then pull in any recent changes:
+
+```
+git checkout develop
+git pull
+```
 
 ## Starting a new branch
 1. Start a new branch (using `develop` as the base) by typing the command below (replace `branch_to_work_on` with a name of your choice)
