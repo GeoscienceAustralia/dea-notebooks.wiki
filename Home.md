@@ -31,13 +31,3 @@
         * `fk4` (to use derived DEA products, e.g. WOfS, Fractional Cover, NIDEM)
 2. Follow instructions here to [set up the Virtual Desktop Infrastructure/VDI and install DEA](https://docs.dea.ga.gov.au/setup/NCI/install.html)
 3. Follow the instructions in [Using git with DEA Notebooks](https://github.com/GeoscienceAustralia/dea-notebooks/wiki/Guide-to-using-DEA-Notebooks-with-git) to start writing your own notebooks or contribute back to the repository using `git` or Github.
-
-## Using git with DEA Notebooks
-
-1. The previous steps allow you to load and run existing notebooks. To be able to write your own analyses and contribute back to the `dea-notebooks` repository, follow this guide to get started with git:
-    * [DEA notebooks using git](https://github.com/GeoscienceAustralia/dea-notebooks/wiki/Guide-to-using-DEA-Notebooks-with-git): Git is a version-control software designed to help track changes to files and collaborate with multiple users on a project. Using git is the recommended workflow for working with `dea-notebooks` as it makes it easy to stay up to date with the latest versions of functions and code, and makes it impossible to lose your work.
-
-> Note: Alternatively, the Github website can be used to upload and modify the DEA Notebooks repository directly. This can be a simple way to get started with git (see the [Guide to using DEA Notebooks with the Github website](https://github.com/GeoscienceAustralia/dea-notebooks/wiki/Guide-to-using-DEA-Notebooks-with-the-Github-website) here).
-
-2. When writing notebooks for your own analyses, copy and rename the [DEA Notebooks template notebook](https://github.com/GeoscienceAustralia/dea-notebooks/blob/master/DEA_notebooks_template.ipynb). This template has been developed to make it easier to create new notebooks that meet all pull request checklist requirements. The template notebook contains a simple structure and useful general advice on writing and formatting Jupyter notebooks. 
-
