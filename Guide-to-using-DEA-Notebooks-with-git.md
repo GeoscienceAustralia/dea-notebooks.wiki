@@ -1,10 +1,14 @@
 If you're developing notebooks for `dea-notebooks`, or reviewing someone's work there, it's useful to work with Git to track and push changes. 
 This guide covers how to get set up with Git, along with how to use Git for development and review.
 
+
+
 The guide is currently split into two sections:
 
 1. [Guide to using Git on the DEA Sandbox](https://github.com/GeoscienceAustralia/dea-notebooks/wiki/Guide-to-using-DEA-Notebooks-with-git#guide-to-using-git-on-the-dea-sandbox)
 2. [Additional tips for using Git on the NCI](https://github.com/GeoscienceAustralia/dea-notebooks/wiki/Guide-to-using-DEA-Notebooks-with-git#guide-to-using-git-on-the-nci)
+
+> Note: Alternatively, the Github website can be used to upload and modify the DEA Notebooks repository directly. This can be a simple way to get started with git (see the [Guide to using DEA Notebooks with the Github website](https://github.com/GeoscienceAustralia/dea-notebooks/wiki/Guide-to-using-DEA-Notebooks-with-the-Github-website) here).
 
 ***
 
