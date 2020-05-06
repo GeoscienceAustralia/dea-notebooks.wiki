@@ -40,7 +40,7 @@ To get your own copy of the repository:
 If you just cloned the repository, you should have an up-to-date set of notebooks. 
 However, it is worth using `git pull` regularly to keep your repository up to date.
 
-First we check out the `develop` branch, then pull in any recent changes:
+First we check out the `develop` branch (the default branch for recent updates to the repository), then pull in any recent changes:
 
 ```
 git checkout develop
