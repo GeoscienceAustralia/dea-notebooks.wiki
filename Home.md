@@ -31,3 +31,7 @@
         * `fk4` (to use derived DEA products, e.g. WOfS, Fractional Cover, NIDEM)
 2. Follow instructions here to [set up the Virtual Desktop Infrastructure/VDI and install DEA](https://docs.dea.ga.gov.au/setup/NCI/install.html)
 3. Follow the instructions in [Using git with DEA Notebooks](https://github.com/GeoscienceAustralia/dea-notebooks/wiki/Guide-to-using-DEA-Notebooks-with-git) to start writing your own notebooks or contribute back to the repository using `git` or Github.
+
+## DEA Notebooks template notebook
+
+When writing notebooks for your own analyses, copy and rename the [DEA Notebooks template notebook](https://github.com/GeoscienceAustralia/dea-notebooks/blob/master/DEA_notebooks_template.ipynb). This template has been developed to make it easier to create new notebooks that meet all pull request checklist requirements. The template notebook contains a simple structure and useful general advice on writing and formatting Jupyter notebooks. 
