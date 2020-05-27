@@ -4,4 +4,6 @@
 * [List of Jupyter Notebook tags](https://github.com/GeoscienceAustralia/dea-notebooks/wiki/List-of-tags)
 
 # Other resources
+* [DEA User Guide](https://docs.dea.ga.gov.au/)
+* [DEA Glossary](https://docs.dea.ga.gov.au/about/glossary.html)
 * [Remote sensing FAQs and links](https://github.com/GeoscienceAustralia/dea-notebooks/wiki/Remote-sensing-FAQs-and-links)
