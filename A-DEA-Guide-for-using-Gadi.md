@@ -20,14 +20,15 @@ If you’re going to be using the VDI a lot, something that might be helpful for
 
 Once you can log in to gadi either through the VDI or through a command line, there are some set up things that will be helpful. (If you aren’t sure about using the command line, see below – Help! The command line is confusing!) 
 
-The installation and software setup [page](https://docs.dea.ga.gov.au/setup/NCI/install.html) and the command line usage [page](https://docs.dea.ga.gov.au/setup/NCI/nci_basics.html) have some good advice on getting set up with dea and some settings you can do to get the required modules to load every time.   
+The installation and software setup [page](https://docs.dea.ga.gov.au/setup/NCI/install.html) and the command line usage [page](https://docs.dea.ga.gov.au/setup/NCI/nci_basics.html) have some good advice on getting set up with DEA and some settings you can do to get the required modules to load every time.   
 
 If there are other modules you would like to load, you can check for them with `module avail` and see what you already have loaded with `module list` and if there is something you would like to load you can do `module load <name of module>` and to unload `module unload <name of module>`. If you have some knowledge of how to add these to your bash or login then you can also do that so that they are loaded automatically. See the NCI [page](https://opus.nci.org.au/display/Help/Environment+Modules) for more information on modules.   
 
 Something a few people have noticed recently, especially if they already had an NCI account and then start using DEA, or if they used Raijin (Gadi’s predecessor) but haven’t used Gadi yet is that you might have some trouble because you don’t have a `.pgpass` file in your home directory. To check for this file use `ls .pgpass` or `ls -a` (to see the hidden files – if they have a dot in front of them then they are hidden, so `.pgpass` won’t show up if you just type `ls`). If this is happening to you, there are a few things to try:  
-* See if there is one in your Raijin home directory, these were migrated to Gadi 
-* See if there is one in your VDI home directory 
-* See if there is one in your Gadi home directory 
+* See if there is one in your Raijin home directory, these were migrated to Gadi. 
+* See if there is one in your VDI home directory. 
+* See if there is one in your Gadi home directory.
+ 
 Hopefully you will have one in one of these places. If you do, then copy it to the home directory where you don’t have one. Use `scp <path/to/file> <path/to/destination>`. The `.pgpass` file should be of the format described on this [page](https://www.postgresql.org/docs/9.4/libpq-pgpass.html).
 
 To run/submit a job script to Gadi you need to either `ssh` into it, or from the VDI, you can `ssh` in or run `remote-hpc-cmd init`, as described [here](https://opus.nci.org.au/display/Help/VDI+User+Guide#VDIUserGuide-4.2.PBS). 
