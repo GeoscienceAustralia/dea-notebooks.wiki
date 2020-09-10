@@ -59,7 +59,7 @@ To run a job, you need to submit a job script. So before we talk about submittin
 
 There are also a couple of options, you can include everything in the job script or you can allow for some input from the command line.  
 
-There are also a number of ways to do this and there are a few different queues available on Gadi such as normal, express and copyq. These have differing charges, for example express is x3 more expensive than the normal queue, and most of the time is probably not necessary (other than for quick debugging). 
+There are also a number of ways to do this and there are a few different [queues](https://opus.nci.org.au/display/Help/Gadi+Job+Queues) available on Gadi such as normal, express and copyq. These have differing charges, for example express is x3 more expensive than the normal queue, and most of the time is probably not necessary (other than for quick debugging). 
 
 On Gadi, your job scripts need a few additional things, most notable is the `-l storage=<project/path+project/path>`. Otherwise you will run into issues with modules and scripts being unable to be found once the job reaches the node. 
 
@@ -92,6 +92,8 @@ PBS has a lot of commands that are associated with using the queues on gadi (and
 
 To check the jobs that are currently running for yourself use `qstat`, which checks the status in the queue. Use this as `qstat -u $USER` or `qstat -u <username>`. The jobs you have running or in the queue will be listed. If none are listed, then you have no jobs running. If the job has a `Q` next to it then it is in the queue, if it has a `R` it is running and if it has a `H` it is on hold. Hold happens when the project has run out of space or time, or if there is maintenance happening on the supercomputer.   
 
+You can also use `nqstat_anu`, which will give you more information about jobs on a variety of queues.
+
 ## OMG I didn’t want to run that job!!!!!! 
 
 Do not fear, there are options if you submitted the wrong job or you think it’s broken or something has gone wrong and you accidentally submitted too many jobs. 
@@ -110,7 +112,7 @@ To check on space, you can use `lqouta` and to check your usage of space `df` or
 
 If you aren’t used to doing a lot of navigating from the command line, or are getting tired of remembering a bunch of long paths to the directories that you frequently visit, you can set up some shortcuts or aliases to make navigating easier. 
 
-Create a symbolic link (a shortcut) in your home directory to your project directory. For example having a directory that links to `g/data/<project>/users/<user>/path/to/dir` in your home directory on the VDI would be handy. There is some info on how to do this [here](https://www.cyberciti.biz/faq/creating-soft-link-or-symbolic-link/) but running `ln -s <sourcedir> <linkdir>` should work. 
+Create a symbolic link (a shortcut) in your home directory to your project directory. For example having a directory that links to `/g/data/<project>/users/<user>/path/to/dir` in your home directory on the VDI would be handy. There is some info on how to do this [here](https://www.cyberciti.biz/faq/creating-soft-link-or-symbolic-link/) but running `ln -s <sourcedir> <linkdir>` should work. 
 
 Remember that your VDI home directory is separate from your Gadi home directory. (Only the latter, and project directories, are accessible by FTP.) 
 
@@ -126,7 +128,7 @@ If you want to download/upload data from/to the sandbox to the VDI/gadi then you
 
 ## What about something from my computer 
 
-This really depends on what it is and how familiar you are with the command line and your storage arrangements on gadi. You should be able to scp something from your computer to somewhere on Gadi, but you need to know where you’re planning to put it. You could expect this command to look something like `scp <file> <username>@gadi.nci.org.au</g/data/path/to/directory>`. 
+This really depends on what it is and how familiar you are with the command line and your storage arrangements on gadi. You should be able to scp something from your computer to somewhere on Gadi, but you need to know where you’re planning to put it. You could expect this command to look something like `scp <file> <username>@gadi-dm.nci.org.au</g/data/path/to/directory>`. 
 
 You can also use FileZilla for this (available via Software Centre on your PC if you work for GA or via the internet if not). It allows you to sftp things up and down to VDI and Gadi, and you can use the data-mover queue to get big stuff up and down on Gadi faster. Handy addresses are `sftp://<you>@vdi-sftp.nci.org.au`, `sftp://<you>@gadi-dm.nci.org.au`, and `sftp://<you>@gadi.nci.org.au`. Filezilla gives you a visual interface with folder structures so is handy for getting stuff up and down. This is also super useful if you can’t get into your VDI because you put too much stuff in your home directory and got locked out and need to clean it up before you can log in. Use port 22. 
 
