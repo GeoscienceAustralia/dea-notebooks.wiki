@@ -67,14 +67,14 @@ So the preamble to your job script will look something like:
 
     #!/bin/bash 
     #PBS -P <project> 
-    #PBS -l walltime=10:00:00 
+    #PBS -l walltime=00:30:00 
     #PBS -l ncpus=16 
     #PBS -l mem=64GB 
     #PBS -l storage =gdata/<project>+gdata/rs0+gdata/v10 
     #PBS -l software=python 
     #PBS -l wd 
 
-And after this you put in the command to run: ie `python my_script.py` 
+And after this you put in the command to run: ie `python my_script.py`. This has a walltime of 30 minutes. 
 
 You can also add these at the command line when you are submitting the job, but then you wouldn’t have them in the preamble. 
 
