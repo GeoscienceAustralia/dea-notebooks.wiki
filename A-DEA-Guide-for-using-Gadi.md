@@ -6,7 +6,7 @@ Gadi is the word for 'to search for' in the language of the Ngunnawal people, th
 
 There are resources available which discuss how to get onto gadi, see this [page](https://docs.dea.ga.gov.au/setup/NCI/README.html). 
 
-First, you need to have an account with the National Computational Infrastructure (NCI), and the instructions to do that can be found [here] (https://docs.dea.ga.gov.au/setup/NCI/README.html). 
+First, you need to have an account with the National Computational Infrastructure (NCI), and the instructions to do that can be found [here](https://docs.dea.ga.gov.au/setup/NCI/README.html). 
 
 Once you have an account you can request access to the projects that you will need to be a part of. This is so that you can access storage space, data, and the time to run jobs. 
 
