@@ -156,3 +156,15 @@ The above instructions should work for setting up Git on both the DEA Sandbox an
 
 * To get started with `dea-notebooks` using git on the NCI, the first step is to clone this repository to a suitable location. This will most likely be a location you can access on the VDI, so you can easily work with your notebooks. Note that this repo is likely to become quite large, so make sure you have enough space in the location you clone the repository to (i.e. probably not your home directory, but a directory on `/g/data/` should be perfect). 
 * If you haven't used Git on the VDI before, you will need to set up some SSH keys before you will be able to clone the repository. To set up the SSH keys, follow the instructions [here](https://help.github.com/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent/) to generate an ssh key pair in your home directory on the vdi. You will need to generate the key, register it with your `ssh` agent, and then [add the newly generated id_rsa.pub public key to your GitHub account](https://help.github.com/articles/adding-a-new-ssh-key-to-your-github-account/). 
+
+> Note: Some VDI users have encountered an issue with the Firefox browser freezing when attempting to launch JupyterLab. This is associated with having a large Git repository (e.g. DEA Notebooks) in JupyterLab's working directory which leads to issues with the `jupyterlab_git` extension. A workaround for this issue is to disable this extension before launching JupyterLab: to do this, add the following line to the bash script you use to launch JupyterLab, e.g.:
+```
+module use /g/data/v10/public/modules/modulefiles
+module load dea
+
+jupyter serverextension disable jupyterlab_git
+
+jupyter lab
+```
+
+
