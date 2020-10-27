@@ -31,6 +31,7 @@
         * `rs0` (to use legacy Landsat data)
         * `fk4` (to use derived DEA products, e.g. WOfS, Fractional Cover, NIDEM)
 2. Follow instructions here to [set up the Virtual Desktop Infrastructure/VDI and install DEA](https://docs.dea.ga.gov.au/setup/NCI/install.html)
+   * If you run into problems with the VDI, check the latest [FAQ](https://opus.nci.org.au/display/Help/4.+VDI+FAQ)
 3. Follow the instructions in [Using git with DEA Notebooks](https://github.com/GeoscienceAustralia/dea-notebooks/wiki/Guide-to-using-DEA-Notebooks-with-git) to start writing your own notebooks or contribute back to the repository using `git` or Github.
 
 ## DEA Notebooks template notebook
