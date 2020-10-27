@@ -165,4 +165,4 @@ bash -c "module use /g/data/v10/public/modules/modulefiles && module load dea &&
 ```
 jupyter serverextension disable jupyterlab_git
 ```
-
+> **Troubleshooting:** Some VDI users have experienced errors after the new VDI release on 26/10/2020. Check out the (VDI FAQ)[https://opus.nci.org.au/display/Help/4.+VDI+FAQ] for help on this issue
