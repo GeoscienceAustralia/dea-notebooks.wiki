@@ -12,7 +12,7 @@ The guide is currently split into two sections:
 # Guide to using Git on the DEA Sandbox
 
 ## Setup
-On launch, the sandbox is pre-populated with notebooks from the `master` branch of the `dea-notebooks` repository.
+On launch, the sandbox is pre-populated with notebooks from the `stable` branch of the `dea-notebooks` repository.
 However, for development and review, you'll need your own copy of the `dea-notebooks` repository that won't be overwritten by the Sandbox's launch behavior. 
 
 > **Warning:** If you do not create a new copy of the `dea-notebooks` repository, any changes you make to notebooks or code will be lost each time you launch the Sandbox.
