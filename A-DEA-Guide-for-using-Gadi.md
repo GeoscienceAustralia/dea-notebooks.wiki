@@ -10,11 +10,14 @@ First, you need to have an account with the National Computational Infrastructur
 
 Once you have an account you can request access to the projects that you will need to be a part of. This is so that you can access storage space, data, and the time to run jobs. 
 
-The above link also has information about the Virtual Desktop Interface (VDI). This is one of the best ways to access the NCI, especially if your machine does not have native terminal and `ssh` abilities. This [page](https://docs.dea.ga.gov.au/setup/NCI/README.html) has information about how to set up the VDI.
+The above link also has information about the Virtual Desktop Interface (VDI). This is one of the best ways to access the NCI, especially if your machine does not have native terminal and `ssh` abilities. This [page](https://docs.dea.ga.gov.au/setup/NCI/README.html) has information about how to set up the VDI. There was a new version of the VDI released by NCI on 28/10/2020, there is an [FAQ page](https://opus.nci.org.au/display/Help/4.+VDI+FAQ) if you are having issues now that this has been updated.
 
 Once you are onto the VDI you can open a terminal and `ssh` into Gadi with `ssh gadi` and then entering your NCI password. This is often necessary if you want to launch jobs. For more information, see this [page](https://docs.dea.ga.gov.au/setup/NCI/README.html).  
 
-If you’re going to be using the VDI a lot, something that might be helpful for you is to get the system monitor blocks to appear at the top of your screen, these tell you the memory usage and other handy features - right click the bar at the top of the screen, look for an option that says properties or similar, then select which you would like to have displayed on the top of your VDI.
+If you’re going to be using the VDI a lot, something that might be helpful for you is to get the system monitor blocks to appear at the top of your screen, these tell you the memory usage and other handy features - go to this [page](https://extensions.gnome.org/extension/120/system-monitor/) and install the Firefox extension it asks for, refresh the page, toggle the On/Off button to get the blocks to show up. If you were using the old VDI and had some desktop icons that you would like to have again, there are a couple of things you can do:
+* Move the files from your ~/old_vdi_home/Desktop folder to ~/.local/share/applications
+* At this point they should show up in the 'Applications' menu, probably in the 'Other' submenu.
+* You can restart the gnome-shell by pressing Alt+F2 and then typing in either "restart" 
 
 # Okay I can log in, now what? 
 
@@ -22,12 +25,13 @@ Once you can log in to gadi either through the VDI or through a command line, th
 
 The installation and software setup [page](https://docs.dea.ga.gov.au/setup/NCI/install.html) and the command line usage [page](https://docs.dea.ga.gov.au/setup/NCI/nci_basics.html) have some good advice on getting set up with DEA and some settings you can do to get the required modules to load every time.   
 
-If there are other modules you would like to load, you can check for them with `module avail` and see what you already have loaded with `module list` and if there is something you would like to load you can do `module load <name of module>` and to unload `module unload <name of module>`. If you have some knowledge of how to add these to your bash or login then you can also do that so that they are loaded automatically. See the NCI [page](https://opus.nci.org.au/display/Help/Environment+Modules) for more information on modules.   
+If there are other modules you would like to load, you can check for them with `module avail` and see what you already have loaded with `module list` and if there is something you would like to load you can do `module load <name of module>` and to unload `module unload <name of module>`. If you have some knowledge of how to add these to your `bash` or `login` then you can also do that so that they are loaded automatically. See the NCI [page](https://opus.nci.org.au/display/Help/Environment+Modules) for more information on modules.   
 
-Something a few people have noticed recently, especially if they already had an NCI account and then start using DEA, or if they used Raijin (Gadi’s predecessor) but haven’t used Gadi yet is that you might have some trouble because you don’t have a `.pgpass` file in your home directory. To check for this file use `ls .pgpass` or `ls -a` (to see the hidden files – if they have a dot in front of them then they are hidden, so `.pgpass` won’t show up if you just type `ls`). If this is happening to you, there are a few things to try:  
-* See if there is one in your Raijin home directory, these were migrated to Gadi. 
-* See if there is one in your VDI home directory. 
-* See if there is one in your Gadi home directory.
+Something a few people have noticed recently, especially if they already had an NCI account and then start using DEA, or if they used Raijin (Gadi’s predecessor) but haven’t used Gadi yet (or after the VDI update), is that you might have some trouble because you don’t have a `.pgpass` file in your home directory. To check for this file use `ls .pgpass` or `ls -a` (to see the hidden files – if they have a dot in front of them then they are hidden, so `.pgpass` won’t show up if you just type `ls`). If this is happening to you, there are a few things to try:  
+* See if there is one in your Raijin `home` directory, these were migrated to Gadi. 
+* See if there is one in your VDI `home` directory.
+* See if there is one in your VDI `old_vdi_home` directory. 
+* See if there is one in your Gadi `home` directory.
  
 Hopefully you will have one in one of these places. If you do, then copy it to the home directory where you don’t have one. Use `scp <path/to/file> <path/to/destination>`. The `.pgpass` file should be of the format described on this [page](https://www.postgresql.org/docs/9.4/libpq-pgpass.html).
 
