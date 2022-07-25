@@ -97,7 +97,7 @@ The two products we have loaded into our workbench provide clean, cloud-free dat
 
 ![image](https://user-images.githubusercontent.com/17680388/180709012-47eb1851-4379-444f-87ab-969f65df1306.png)
 
-> **Task:** Using the instructions under [Changing styles](#changing-styles), swap the styles of our low and high tide imagery to `False colour` or any other option in the list, then compare then using the screen splitter.
+> **Task:** Using the instructions under [Changing styles](#changing-styles), swap the styles of our low and high tide imagery to `False colour` or any other option in the list, then compare them using the screen splitter.
 
 
 
