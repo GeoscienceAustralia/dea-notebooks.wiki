@@ -6,7 +6,7 @@ In the coastal space, this includes [annual shoreline and coastal erosion mappin
 
 [![Foo](https://user-images.githubusercontent.com/17680388/180677164-aae24619-8de2-4ae8-9a0c-a5876dabf6ff.png)](https://www.dea.ga.gov.au/products/sea-ocean-coast)
 
-# DEA Maps
+# Part 1: Exploring data with DEA Maps
 
 [Digital Earth Australia (DEA) Maps](https://maps.dea.ga.gov.au/) is a website for interactive map-based access to DEA's satellite data products.
 
@@ -68,6 +68,29 @@ Sentinel-2 imagery goes back to 2015. However, to understand Australia's changin
 
 ![image](https://user-images.githubusercontent.com/17680388/180702754-4792a5ec-4b2b-461d-b213-863f212c699f.png)
 
+2. Use the date selector on the workbench or the timeline slider beneath the map to explore Landsat imagery from 1986 to 2022. The imagery will appear lower more pixelated than Sentinel-2 imagery due to the lower resolution (30 metre vs 10 metre pixels); to compare the imagery, try toggling the **DEA Surface Reflectance (Landsat)** layer on and off using the checkbox on the workbench:
+
+![image](https://user-images.githubusercontent.com/17680388/180704728-ce2ca662-36a5-4d1b-af9b-1192b84b11c7.png)
+
+> **Note:** Some imagery between 2003 and 2022 will be affected by horizontal stripes of missing data, due to an instrument failure on Landsat 7. 
+
+## Controlling for tide
+
+As you explored different satellite images from across the past few decades, you may have noticed these capture the coastline across a wide range of tide conditions. For example, at low tide Sentinel-2 and Landsat capture large areas of exposed tidal flats that are completely obscured at high tide. The effect of tide can make it extremely difficult to monitor coastal environments using satellite imagery - but by combining satellite data with information from tide modelling, we can provide powerful new insights into our coastlines.
+
+1. First click `Remove all` to clear our map workbench:
+
+![image](https://user-images.githubusercontent.com/17680388/180705934-4073d1a1-2826-42fa-8e4d-14f134e507b3.png)
+
+2. As before, click `Explore map data` to open the data catalogue, but this time navigate to `Sea, ocean and coast`, then `DEA High and Low Tide Imagery (HLTC)`.
+
+![image](https://user-images.githubusercontent.com/17680388/180706682-5344ff06-d28f-4546-8f3e-a0de287118f8.png)
+
+3. Click on **DEA Low Tide Imagery (Landsat)** product and then click `Add to the map`, then click on the **DEA High Tide Imagery (Landsat)** and click `Add to the map`.
+
+
+
+
 
 ***
 > # _BREAK - 5 minutes_
@@ -75,7 +98,7 @@ Sentinel-2 imagery goes back to 2015. However, to understand Australia's changin
 > _Get registered on the DEA Sandbox ([see below](#registering-for-the-dea-sandbox)), explore DEA Maps, or ask questions!_
 ***
 
-# DEA Sandbox
+# Part 2: Analysing data in the cloud with the DEA Sandbox
 
 ##  Registering for the DEA Sandbox
 
