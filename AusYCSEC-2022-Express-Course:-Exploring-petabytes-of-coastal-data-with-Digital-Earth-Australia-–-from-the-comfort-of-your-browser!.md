@@ -25,7 +25,7 @@ To explore the data available on DEA Maps:
 ***
 > # _BREAK - 10 minutes_
 
-> _Get registered on the DEA Sandbox (see below), explore DEA Maps, or ask questions!_
+> _Get registered on the DEA Sandbox ([see below](#registering-for-the-dea-sandbox)), explore DEA Maps, or ask questions!_
 ***
 
 # 2. DEA Sandbox
