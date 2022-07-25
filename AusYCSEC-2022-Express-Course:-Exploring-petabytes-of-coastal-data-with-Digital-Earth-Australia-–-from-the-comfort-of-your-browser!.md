@@ -82,11 +82,25 @@ As you explored different satellite images from across the past few decades, you
 
 ![image](https://user-images.githubusercontent.com/17680388/180705934-4073d1a1-2826-42fa-8e4d-14f134e507b3.png)
 
-2. As before, click `Explore map data` to open the data catalogue, but this time navigate to `Sea, ocean and coast`, then `DEA High and Low Tide Imagery (HLTC)`.
+2. As before, click `Explore map data` to open the data catalogue, but this time navigate to `Sea, ocean and coast`, then `DEA High and Low Tide Imagery (HLTC)`. Click on **DEA Low Tide Imagery (Landsat)** product and then click `Add to the map`, then repeat this process for the **DEA High Tide Imagery (Landsat)** product.
 
-![image](https://user-images.githubusercontent.com/17680388/180706682-5344ff06-d28f-4546-8f3e-a0de287118f8.png)
+![image](https://user-images.githubusercontent.com/17680388/180707206-3e566e8f-4c41-474a-a838-1b6846c971fa.png)
 
-3. Click on **DEA Low Tide Imagery (Landsat)** product and then click `Add to the map`, then click on the **DEA High Tide Imagery (Landsat)** and click `Add to the map`.
+### Comparing low and high tide data using the Compare tool
+The two products we have loaded into our workbench provide clean, cloud-free data of how the coastal zone appears at the lowest and highest 20% of tides. To compare them, we can use the built-in `Compare` tool:
+
+1. On the right of the map, click the `Compare` button:
+
+![image](https://user-images.githubusercontent.com/17680388/180709136-0ce3b8e2-12df-4723-a5ba-8eaf9e38f734.png)
+
+2. A screen splitter will appear at the centre of the map. The workbench has also updated with orange labels to show that one of our layers will now be shown on the `Left` of the screen, and the other layer shown on the `Right`. Using your mouse, you can now grab the screen splitter in the centre of the screen, and swipe from side to side to compare our low and high tide imagery side-by-side:
+
+![image](https://user-images.githubusercontent.com/17680388/180709012-47eb1851-4379-444f-87ab-969f65df1306.png)
+
+> **Task:** Using the instructions under [Changing styles](#changing-styles), swap the styles of our low and high tide imagery to `False colour` or any other option in the list, then compare then using the screen splitter.
+
+
+
 
 
 
