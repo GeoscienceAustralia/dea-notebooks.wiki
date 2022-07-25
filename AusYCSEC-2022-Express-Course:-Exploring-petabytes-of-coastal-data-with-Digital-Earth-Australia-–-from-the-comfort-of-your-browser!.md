@@ -22,6 +22,12 @@ To explore the data available on DEA Maps:
 ![image](https://user-images.githubusercontent.com/17680388/180678907-d7d4e269-45ad-40af-aeb5-95c80f944a5b.png)
 
 
+***
+> # _BREAK - 10 minutes_
+
+> _Get registered on the DEA Sandbox (see below), explore DEA Maps, or ask questions!_
+***
+
 # 2. DEA Sandbox
 
 ##  Registering for the DEA Sandbox
@@ -33,10 +39,4 @@ The Digital Earth Australia (DEA) Sandbox is a learning and analysis environment
 ![image](https://user-images.githubusercontent.com/17680388/180675589-409bd4f7-e4d8-4538-961b-dd4fc4038a5e.png)
 
 After signing in, the DEA Sandbox will prepare an interactive environment for you. All necessary software is provided as part of this environment, so no additional installation or configuration is required.
-
-***
-> # _BREAK - 10 minutes_
-
-> _Get registered on the DEA Sandbox, explore DEA Maps, or ask questions!_
-***
 
