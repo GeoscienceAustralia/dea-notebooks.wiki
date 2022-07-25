@@ -7,7 +7,7 @@ In the coastal space, this includes [annual shoreline and coastal erosion mappin
 [![Foo](https://user-images.githubusercontent.com/17680388/180677164-aae24619-8de2-4ae8-9a0c-a5876dabf6ff.png)](https://www.dea.ga.gov.au/products/sea-ocean-coast)
 
 
-# Getting set up  
+# 1. Getting set up  
 
 ##  Registering for the DEA Sandbox _(optional)_
 
