@@ -1,3 +1,7 @@
-Testing testing 
+# Getting set up on the DEA Sandbox _(optional)_
 
-![image](https://user-images.githubusercontent.com/17680388/180673996-cc290226-ad4f-4ad8-900f-be24df2e6490.png)
+The Digital Earth Australia (DEA) Sandbox is a learning and analysis environment for getting started with DEA data and our [Open Data Cube](https://www.dea.ga.gov.au/about/open-data-cube). As well as a Beginner's guide, it includes worked examples for loading DEA's satellite data and coastal products.
+
+**Follow [the instructions here to register for the Digital Earth Australia Sandbox](https://docs.dea.ga.gov.au/setup/Sandbox/sandbox.html#register).** A verification code will be sent to the email address you register with.
+
+After signing in, the DEA Sandbox will prepare an interactive environment for you. All necessary software is provided as part of this environment, so no additional installation or configuration is required.
