@@ -27,23 +27,47 @@ To explore the data available on DEA Maps:
 
 ![image](https://user-images.githubusercontent.com/17680388/180699332-3d4240d5-85ec-4929-b118-baff444154d8.png)
 
-4. Click `Explore map data` on the top-left to start adding data to the map. This will bring up a view of the DEA data catalogue.
+## Adding satellite data to the map
+We can now add our first data to the map. In this example, we will load satellite imagery from the Copernicus Sentinel-2 satellites, which have captured imagery at 10 metre resolution since 2015:
+
+1. Click `Explore map data` on the top-left. This will bring up a view of the DEA data catalogue.
 
 ![image](https://user-images.githubusercontent.com/17680388/180698845-5d1428dd-fb4e-4c24-8cc6-499b9461f505.png)
 
-5. We can now add data to the map. In this example, we will load 10 m resolution satellite imagery from the Copernicus Sentinel-2 satellites. First, click on `Satellite data` to open this folder, then click on the **DEA Surface Reflectance (Sentinel-2)** product. This will show you a preview of the data we are about to load. When you are ready, click `Add to the map`.
+2. First, click on `Satellite data` to open this folder, then click on the **DEA Surface Reflectance (Sentinel-2)** product. This will show you a preview of the data we are about to load. When you are ready, click `Add to the map`.
 
 ![image](https://user-images.githubusercontent.com/17680388/180699494-52afc0b1-473d-4014-bbf5-20081c9bedb0.png)
 
-6. The **DEA Surface Reflectance (Sentinel-2)** product will now be added to the “workbench” on the left of the screen. At this point, satellite data may not display on the map - this may be because there were no Sentinel-2 images captured over this location on the selected day. To filter our satellite data to all images captured at this location, click `Filter by location`, then click on the map. You will see the filter applied in blue in the workbench on the left.
+3. The **DEA Surface Reflectance (Sentinel-2)** product will now be added to the "workbench" on the left of the screen. At this point, satellite data may not display on the map - this may be because there were no Sentinel-2 images captured over this location on the selected day. To filter our satellite data to all images captured at this location, click `Filter by location`, then click on the map. You will see the filter applied in blue in the workbench on the left.
 
 ![image](https://user-images.githubusercontent.com/17680388/180699780-67fa7be5-3229-475a-803c-ce3da6950847.png)
 
-7. Sentinel-2 satellite data will now appear on the map. To view imagery for a different date, select a new time by clicking on the date in the workbench, or drag the time slider along the bottom of the map window.
+4. Sentinel-2 satellite data will now appear on the map. To view imagery for a different date, select a new time by clicking on the date in the workbench, or drag the time slider along the bottom of the map window.
 
 ![image](https://user-images.githubusercontent.com/17680388/180699930-ec61fc18-f773-40bd-a67a-a3e9134ac7a6.png)
 
 > **Note:** The time slider can also be used to animate satellite imagery. Click the arrow "Play" button to the left of the time slider, and control the speed of the animation using the "Play faster" and "Play slower" buttons.
+
+## Changing styles
+Data on DEA Maps often contains multiple layers for each product that can be visualised to reveal important information about the Australian coastal zone. To view these layers:
+
+1. Load a satellite dataset into your workbench and filter it to your location (e.g. follow the [Adding satellite data to the map instructions](#adding-satellite-data-to-the-map) example above). Click the white box below `Styles` to bring up a list of available styles for the dataset.
+
+![image](https://user-images.githubusercontent.com/17680388/180700796-caabdd0c-8986-4153-bb77-52b37a7e3fc1.png)
+
+2. From this menu, click `False colour - Green, SWIR, NIR`. This will display a false colour view of the satellite imagery that uses wavelengths of light that are invisible to the human eye (near and short-wave infrared). For example, water is highlighted in deep blue, while growing vegetation is shown in bright green.
+
+> **Task:** Zoom in to locate a mangrove forest north-east of Broome, and compare how mangrove vegetation appears in `Simple RGB` and `False colour`.
+
+![image](https://user-images.githubusercontent.com/17680388/180701322-8780f803-40ff-4627-9950-214e00543ee1.png)
+
+## Going further back in time with Landsat
+Sentinel-2 imagery goes back to 2015. However, to understand Australia's changing coastal environments, we often need longer-term data that covers recent decades. For this, we can use lower resolution (30 metre) data from the Landsat satellites which have captured regular data over Australia since 1986:
+
+1. Follow the [Adding satellite data to the map instructions](#adding-satellite-data-to-the-map) above, but this time select the **DEA Surface Reflectance (Landsat)** product. Once it is added to the map, use the "Filter by location" tool to filter the satellite data to Roebuck Bay.
+
+![image](https://user-images.githubusercontent.com/17680388/180702754-4792a5ec-4b2b-461d-b213-863f212c699f.png)
+
 
 ***
 > # _BREAK - 5 minutes_
