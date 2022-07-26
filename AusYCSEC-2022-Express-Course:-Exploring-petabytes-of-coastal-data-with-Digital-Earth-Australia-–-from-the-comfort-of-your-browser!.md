@@ -12,6 +12,8 @@ In the coastal space, this includes [annual shoreline and coastal erosion mappin
 * **14:10 – 14:15 AEST** [Break _(optional: register for DEA Sandbox)_](#break---5-minutes)
 * **14:15 – 14:45 AEST** [Part 3: Analysing data in the cloud with the DEA Sandbox](#part-3-analysing-data-in-the-cloud-with-the-dea-sandbox)
 
+<br>
+
 ***
 
 # Part 1: Exploring data with DEA Maps
@@ -155,9 +157,9 @@ To export data directly from DEA Maps for use in GIS software:
 
 ![image](https://user-images.githubusercontent.com/17680388/180918444-68a54820-4ccb-474d-9d9e-e2e551c9e6ed.png)
 
-***
-
 <br>
+
+***
 
 # Part 2: DEA Coastlines
 
