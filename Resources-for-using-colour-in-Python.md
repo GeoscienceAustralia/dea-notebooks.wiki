@@ -26,4 +26,5 @@
 * Upload an image to test accessibility for various forms of colourblindness: https://www.color-blindness.com/coblis-color-blindness-simulator/
 
 # Papers and essays
-* Crameri  et al. 2020, [The misuse of colour in science communication](https://doi.org/10.1038/s41467-020-19160-7)
+* Lisa Charlotte Muth, 2021: [Which color scale to use in data visualiation?](https://blog.datawrapper.de/which-color-scale-to-use-in-data-vis/)
+* Fabio Crameri, 2020: [The misuse of colour in science communication](https://doi.org/10.1038/s41467-020-19160-7)
