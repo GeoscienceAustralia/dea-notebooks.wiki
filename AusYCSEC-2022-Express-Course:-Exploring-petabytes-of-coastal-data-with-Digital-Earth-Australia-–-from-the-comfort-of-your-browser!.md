@@ -171,9 +171,9 @@ The **DEA Coastlines** product combines satellite data with tidal modelling to m
 
 ![image](https://user-images.githubusercontent.com/17680388/180927616-4db0bf85-849d-4947-985c-e48e1f86da34.png)
 
-4. For example, we could load in **Primary compartments** data from the `Australian Coastal Sediment Compartments` subfolder:
+4. For example, we could load in **Primary compartments** data from the `Australian Coastal Sediment Compartments` subfolder, and show these sediment compartments over the top of our coastal change data:
 
-![image](https://user-images.githubusercontent.com/17680388/180927842-fdaec40e-3ab8-4140-b667-c31b7d72175c.png)
+![image](https://user-images.githubusercontent.com/17680388/180932152-08a5cbe4-7c46-41f9-8ad8-2a7147ba7f2a.png)
 
 
 
