@@ -99,8 +99,20 @@ The two products we have loaded into our workbench provide clean, cloud-free dat
 
 > **Task:** Using the instructions under [Changing styles](#changing-styles), swap the styles of our low and high tide imagery to `False colour` or any other option in the list, then compare them using the screen splitter.
 
+### DEA Intertidal Elevation
+As you compare the **DEA Low Tide Imagery (Landsat)** and **DEA High Tide Imagery (Landsat)** products, you will have seen how they clearly highlight the area of the coastline between low and high tide: the intertidal zone.
 
+Using a similar approach of filtering satellite data from specific ranges of the tide, we can isolate the extents of the intertidal zone from low to high tide. Additionally, by attributing each pixel with modelled tide heights, we can also estimate the exact height at which each pixel is exposed and inundated by tidal flows. This underpins the **DEA Intertidal Elevation** product, which provides data on the elevation and extent of Australia's intertidal zone at continental scale.
 
+1. To load intertidal data, click `Explore map data`, then navigate to `Sea, ocean and coast`, then `DEA Intertidal (ITEM, NIDEM)`. When ready, click on the **DEA Intertidal Elevation (Landsat)**, then `Add to the map`.
+
+![image](https://user-images.githubusercontent.com/17680388/180901861-2c390b02-8916-4ea1-803f-0e604a7b3cce.png)
+
+2. Intertidal elevation data should now have been added to the map. Depending on your preference, set this layer to show on either the `Left` or `Right` of the splitter, or set it to `Both` to show on both sides:
+
+![image](https://user-images.githubusercontent.com/17680388/180902131-5470da7c-7dfa-42ba-a00d-3bc995f43513.png)
+
+3. Click on the yellow-green-blue intertidal pixels to obtain an estimate of the elevation of each pixel relative to Mean Sea Level:
 
 
 
