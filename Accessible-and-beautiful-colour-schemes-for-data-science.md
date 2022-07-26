@@ -1,0 +1,17 @@
+# Resources for using colour in Python
+## `viridis`
+* Included in `matplotlib`, but the best documentation is for R: https://cran.r-project.org/web/packages/viridis/vignettes/intro-to-viridis.html
+* Perceptually uniform, striking appearance
+
+## `cmocean`
+* Available as Python package for use in `matplotlib:` https://matplotlib.org/cmocean/
+* Beautiful perceptually uniform palettes, aimed particularly at water-themed applications
+
+## `colorcet`
+* Available as Python package for use in `matplotlib`: https://colorcet.holoviz.org/user_guide/
+* Extensive collection of perceptually uniform, categorical and cyclical palettes
+
+## `Scientific colour maps`
+* Available as Python package for use in `matplotlib`: https://www.fabiocrameri.ch/colourmaps/
+* Perceptually uniform, diverging and cyclical palettes
+
