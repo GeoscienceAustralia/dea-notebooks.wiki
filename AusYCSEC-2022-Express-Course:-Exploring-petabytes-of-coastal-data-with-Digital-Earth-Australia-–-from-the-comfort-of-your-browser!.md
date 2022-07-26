@@ -179,9 +179,18 @@ The **DEA Coastlines** product combines satellite data with tidal modelling to m
 
 
 ***
+\
+\
+\
+
 > # _BREAK - 5 minutes_
 
 > _Get registered on the DEA Sandbox ([see below](#registering-for-the-dea-sandbox)), explore DEA Maps, or ask questions!_
+
+\
+\
+\
+
 ***
 
 # Part 3: Analysing data in the cloud with the DEA Sandbox
