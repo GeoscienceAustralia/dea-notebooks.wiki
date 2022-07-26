@@ -181,7 +181,7 @@ The **DEA Coastlines** product combines satellite data with tidal modelling to m
 ***
 \
 \
-\
+\ 
 
 > # _BREAK - 5 minutes_
 
@@ -189,7 +189,7 @@ The **DEA Coastlines** product combines satellite data with tidal modelling to m
 
 \
 \
-\
+\ 
 
 ***
 
