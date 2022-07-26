@@ -8,4 +8,4 @@
 * [DEA Glossary](https://docs.dea.ga.gov.au/about/glossary.html)
 * [Remote sensing FAQs and links](https://github.com/GeoscienceAustralia/dea-notebooks/wiki/Remote-sensing-FAQs-and-links)
 * [DEA Guide to Using Gadi](https://github.com/GeoscienceAustralia/dea-notebooks/wiki/A-DEA-Guide-for-using-Gadi)
-* [Beautiful, accessible colour schemes for data science](https://github.com/GeoscienceAustralia/dea-notebooks/wiki/Beautiful,-accessible-colour-schemes-for-data-science)
+* [Resources for using colour in Python](https://github.com/GeoscienceAustralia/dea-notebooks/wiki/Resources-for-using-colour-in-Python)
