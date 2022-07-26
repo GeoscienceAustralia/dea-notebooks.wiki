@@ -163,9 +163,19 @@ The **DEA Coastlines** product combines satellite data with tidal modelling to m
 
 1. Close the previous DEA Maps tab, and visit the custom DEA Maps story map: https://maps.dea.ga.gov.au/story/DEACoastlines
 
-2. When the map loads, follow along with the story using the `Next` arrow. The map will automatically zoom in to explain each of the layers that make up the **DEA Coastlines** data product.
+2. When the map loads, follow along with the story map using the `Next` arrow. The map will automatically zoom in to explain each of the layers that make up the **DEA Coastlines** data product.
 
 ![image](https://user-images.githubusercontent.com/17680388/180927239-53e64f10-f4fa-4bd3-8cae-1fb43c55c4c0.png)
+
+3. When you have completed the story map, click `Explore map data`, then `Sea, ocean and coast`, then `DEA Coastlines`, then `Supplementary layers` to explore additional coastal data that can be loaded into the map: 
+
+![image](https://user-images.githubusercontent.com/17680388/180927616-4db0bf85-849d-4947-985c-e48e1f86da34.png)
+
+4. For example, we could load in **Primary compartments** data from the `Australian Coastal Sediment Compartments` subfolder:
+
+![image](https://user-images.githubusercontent.com/17680388/180927842-fdaec40e-3ab8-4140-b667-c31b7d72175c.png)
+
+
 
 
 ***
