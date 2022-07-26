@@ -20,7 +20,7 @@ In the coastal space, this includes [annual shoreline and coastal erosion mappin
 
 [Digital Earth Australia (DEA) Maps](https://maps.dea.ga.gov.au/) is a website for interactive map-based access to DEA's satellite data products.
 
-## Getting started with DEA Maps
+## 1A. Getting started with DEA Maps
 To explore the data available on DEA Maps:
 
 1. Launch DEA Maps: https://maps.dea.ga.gov.au/. A pop-up window will appear:
@@ -58,7 +58,7 @@ We can now add our first data to the map. In this example, we will load satellit
 
 > **Note:** The time slider can also be used to animate satellite imagery. Click the arrow "Play" button to the left of the time slider, and control the speed of the animation using the "Play faster" and "Play slower" buttons.
 
-## Changing styles
+## 1B. Changing styles
 Data on DEA Maps often contains multiple layers for each product that can be visualised to reveal important information about the Australian coastal zone. To view these layers:
 
 1. Load a satellite dataset into your workbench and filter it to your location (e.g. follow the [Adding satellite data to the map instructions](#adding-satellite-data-to-the-map) example above). Click the white box below `Styles` to bring up a list of available styles for the dataset.
@@ -84,7 +84,7 @@ Sentinel-2 imagery goes back to 2015. However, to understand Australia's changin
 
 > **Note:** Some imagery between 2003 and 2022 will be affected by horizontal stripes of missing data, due to an instrument failure on Landsat 7. 
 
-## Controlling for tide
+## 1C. Controlling for tide
 
 As you explored different satellite images from across the past few decades, you may have noticed these capture the coastline across a wide range of tide conditions. For example, at low tide Sentinel-2 and Landsat capture large areas of exposed tidal flats that are completely obscured at high tide. The effect of tide can make it extremely difficult to monitor coastal environments using satellite imagery - but by combining satellite data with information from tide modelling, we can provide powerful new insights into our coastlines.
 
@@ -96,7 +96,7 @@ As you explored different satellite images from across the past few decades, you
 
 ![image](https://user-images.githubusercontent.com/17680388/180707206-3e566e8f-4c41-474a-a838-1b6846c971fa.png)
 
-### Comparing low and high tide data using the Compare tool
+### 1D. Comparing low and high tide data using the Compare tool
 The two products we have loaded into our workbench provide clean, cloud-free data of how the coastal zone appears at the lowest and highest 20% of tides. To compare them, we can use the built-in `Compare` tool:
 
 1. On the right of the map, click the `Compare` button:
@@ -109,7 +109,7 @@ The two products we have loaded into our workbench provide clean, cloud-free dat
 
 > **Task:** Using the instructions under [Changing styles](#changing-styles), swap the styles of our low and high tide imagery to `False colour` or any other option in the list, then compare them using the screen splitter.
 
-### DEA Intertidal Elevation
+### 1E. DEA Intertidal Elevation
 As you compare the **DEA Low Tide Imagery (Landsat)** and **DEA High Tide Imagery (Landsat)** products, you will have seen how they clearly highlight the area of the coastline between low and high tide: the intertidal zone.
 
 Using a similar approach of filtering satellite data from specific ranges of the tide, we can isolate the extents of the intertidal zone from low to high tide. Additionally, by attributing each pixel with modelled tide heights, we can also estimate the exact height at which each pixel is exposed and inundated by tidal flows. This underpins the **DEA Intertidal Elevation** product, which provides data on the elevation and extent of Australia's intertidal zone at continental scale.
@@ -126,7 +126,7 @@ Using a similar approach of filtering satellite data from specific ranges of the
 
 ![image](https://user-images.githubusercontent.com/17680388/180920575-68194cb1-f7ec-4669-a606-a90093bfb1fd.png)
 
-## Sharing, exporting, downloading
+## 1F. Sharing, exporting, downloading
 DEA Maps allows you to easily create print-friendly views of satellite data for sharing outside the interactive website. It also allows you to create custom "share links" which preserve the exact layers you have loaded into the map.
 
 ### Creating a share link
@@ -198,7 +198,7 @@ The **DEA Coastlines** product combines satellite data with tidal modelling to m
 
 # Part 3: Analysing data in the cloud with the DEA Sandbox
 
-##  Registering for the DEA Sandbox
+##  3A. Registering for the DEA Sandbox
 
 The Digital Earth Australia (DEA) Sandbox is a learning and analysis environment for getting started with DEA data and our [Open Data Cube](https://www.dea.ga.gov.au/about/open-data-cube). As well as a Beginner's guide, it includes worked examples for loading DEA's satellite data and coastal products.
 
