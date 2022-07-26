@@ -208,3 +208,16 @@ The Digital Earth Australia (DEA) Sandbox is a learning and analysis environment
 
 After signing in, the DEA Sandbox will prepare an interactive environment for you. All necessary software is provided as part of this environment, so no additional installation or configuration is required.
 
+## 3B. Getting started with the DEA Sandbox
+
+The DEA Sandbox runs "Jupyter Notebooks", which can include interactive Python code or widgets. These "notebooks" often include a mixture of code and supporting documentation.
+
+The Sandbox interface consists of the main work area (right-hand panel), the left sidebar (containing a file browser and other useful features), and a menu bar along the top. The main work area is where Jupyter notebooks will be displayed once opened. By default, the Launcher is displayed, which allows you to create new files.
+
+![](https://docs.dea.ga.gov.au/_images/sandbox-jupyterlab-startup.png)
+
+To open your first Jupyter Notebook:
+
+1. On the file browser on the left, double click on `DEA_datasets`, then double click on `DEA Coastlines.ipynb`. The notebook will appear on the main work area on the right:
+
+![Imgur](https://i.imgur.com/bkQR6rZ.jpg)
