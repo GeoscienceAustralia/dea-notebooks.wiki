@@ -9,8 +9,8 @@ In the coastal space, this includes [annual shoreline and coastal erosion mappin
 # Express Course structure
 * 13:30 – 14:00 AEST [Part 1: Exploring data with DEA Maps](#part-1-exploring-data-with-dea-maps)
 * 14:00 – 14:10 AEST [Part 2: DEA Coastlines](#part-2-dea-coastlines)
-* 14:10 – 14:15 AEST[Break _(optional: register for DEA Sandbox)_](#break---5-minutes)
-* 14:15 – 14:45 AEST[Part 3: Analysing data in the cloud with the DEA Sandbox](#part-3-analysing-data-in-the-cloud-with-the-dea-sandbox)
+* 14:10 – 14:15 AEST [Break _(optional: register for DEA Sandbox)_](#break---5-minutes)
+* 14:15 – 14:45 AEST [Part 3: Analysing data in the cloud with the DEA Sandbox](#part-3-analysing-data-in-the-cloud-with-the-dea-sandbox)
 
 ***
 
