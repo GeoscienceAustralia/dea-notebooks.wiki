@@ -28,3 +28,6 @@
 # Papers and essays
 * Lisa Charlotte Muth, 2021: [Which color scale to use in data visualiation?](https://blog.datawrapper.de/which-color-scale-to-use-in-data-vis/)
 * Fabio Crameri, 2020: [The misuse of colour in science communication](https://doi.org/10.1038/s41467-020-19160-7)
+* Matt Hall, 2017: [No more rainbows!](https://agilescientific.com/blog/2017/12/14/no-more-rainbows)
+* EGU Blogs, 2017: [The Rainbow Colour Map (repeatedly) considered harmful](https://blogs.egu.eu/divisions/gd/2017/08/23/the-rainbow-colour-map/)
+* Robert Simmon, 2013: [Subtleties of Color](https://earthobservatory.nasa.gov/blogs/elegantfigures/2013/08/05/subtleties-of-color-part-1-of-6/)
