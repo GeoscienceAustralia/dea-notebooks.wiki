@@ -6,6 +6,14 @@ In the coastal space, this includes [annual shoreline and coastal erosion mappin
 
 [![Foo](https://user-images.githubusercontent.com/17680388/180677164-aae24619-8de2-4ae8-9a0c-a5876dabf6ff.png)](https://www.dea.ga.gov.au/products/sea-ocean-coast)
 
+# Express Course structure
+* 13:30 – 14:00 AEST [Part 1: Exploring data with DEA Maps](#part-1-exploring-data-with-dea-maps)
+* 14:00 – 14:10 AEST [Part 2: DEA Coastlines](#part-2-dea-coastlines)
+* 14:10 – 14:15 AEST[Break _(optional: register for DEA Sandbox)_](#break---5-minutes)
+* 14:15 – 14:45 AEST[Part 3: Analysing data in the cloud with the DEA Sandbox](#part-3-analysing-data-in-the-cloud-with-the-dea-sandbox)
+
+***
+
 # Part 1: Exploring data with DEA Maps
 
 [Digital Earth Australia (DEA) Maps](https://maps.dea.ga.gov.au/) is a website for interactive map-based access to DEA's satellite data products.
@@ -114,9 +122,7 @@ Using a similar approach of filtering satellite data from specific ranges of the
 
 3. Click on the yellow-green-blue intertidal pixels to obtain an estimate of the elevation of each pixel relative to Mean Sea Level:
 
-
-
-
+![image](https://user-images.githubusercontent.com/17680388/180920575-68194cb1-f7ec-4669-a606-a90093bfb1fd.png)
 
 ## Sharing, exporting, downloading
 DEA Maps allows you to easily create print-friendly views of satellite data for sharing outside the interactive website. It also allows you to create custom "share links" which preserve the exact layers you have loaded into the map.
@@ -135,7 +141,7 @@ DEA Maps allows you to easily create print-friendly views of satellite data for 
 
 ### Exporting data
 
-> **Note**: This method is suitable for exporting small areas of data (e.g. 10 x 10 km). For larger data loads, please use the DEA Sandbox instead ([see Part 2](#part-2-analysing-data-in-the-cloud-with-the-dea-sandbox))
+> **Note**: This method is suitable for exporting small areas of data (e.g. 10 x 10 km). For larger data loads, please use the DEA Sandbox instead ([see Part 2](#part-3-analysing-data-in-the-cloud-with-the-dea-sandbox))
 
 To export data directly from DEA Maps for use in GIS software:
 
@@ -149,13 +155,17 @@ To export data directly from DEA Maps for use in GIS software:
 
 ![image](https://user-images.githubusercontent.com/17680388/180918444-68a54820-4ccb-474d-9d9e-e2e551c9e6ed.png)
 
+# Part 2: DEA Coastlines
+
+
+
 ***
 > # _BREAK - 5 minutes_
 
 > _Get registered on the DEA Sandbox ([see below](#registering-for-the-dea-sandbox)), explore DEA Maps, or ask questions!_
 ***
 
-# Part 2: Analysing data in the cloud with the DEA Sandbox
+# Part 3: Analysing data in the cloud with the DEA Sandbox
 
 ##  Registering for the DEA Sandbox
 
