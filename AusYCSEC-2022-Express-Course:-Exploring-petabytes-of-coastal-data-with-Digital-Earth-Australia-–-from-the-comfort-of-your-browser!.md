@@ -221,3 +221,9 @@ To open your first Jupyter Notebook:
 1. On the file browser on the left, double click on `DEA_datasets`, then double click on `DEA Coastlines.ipynb`. The notebook will appear on the main work area on the right:
 
 ![Imgur](https://i.imgur.com/bkQR6rZ.jpg)
+
+2. Jupyter Notebooks work by "running" cells containing code. To run a cell, scroll down and click inside the box beneath `Load packages`. This cell will load in code that we need for our analysis. When ready, click the small arrow above the notebook (▶), or type `Shift enter`.
+
+![](https://i.imgur.com/gqBHuYc.jpg)
+
+3. The empty `[ ]` to the left of the cell will first change to an asterisk `[*]` to show the cell is running, then change to a number `[1]` that tells you that the cell has run successfully:
