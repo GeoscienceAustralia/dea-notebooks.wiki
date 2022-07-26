@@ -7,10 +7,10 @@ In the coastal space, this includes [annual shoreline and coastal erosion mappin
 [![Foo](https://user-images.githubusercontent.com/17680388/180677164-aae24619-8de2-4ae8-9a0c-a5876dabf6ff.png)](https://www.dea.ga.gov.au/products/sea-ocean-coast)
 
 # Express Course structure
-* 13:30 – 14:00 AEST [Part 1: Exploring data with DEA Maps](#part-1-exploring-data-with-dea-maps)
-* 14:00 – 14:10 AEST [Part 2: DEA Coastlines](#part-2-dea-coastlines)
-* 14:10 – 14:15 AEST [Break _(optional: register for DEA Sandbox)_](#break---5-minutes)
-* 14:15 – 14:45 AEST [Part 3: Analysing data in the cloud with the DEA Sandbox](#part-3-analysing-data-in-the-cloud-with-the-dea-sandbox)
+* **13:30 – 14:00 AEST** [Part 1: Exploring data with DEA Maps](#part-1-exploring-data-with-dea-maps)
+* **14:00 – 14:10 AEST** [Part 2: DEA Coastlines](#part-2-dea-coastlines)
+* **14:10 – 14:15 AEST** [Break _(optional: register for DEA Sandbox)_](#break---5-minutes)
+* **14:15 – 14:45 AEST** [Part 3: Analysing data in the cloud with the DEA Sandbox](#part-3-analysing-data-in-the-cloud-with-the-dea-sandbox)
 
 ***
 
