@@ -145,9 +145,9 @@ To export data directly from DEA Maps for use in GIS software:
 
 2. Follow the instructions in the pop-up by clicking twice on the map to draw a rectangle. When done, press `Download extent`.
 
-![image](https://user-images.githubusercontent.com/17680388/180917856-64f63ca8-49ef-45d1-99a0-a44c7b3c2439.png)
-
 3. Data for this extent will be downloaded to your PC as a georeferenced GeoTIFF file. This data can now be loaded into GIS software like QGIS or ArcGIS.
+
+![image](https://user-images.githubusercontent.com/17680388/180918444-68a54820-4ccb-474d-9d9e-e2e551c9e6ed.png)
 
 ***
 > # _BREAK - 5 minutes_
