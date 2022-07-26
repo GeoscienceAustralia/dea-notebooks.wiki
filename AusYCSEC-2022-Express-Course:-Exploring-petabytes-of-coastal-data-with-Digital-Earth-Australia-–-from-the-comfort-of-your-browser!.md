@@ -155,6 +155,10 @@ To export data directly from DEA Maps for use in GIS software:
 
 ![image](https://user-images.githubusercontent.com/17680388/180918444-68a54820-4ccb-474d-9d9e-e2e551c9e6ed.png)
 
+***
+
+<br>
+
 # Part 2: DEA Coastlines
 
 The previous examples demonstrate how tide modelling can be compared with satellite imagery to learn more about the extent and topography of the intertidal zone. Information about tides can also be used to help map how Australia's coastline has changed over the past three decades. By controlling for the effects of tide, we can more accurately identify hotspots of coastal erosion and growth through time captured in satellite imagery. 
@@ -186,6 +190,7 @@ The **DEA Coastlines** product combines satellite data with tidal modelling to m
 
 > _Get registered on the DEA Sandbox ([see below](#registering-for-the-dea-sandbox)), explore DEA Maps, or ask questions!_
 
+<br>
 
 ***
 
