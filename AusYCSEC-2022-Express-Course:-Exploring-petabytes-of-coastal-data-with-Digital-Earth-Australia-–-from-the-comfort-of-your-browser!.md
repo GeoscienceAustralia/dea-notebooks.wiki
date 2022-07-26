@@ -118,6 +118,37 @@ Using a similar approach of filtering satellite data from specific ranges of the
 
 
 
+## Sharing, exporting, downloading
+DEA Maps allows you to easily create print-friendly views of satellite data for sharing outside the interactive website. It also allows you to create custom "share links" which preserve the exact layers you have loaded into the map.
+
+### Creating a share link
+1. Load one or more satellite datasets into your workbench (e.g. follow any of the instructions above). Click `Share / Print` at the top-right of the map.
+
+2. Click `Copy` to copy a customised share link to your clipboard. When opened, this link will contain an identical view of the map containing all the layers you have loaded into the map.
+
+![image](https://user-images.githubusercontent.com/17680388/180916889-0d76f848-e172-4b15-a72b-cf0a320d535a.png)
+
+### Downloading a high quality image
+1. After clicking `Share / Print` at the top-right of the map, click `Download map (png)` to download the current map view as a PNG image file.
+
+![image](https://user-images.githubusercontent.com/17680388/180917298-b79bcd5a-1e9a-428d-bf8b-1ca04ac72f11.png)
+
+### Exporting data
+
+> **Note**: This method will export data at low resolution based on the zoom of the DEA Maps window. To access the original high resolution data, please use the DEA Sandbox instead ([see Part 2](#part-2-analysing-data-in-the-cloud-with-the-dea-sandbox))
+
+To export data directly from DEA Maps for use in GIS software:
+
+1. Load a dataset into your workbench. Click the three vertical dots on the dataset (`Show more actions`), then click `Export`.
+
+![image](https://user-images.githubusercontent.com/17680388/180917665-c3d47163-56b2-4f38-9d99-2395c41d44e3.png)
+
+2. Follow the instructions in the pop-up by clicking twice on the map to draw a rectangle. When done, press `Download extent`.
+
+![image](https://user-images.githubusercontent.com/17680388/180917856-64f63ca8-49ef-45d1-99a0-a44c7b3c2439.png)
+
+3. Data for this extent will be downloaded to your PC as a georeferenced GeoTIFF file. This data can now be loaded into GIS software like QGIS or ArcGIS.
+
 ***
 > # _BREAK - 5 minutes_
 
