@@ -1,4 +1,4 @@
-# Resources for using colour in Python
+# Beautiful, accessible colour schemes for data science
 ## `viridis`
 * Included in `matplotlib`, but the best documentation is for R: https://cran.r-project.org/web/packages/viridis/vignettes/intro-to-viridis.html
 * Perceptually uniform, striking appearance
