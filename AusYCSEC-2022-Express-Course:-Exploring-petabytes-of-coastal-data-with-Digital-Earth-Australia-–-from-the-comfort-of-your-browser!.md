@@ -135,7 +135,7 @@ DEA Maps allows you to easily create print-friendly views of satellite data for 
 
 ### Exporting data
 
-> **Note**: This method will export data at low resolution based on the zoom of the DEA Maps window. To access the original high resolution data, please use the DEA Sandbox instead ([see Part 2](#part-2-analysing-data-in-the-cloud-with-the-dea-sandbox))
+> **Note**: This method is suitable for exporting small areas of data (e.g. 10 x 10 km). For larger data loads, please use the DEA Sandbox instead ([see Part 2](#part-2-analysing-data-in-the-cloud-with-the-dea-sandbox))
 
 To export data directly from DEA Maps for use in GIS software:
 
