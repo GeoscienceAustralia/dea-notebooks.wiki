@@ -15,3 +15,8 @@
 * Available as Python package for use in `matplotlib`: https://www.fabiocrameri.ch/colourmaps/
 * Perceptually uniform, diverging and cyclical palettes
 
+## `ColorBrewer`
+* Included in `matplotlib`; browsable here: https://colorbrewer2.org/#type=sequential&scheme=BuGn&n=3
+* Designed for cartographic applications
+* Good categorical options
+
