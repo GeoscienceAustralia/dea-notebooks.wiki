@@ -20,3 +20,7 @@
 * Designed for cartographic applications
 * Good categorical options
 
+# Other colour tools
+
+## Coblis — Color Blindness Simulator
+* Upload an image to test accessibility for various forms of colourblindness: https://www.color-blindness.com/coblis-color-blindness-simulator/
