@@ -280,3 +280,4 @@ Code notebooks:
 * [DEA Jupyter Notebooks Github repository](https://github.com/GeoscienceAustralia/dea-notebooks/)
 * [Open Data Cube Slack channel](https://join.slack.com/t/opendatacube/shared_invite/zt-1d83om2us-Iu7LeC3iSaNYF8IjEAw8Yg) (super helpful for any technical questions)
 
+Or get in touch directly! earth.observation@ga.gov.au
