@@ -263,12 +263,12 @@ To open your first Jupyter Notebook:
 
 Interactive apps (no coding required):
 
-* `Real_world_examples > Exporting_satellite_images.ipynb`: An interactive app for exporting high quality images of satellite imagery
-* `Real_world_examples > Generating_satellite_animations.ipynb`: An interactive app for exporting time-series satellite imagery animations
+* [Real_world_examples > Exporting_satellite_images.ipynb](https://docs.dea.ga.gov.au/notebooks/Real_world_examples/Exporting_satellite_images.html): An interactive app for exporting high quality images of satellite imagery
+* [Real_world_examples > Generating_satellite_animations.ipynb](https://docs.dea.ga.gov.au/notebooks/Real_world_examples/Generating_satellite_animations.html): An interactive app for exporting time-series satellite imagery animations
 
 Code notebooks:
 
-* `DEA_datasets > DEA_High_and_Low_Tide_Imagery.ipynb`: Introduction to loading data from the **DEA High and Low Tide Imagery** products
-* `Frequently_used_code > Tidal_modelling.ipynb`: Example code for combining satellite data with tide modelling
-* `Real_world_examples > Coastal_erosion.ipynb`: Example code for extracting custom shoreline data from Landsat imagery
-* `Real_world_examples > Intertidal_elevation.ipynb`: Example code for generating intertidal elevation data from Landsat imagery
+* [DEA_datasets > DEA_High_and_Low_Tide_Imagery.ipynb](https://docs.dea.ga.gov.au/notebooks/DEA_datasets/DEA_High_and_Low_Tide_Imagery.html): Introduction to loading data from the **DEA High and Low Tide Imagery** products
+* [Frequently_used_code > Tidal_modelling.ipynb](https://docs.dea.ga.gov.au/notebooks/Frequently_used_code/Tidal_modelling.html): Example code for combining satellite data with tide modelling
+* [Real_world_examples > Coastal_erosion.ipynb](https://docs.dea.ga.gov.au/notebooks/Real_world_examples/Coastal_erosion.html): Example code for extracting custom shoreline data from Landsat imagery
+* [Real_world_examples > Intertidal_elevation.ipynb](https://docs.dea.ga.gov.au/notebooks/Real_world_examples/Intertidal_elevation.html): Example code for generating intertidal elevation data from Landsat imagery
