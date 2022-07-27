@@ -244,7 +244,7 @@ To open your first Jupyter Notebook:
 
 7. We can also extract coastal change information in bulk for a dataset containing multiple coastal transects. To try this functionality, download one of these transect files to your PC:
 
-* [test_a.geojson](https://drive.google.com/file/d/1sObjAxW5Jqvh6Qg_sYrs97T0Qf1-qnz-/view?usp=sharing)
-* [test_b.geojson](https://drive.google.com/file/d/1n6SHK8Rs1Z_c5Aq3m0Rm9mJc6kxOmd9E/view?usp=sharing)
+* [test_a.geojson](https://drive.google.com/uc?export=download&id=1sObjAxW5Jqvh6Qg_sYrs97T0Qf1-qnz-)
+* [test_b.geojson](https://drive.google.com/uc?export=download&id=1n6SHK8Rs1Z_c5Aq3m0Rm9mJc6kxOmd9E)
 
 
