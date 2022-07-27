@@ -232,6 +232,6 @@ To open your first Jupyter Notebook:
 
 4. Follow along with the content in the notebook, starting with `Loading DEA Coastlines data` and pressing `Shift-Enter` (or the ▶ button) to run cells. These sections show how to load DEA Coastlines data for a specific lat-lon box. 
 
-5. Once you have had some practice running cells, proceed to the `DEA Coastlines analysis tools` section. This section includes an interactive analysis tool for extracting coastal change data from DEA Coastlines using an interactive map. Read the instructions under `Extract shoreline data by coastal transect`, then run the cell beneath to launch the interactive app:
+5. Once you have had some practice running cells, proceed to the `DEA Coastlines analysis tools` section. This section includes an interactive analysis tool for extracting coastal change data from DEA Coastlines using an interactive map. Read the instructions under `Extract shoreline data by coastal transect`, then run the cell containing `deacoastlines.transect_app()` to launch the interactive app:
 
 ![](https://i.ibb.co/8PBNQgL/sandbox-coastlines-4.jpg)
