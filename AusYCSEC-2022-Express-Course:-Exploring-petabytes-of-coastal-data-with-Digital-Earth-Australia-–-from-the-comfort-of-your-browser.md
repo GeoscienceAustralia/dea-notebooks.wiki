@@ -1,3 +1,9 @@
+![](https://i.ibb.co/YLp154y/Slide1.jpg)
+
+![](https://i.ibb.co/pjYX4pW/Slide2.jpg)
+
+![](https://i.ibb.co/drgrSyY/Slide3.jpg)
+
 # Digital Earth Australia
 
 **[Digital Earth Australia (DEA) is a program of Geoscience Australia, an agency of the Australian Government.](https://www.dea.ga.gov.au/about)** We create free and open satellite data products for the benefit of Australia. 
@@ -272,3 +278,6 @@ Code notebooks:
 * [Frequently_used_code > Tidal_modelling.ipynb](https://docs.dea.ga.gov.au/notebooks/Frequently_used_code/Tidal_modelling.html): Example code for combining satellite data with tide modelling
 * [Real_world_examples > Coastal_erosion.ipynb](https://docs.dea.ga.gov.au/notebooks/Real_world_examples/Coastal_erosion.html): Example code for extracting custom shoreline data from Landsat imagery
 * [Real_world_examples > Intertidal_elevation.ipynb](https://docs.dea.ga.gov.au/notebooks/Real_world_examples/Intertidal_elevation.html): Example code for generating intertidal elevation data from Landsat imagery
+
+
+![](https://i.ibb.co/jbgPrLB/Slide4.jpg)
