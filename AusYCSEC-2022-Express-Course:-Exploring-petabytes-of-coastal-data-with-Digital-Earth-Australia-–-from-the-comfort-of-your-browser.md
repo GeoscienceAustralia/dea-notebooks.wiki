@@ -242,9 +242,15 @@ To open your first Jupyter Notebook:
 
 7. Press `Finish` when you are happy with the line, then press `Extract shoreline data`. A graph will appear below the map showing distances along the transect to each annual shoreline (distances will be measured from the start of the transect line you drew above).
 
-7. We can also extract coastal change information in bulk for a dataset containing multiple coastal transects. To try this functionality, download one of these transect files to your PC:
+8. We can also extract coastal change information in bulk for a dataset containing multiple coastal transects. To try this functionality, download one of these transect files to your PC:
 
 * [test_a.geojson](https://drive.google.com/uc?export=download&id=1sObjAxW5Jqvh6Qg_sYrs97T0Qf1-qnz-)
 * [test_b.geojson](https://drive.google.com/uc?export=download&id=1n6SHK8Rs1Z_c5Aq3m0Rm9mJc6kxOmd9E)
 
+9. Under the `Advanced` heading, click `Upload`. Locate one of the files above on your PC, then click `Open`.
 
+![](https://i.ibb.co/Yybz5cW/sandbox-coastlines-5.jpg)
+
+10. The map will automatically zoom to the extent of the transect data. Once you are ready, press `Extract shoreline data`. The resulting graph will now contain data on coastal change across the past 30 years for every transect in the dataset.
+
+![](https://i.ibb.co/ySDmVkB/sandbox-coastlines-6.jpg)
