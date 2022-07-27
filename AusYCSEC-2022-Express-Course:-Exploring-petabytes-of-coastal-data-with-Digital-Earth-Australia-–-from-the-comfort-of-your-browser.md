@@ -232,25 +232,29 @@ To open your first Jupyter Notebook:
 
 4. Follow along with the content in the notebook, starting with `Loading DEA Coastlines data` and pressing `Shift-Enter` (or the ▶ button) to run cells. These sections show how to load DEA Coastlines data for a specific lat-lon box. 
 
-5. Once you have had some practice running cells, proceed to the `DEA Coastlines analysis tools` section. This section includes an interactive analysis tool for extracting coastal change data from DEA Coastlines using an interactive map. Read the instructions under `Extract shoreline data by coastal transect`, then run the cell containing `deacoastlines.transect_app()` to launch the interactive app:
+## 3C. Extracting coastal change using the interactive DEA Coastlines app
+
+1. Once you have had some practice running cells, proceed to the `DEA Coastlines analysis tools` section. This section includes an interactive analysis tool for extracting coastal change data from DEA Coastlines using an interactive map. Read the instructions under `Extract shoreline data by coastal transect`, then run the cell containing `deacoastlines.transect_app()` to launch the interactive app:
 
 ![](https://i.ibb.co/8PBNQgL/sandbox-coastlines-4.jpg)
 
-6. Zoom in on the map and use the `Draw a polyline` tool on the left to draw a transect so that it crosses through a set of shorelines (see example below). Transects should be drawn in a consistent direction, e.g. starting on land and finishing over water. This ensures that results can be compared between transects.
+2. Zoom in on the map and use the `Draw a polyline` tool on the left to draw a transect so that it crosses through a set of shorelines (see example below). Transects should be drawn in a consistent direction, e.g. starting on land and finishing over water. This ensures that results can be compared between transects.
 
 ![](https://docs.dea.ga.gov.au/_images/deacoastlines_transect.jpg)
 
-7. Press `Finish` when you are happy with the line, then press `Extract shoreline data`. A graph will appear below the map showing distances along the transect to each annual shoreline (distances will be measured from the start of the transect line you drew above).
+3. Press `Finish` when you are happy with the line, then press `Extract shoreline data`. A graph will appear below the map showing distances along the transect to each annual shoreline (distances will be measured from the start of the transect line you drew above).
 
-8. We can also extract coastal change information in bulk for a dataset containing multiple coastal transects. To try this functionality, download one of these transect files to your PC:
+### Extracting coastal data along multiple transects
+
+1. We can also extract coastal change information in bulk for a dataset containing multiple coastal transects. To try this functionality, download one of these transect files to your PC:
 
 * [test_a.geojson](https://drive.google.com/uc?export=download&id=1sObjAxW5Jqvh6Qg_sYrs97T0Qf1-qnz-)
 * [test_b.geojson](https://drive.google.com/uc?export=download&id=1n6SHK8Rs1Z_c5Aq3m0Rm9mJc6kxOmd9E)
 
-9. Under the `Advanced` heading, click `Upload`. Locate one of the files above on your PC, then click `Open`.
+2. Under the `Advanced` heading, click `Upload`. Locate one of the files above on your PC, then click `Open`.
 
 ![](https://i.ibb.co/Yybz5cW/sandbox-coastlines-5.jpg)
 
-10. The map will automatically zoom to the extent of the transect data. Once you are ready, press `Extract shoreline data`. The resulting graph will now contain data on coastal change across the past 30 years for every transect in the dataset.
+3. The map will automatically zoom to the extent of the transect data. Once you are ready, press `Extract shoreline data`. The resulting graph will now contain data on coastal change across the past 30 years for every transect in the dataset.
 
 ![](https://i.ibb.co/ySDmVkB/sandbox-coastlines-6.jpg)
