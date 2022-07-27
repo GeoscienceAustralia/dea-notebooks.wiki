@@ -273,3 +273,10 @@ Code notebooks:
 * [Real_world_examples > Coastal_erosion.ipynb](https://docs.dea.ga.gov.au/notebooks/Real_world_examples/Coastal_erosion.html): Example code for extracting custom shoreline data from Landsat imagery
 * [Real_world_examples > Intertidal_elevation.ipynb](https://docs.dea.ga.gov.au/notebooks/Real_world_examples/Intertidal_elevation.html): Example code for generating intertidal elevation data from Landsat imagery
 
+# Useful resources
+
+* DEA website: https://www.dea.ga.gov.au/
+* DEA technical user guide: https://docs.dea.ga.gov.au/
+* DEA Jupyter Notebooks Github repository: https://github.com/GeoscienceAustralia/dea-notebooks/
+* Open Data Cube Slack channel (super helpful for any technical questions): https://join.slack.com/t/opendatacube/shared_invite/zt-1d83om2us-Iu7LeC3iSaNYF8IjEAw8Yg
+
