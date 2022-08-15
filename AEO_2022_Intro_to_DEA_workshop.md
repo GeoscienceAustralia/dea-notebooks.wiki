@@ -50,6 +50,7 @@
 
 ***
 **DEA dataset access**
+
 Data exporting options:
 1. DEA Maps (GSKY via NCI)
     - [maps.dea.ga.gov.au](maps.dea.ga.gov.au)
@@ -72,3 +73,32 @@ Data exporting options:
 ![image](https://user-images.githubusercontent.com/25756241/184586855-4a193256-0c79-45a7-a364-2328f1162a59.png)
 
 ***
+**Tailoring your analyses using DEA**
+
+Introduction to the DEA Sandbox
+
+1. Navigate to [https://app.sandbox.dea.ga.gov.au](https://app.sandbox.dea.ga.gov.au)
+2. Login or Sign up (providing an email address and password.
+    - If required, further instructions can be found here: [https://docs.dea.ga.gov.au/setup/Sandbox/sandbox.html#register](https://docs.dea.ga.gov.au/setup/Sandbox/sandbox.html#register)
+
+![image](https://user-images.githubusercontent.com/25756241/184588555-35d76e82-da04-48d0-843e-ddce12b9a195.png)
+
+3. In the left hand side file menu, open `Real_world_examples`
+
+![image](https://user-images.githubusercontent.com/25756241/184588648-bdaa97ff-63ed-4b6f-a4cf-b4063a5c8f0e.png)
+
+4. Work together through the following app-style workflows (continue on your own if you are feeling confident)
+    - `Exporting_satellite_images.ipynb`
+    - `Generating_satellite_animations.ipynb`
+    - `Crop_health.ipynb`
+    - `Mining_rehabilitation.ipynb`
+
+![image](https://user-images.githubusercontent.com/25756241/184589375-f0a58ab9-8a58-49ab-b169-ae018842eddd.png)
+
+5. If time allows or you want to explore further in your own time and *are not* enrolled in the *Intro to DEA Sandbox* workshop at the AEO forum, either:
+    1. Navigate to the *Beginners Guide* in the left-hand file menu of the Sandbox. Here you'll find an interactive set of self-guided resources that you can use to begin working programatically with DEA datasets or;
+    2. Review the static version of these resources in the DEA user guide: [https://docs.dea.ga.gov.au/notebooks/Beginners_guide/README.html](https://docs.dea.ga.gov.au/notebooks/Beginners_guide/README.html)
+
+![image](https://user-images.githubusercontent.com/25756241/184589470-3df17bca-77ad-42b7-a8c0-e4a529ad24c8.png)
+
+
