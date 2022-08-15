@@ -121,6 +121,7 @@ Introduction to the DEA Sandbox
 ***
 **Workshop feedback**
 ***
-![image](https://user-images.githubusercontent.com/25756241/184592245-c6b59901-07c6-4e9c-9308-78f03b73530e.png)
+![image](https://user-images.githubusercontent.com/25756241/184592657-4cfbbf75-4fc0-415b-8a92-8c8f5fcd9bf6.png)
+
 
 
