@@ -21,6 +21,9 @@
 **[**Introduction**](https://gist.github.com/erialC-P/9bbeaf827c17eae93034de5af88ec62f)**
 ***
 **Get to know DEA Maps and datasets**
+
+![image](https://user-images.githubusercontent.com/25756241/184592461-c602b617-adc7-4a5d-a78d-0514b4af206d.png)
+
 - DEA Maps functionality
     - [bit.ly/IntroToDEAMaps](bit.ly/IntroToDEAMaps)
 - DEA datasets
