@@ -30,4 +30,33 @@
     - From the DEA website, select a product. Under the *Quick links* menu, select *See the map* or *See it on a map*
         - [https://www.dea.ga.gov.au/products](https://www.dea.ga.gov.au/products)
 ***
+![image](https://user-images.githubusercontent.com/25756241/184584702-efa440ae-fed8-43c1-a8ed-2d84141c7bed.png)
+***
+**DEA datasets and metadata: Where can I learn more?**
+1. DEA Maps
+    - [maps.dea.ga.gov.au](maps.dea.ga.gov.au)
 
+![image](https://user-images.githubusercontent.com/25756241/184585214-f72a7d5f-60a7-4a81-b6dc-5546b19c6277.png)
+
+2. Geoscience Australia Content Management Interface
+    - [https://cmi.ga.gov.au/](https://cmi.ga.gov.au/)
+
+![image](https://user-images.githubusercontent.com/25756241/184585298-c160b8d6-acb9-4e3d-bff3-8137637d5de2.png)
+
+3. Published papers
+    - [https://docs.dea.ga.gov.au/about/citations.html](https://docs.dea.ga.gov.au/about/citations.html)
+
+![image](https://user-images.githubusercontent.com/25756241/184585362-d645fcff-66e1-4aad-9b6f-491ebc43b9a4.png)
+
+***
+**DEA dataset access**
+Data exporting options:
+1. DEA Maps (GSKY via NCI)
+    - [maps.dea.ga.gov.au](maps.dea.ga.gov.au)
+2. Amazon Web Services (S3)
+    - [data.dea.ga.gov.au](data.dea.ga.gov.au)
+3. National Computation Infrastructure (THREDDS)
+    - [https://dapds00.nci.org.au/thredds/catalog.html](https://dapds00.nci.org.au/thredds/catalog.html)
+4. DEA Sandbox
+    - [https://app.sandbox.dea.ga.gov.au](https://app.sandbox.dea.ga.gov.au)
+***
