@@ -53,10 +53,22 @@
 Data exporting options:
 1. DEA Maps (GSKY via NCI)
     - [maps.dea.ga.gov.au](maps.dea.ga.gov.au)
+
+![image](https://user-images.githubusercontent.com/25756241/184586507-a4788f3a-5e87-46ac-98f2-65275e0cade7.png)
+
 2. Amazon Web Services (S3)
     - [data.dea.ga.gov.au](data.dea.ga.gov.au)
+
+![image](https://user-images.githubusercontent.com/25756241/184586716-92061ce4-64f0-4e4e-8d4e-f569a78c634f.png)
+
 3. National Computation Infrastructure (THREDDS)
     - [https://dapds00.nci.org.au/thredds/catalog.html](https://dapds00.nci.org.au/thredds/catalog.html)
+
+![image](https://user-images.githubusercontent.com/25756241/184586778-b4900bab-ccc8-4b91-a660-1cf4d336c78d.png)
+
 4. DEA Sandbox
     - [https://app.sandbox.dea.ga.gov.au](https://app.sandbox.dea.ga.gov.au)
+
+![image](https://user-images.githubusercontent.com/25756241/184586855-4a193256-0c79-45a7-a364-2328f1162a59.png)
+
 ***
