@@ -100,5 +100,24 @@ Introduction to the DEA Sandbox
     2. Review the static version of these resources in the DEA user guide: [https://docs.dea.ga.gov.au/notebooks/Beginners_guide/README.html](https://docs.dea.ga.gov.au/notebooks/Beginners_guide/README.html)
 
 ![image](https://user-images.githubusercontent.com/25756241/184589470-3df17bca-77ad-42b7-a8c0-e4a529ad24c8.png)
+***
+**Other useful DEA resources**
+
+- DEA website - primary source of DEA-related information
+    - [https://www.dea.ga.gov.au/](https://www.dea.ga.gov.au/)
+- DEA User Guide - technical guide to DEA Maps and DEA Sandbox
+    - [https://docs.dea.ga.gov.au/](https://docs.dea.ga.gov.au/)
+- Github wiki - further help and advice for using DEA in the Sandbox
+    - [https://github.com/GeoscienceAustralia/dea-notebooks/wiki](https://github.com/GeoscienceAustralia/dea-notebooks/wiki)
+- Github - Sandbox resource repository
+    - [https://github.com/GeoscienceAustralia/dea-notebooks](https://github.com/GeoscienceAustralia/dea-notebooks)
+- GIS Stack Exchange - Q and A forum
+    - [https://gis.stackexchange.com/questions/tagged/open-data-cube](https://gis.stackexchange.com/questions/tagged/open-data-cube)
+- Slack - Open Data Cube user community, also useful for Q and A
+    - [https://opendatacube.slack.com/](https://opendatacube.slack.com/)
+***
+**Workshop feedback**
+***
+![image](https://user-images.githubusercontent.com/25756241/184592245-c6b59901-07c6-4e9c-9308-78f03b73530e.png)
 
 
