@@ -120,6 +120,10 @@ Introduction to the DEA Sandbox
     - [https://opendatacube.slack.com/](https://opendatacube.slack.com/)
 ***
 **Workshop feedback**
+
+Please complete our three-minute feedback survey to help us improve this course.
+
+[https://www.surveymonkey.com/r/SYSXWVL](https://www.surveymonkey.com/r/SYSXWVL)
 ***
 ![image](https://user-images.githubusercontent.com/25756241/184592657-4cfbbf75-4fc0-415b-8a92-8c8f5fcd9bf6.png)
 
