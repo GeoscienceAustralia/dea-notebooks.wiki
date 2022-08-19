@@ -55,7 +55,7 @@
 ### **DEA dataset access**
 
 Data exporting options:
-1. DEA Maps (GSKY via NCI)
+1. DEA Maps (DEA OWS server)
     - [maps.dea.ga.gov.au](maps.dea.ga.gov.au)
 
 ![image](https://user-images.githubusercontent.com/25756241/184586507-a4788f3a-5e87-46ac-98f2-65275e0cade7.png)
@@ -71,17 +71,23 @@ DEA data is stored across multiple locations, related to the production environm
 
 Generally speaking, Near-Real Time (NRT) products are available for download from the ODC-AWS Production environment. 'Final' datasets are available from both the NCI and ODC/AWS production environments. The 'Development' environments typically host immature datasets whose purpose is primarily for internal use only.
 
-2. Amazon Web Services (S3)
+[https://explorer-aws.dea.ga.gov.au/products](https://explorer-aws.dea.ga.gov.au/products)
+
+![image](https://user-images.githubusercontent.com/25756241/185554294-3fdfc411-33d5-4d76-aaad-6f18a3868b25.png)
+![image](https://user-images.githubusercontent.com/25756241/185554392-662ebf99-668c-4a85-93fa-ab5fdfda0773.png)
+
+
+3. Amazon Web Services (S3)
     - [data.dea.ga.gov.au](data.dea.ga.gov.au)
 
 ![image](https://user-images.githubusercontent.com/25756241/184586716-92061ce4-64f0-4e4e-8d4e-f569a78c634f.png)
 
-3. National Computation Infrastructure (THREDDS)
+4. National Computation Infrastructure (THREDDS)
     - [https://dapds00.nci.org.au/thredds/catalog.html](https://dapds00.nci.org.au/thredds/catalog.html)
 
 ![image](https://user-images.githubusercontent.com/25756241/184586778-b4900bab-ccc8-4b91-a660-1cf4d336c78d.png)
 
-4. DEA Sandbox
+5. DEA Sandbox
     - [https://app.sandbox.dea.ga.gov.au](https://app.sandbox.dea.ga.gov.au)
 
 ![image](https://user-images.githubusercontent.com/25756241/184586855-4a193256-0c79-45a7-a364-2328f1162a59.png)
