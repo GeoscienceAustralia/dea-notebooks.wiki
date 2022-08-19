@@ -93,7 +93,7 @@ Generally speaking, Near-Real Time (NRT) products are available for download fro
 ![image](https://user-images.githubusercontent.com/25756241/184586855-4a193256-0c79-45a7-a364-2328f1162a59.png)
 
 ***
-**Tailoring your analyses using DEA**
+### **Tailoring your analyses using DEA**
 
 Introduction to the DEA Sandbox
 
@@ -121,7 +121,7 @@ Introduction to the DEA Sandbox
 
 ![image](https://user-images.githubusercontent.com/25756241/184589470-3df17bca-77ad-42b7-a8c0-e4a529ad24c8.png)
 ***
-**Other useful DEA resources**
+### **Other useful DEA resources**
 
 - DEA website - primary source of DEA-related information
     - [https://www.dea.ga.gov.au/](https://www.dea.ga.gov.au/)
@@ -136,7 +136,7 @@ Introduction to the DEA Sandbox
 - Slack - Open Data Cube user community, also useful for Q and A
     - [https://opendatacube.slack.com/](https://opendatacube.slack.com/)
 ***
-**Workshop feedback**
+### **Workshop feedback**
 
 Please complete our three-minute feedback survey to help us improve this course.
 
