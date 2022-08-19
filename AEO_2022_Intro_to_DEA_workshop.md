@@ -35,7 +35,7 @@
 ***
 ![image](https://user-images.githubusercontent.com/25756241/184584702-efa440ae-fed8-43c1-a8ed-2d84141c7bed.png)
 ***
-### **DEA datasets and metadata: Where can I learn more?**
+### **DEA dataset metadata: Where can I learn more?**
 1. DEA Maps
     - [maps.dea.ga.gov.au](maps.dea.ga.gov.au)
 
