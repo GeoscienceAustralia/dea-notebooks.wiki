@@ -18,9 +18,9 @@
 - 11.55 - 12.00: Feedback survey
 
 ***
-**[**Introduction**](https://gist.github.com/erialC-P/9bbeaf827c17eae93034de5af88ec62f)**
+### **[**Introduction**](https://gist.github.com/erialC-P/9bbeaf827c17eae93034de5af88ec62f)**
 ***
-**Get to know DEA Maps and datasets**
+### **Get to know DEA Maps and datasets**
 
 ![image](https://user-images.githubusercontent.com/25756241/184592461-c602b617-adc7-4a5d-a78d-0514b4af206d.png)
 
@@ -35,7 +35,7 @@
 ***
 ![image](https://user-images.githubusercontent.com/25756241/184584702-efa440ae-fed8-43c1-a8ed-2d84141c7bed.png)
 ***
-**DEA datasets and metadata: Where can I learn more?**
+### **DEA datasets and metadata: Where can I learn more?**
 1. DEA Maps
     - [maps.dea.ga.gov.au](maps.dea.ga.gov.au)
 
@@ -52,13 +52,24 @@
 ![image](https://user-images.githubusercontent.com/25756241/184585362-d645fcff-66e1-4aad-9b6f-491ebc43b9a4.png)
 
 ***
-**DEA dataset access**
+### **DEA dataset access**
 
 Data exporting options:
 1. DEA Maps (GSKY via NCI)
     - [maps.dea.ga.gov.au](maps.dea.ga.gov.au)
 
 ![image](https://user-images.githubusercontent.com/25756241/184586507-a4788f3a-5e87-46ac-98f2-65275e0cade7.png)
+
+
+2. DEA explorers
+
+DEA data is stored across multiple locations, related to the production environment and the production maturity of the dataset. DEA 'Sister Sites', whose product catalogues and spatiotemporal coverage can be explored (and exported from) are:
+- Development (NCI)
+- Production (NCI)
+- Development (ODC - AWS)
+- Production (ODC - AWS)
+
+Generally speaking, Near-Real Time (NRT) products are available for download from the ODC-AWS Production environment. 'Final' datasets are available from both the NCI and ODC/AWS production environments. The 'Development' environments typically host immature datasets whose purpose is primarily for internal use only.
 
 2. Amazon Web Services (S3)
     - [data.dea.ga.gov.au](data.dea.ga.gov.au)
