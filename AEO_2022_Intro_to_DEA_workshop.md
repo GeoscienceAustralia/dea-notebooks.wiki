@@ -1,5 +1,7 @@
 ![image](https://user-images.githubusercontent.com/25756241/184573745-80c185fa-04d3-44dd-b75d-fe59e3339d8e.png)
 
+# Workshop resources: bit.ly/IntroToDEA
+
 ## Monday 22 August 2022, 9am - 12pm
 ### Agenda
 - 9.00 - 9.30: Introduction
