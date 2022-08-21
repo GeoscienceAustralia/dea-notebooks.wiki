@@ -21,6 +21,21 @@
 
 ***
 ### **[**Introduction**](https://gist.github.com/erialC-P/9bbeaf827c17eae93034de5af88ec62f)**
+
+![image](https://user-images.githubusercontent.com/25756241/184574806-87214078-284a-4caa-a89b-05ca02e0402b.png)
+![image](https://user-images.githubusercontent.com/25756241/184574820-6c760dc1-45a6-475d-adb2-0ede94191f94.png)
+![image](https://user-images.githubusercontent.com/25756241/184574836-1877edbe-ee93-4571-bf56-6140c47c1d83.png)
+![image](https://user-images.githubusercontent.com/25756241/185789761-05f58c60-d0a4-4271-9947-5ebda967b718.png)
+![image](https://user-images.githubusercontent.com/25756241/184574865-e85571aa-2d1f-4368-b00e-8cd562615932.png)
+![image](https://user-images.githubusercontent.com/25756241/184574881-c129b927-67cb-4f06-86e8-4d3e2cf8593f.png)
+![image](https://user-images.githubusercontent.com/25756241/184574893-2484d0d7-26dd-491b-a814-5bdfca85f0c3.png)
+![image](https://user-images.githubusercontent.com/25756241/184574900-c10949c2-3690-4525-8505-8d96a5ed3d92.png)
+![image](https://user-images.githubusercontent.com/25756241/184574911-26f460e4-b592-47e6-b0ee-0febdbcf1d8e.png)
+![image](https://user-images.githubusercontent.com/25756241/184574921-579cd19d-6c6a-412f-8e4c-2d8a0bfcfa66.png)
+![image](https://user-images.githubusercontent.com/25756241/184574929-8b7e8c13-6d6c-4b40-a8dd-258a4a4b0deb.png)
+![image](https://user-images.githubusercontent.com/25756241/184575087-6cb29995-e8e3-4606-b8a5-958a75a6efe4.png)
+![image](https://user-images.githubusercontent.com/25756241/184575102-11be0f2d-6162-4080-bb26-1aebfd0737e6.png)
+
 ***
 ### **Get to know DEA Maps and datasets**
 
