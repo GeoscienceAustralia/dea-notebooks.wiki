@@ -14,6 +14,10 @@
     * "Explore data" > "Water > Water Observations from Space"
     * "Explore data" > "Vegetation > Fractional Cover/Mangroves"
 
+### External links
+* Very extensive page of resources for performing [deep learning on satellite imagery](https://github.com/robmarkcole/satellite-image-deep-learning)
+
+
 ## Getting started on the DEA Sandbox
 
 1. Sign up to the DEA Sandbox JupyterLab environment using your email and log in [using the guide here](https://docs.dea.ga.gov.au/setup/sandbox.html). This may take ~5 minutes if this is the first time signing in to the Sandbox.
