@@ -32,7 +32,16 @@
 - Tagging notebooks/issues for newer users to engage with
 - Port notebooks to DEA
 - Add missing DEA products notebooks to the [DEA Datasets](https://github.com/GeoscienceAustralia/dea-notebooks/tree/develop/DEA_datasets) github folder
+    - GeoMAD notebook
+    - Mangroves (https://github.com/GeoscienceAustralia/dea-notebooks/issues/901)
+    - ITEM, NIDEM, HLTC (https://github.com/GeoscienceAustralia/dea-notebooks/issues/668)
 - Review the [DEA notebooks template](https://github.com/GeoscienceAustralia/dea-notebooks/blob/develop/DEA_notebooks_template.ipynb) and repo directory structure (Beginners guide, Frequently used code etc...)
+    - One idea:
+        - Beginners_guide
+        - DEA_products (rename from "DEA_datasets")
+        - Interactive_apps (interactive widgets moved from other folders)
+        - How_to_guides (rename of "Frequently_used_code" to move this after "Interactive apps")
+        - Real_world_examples
 - Update notebooks to point to same set of test datasets and spatial extents/time periods to make the tests run easier and get full test coverage, e.g. 
     - one tile in Canberra (urban, rural, forest)
     - one coastal tile (Queensland somewhere?)
