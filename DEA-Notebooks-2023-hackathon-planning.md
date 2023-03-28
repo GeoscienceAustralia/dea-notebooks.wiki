@@ -27,10 +27,9 @@
 - Hack!
 
 ## Hackathon ideas:
-
-- Showcase of things in the Africa notebooks that we might like to have e.g. interactive notebooks
 - Tagging notebooks/issues for newer users to engage with
-- Port notebooks to DEA
+- Showcase of things in the Africa notebooks that we might like to have e.g. interactive notebooks
+    - Port notebooks to DEA
 - Add missing DEA products notebooks to the [DEA Datasets](https://github.com/GeoscienceAustralia/dea-notebooks/tree/develop/DEA_datasets) github folder
     - GeoMAD notebook
     - Mangroves (https://github.com/GeoscienceAustralia/dea-notebooks/issues/901)
