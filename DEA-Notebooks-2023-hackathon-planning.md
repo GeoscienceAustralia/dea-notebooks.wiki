@@ -33,15 +33,19 @@
 - Port notebooks to DEA
 - Add missing DEA products notebooks to the [DEA Datasets](https://github.com/GeoscienceAustralia/dea-notebooks/tree/develop/DEA_datasets) github folder
 - Review the [DEA notebooks template](https://github.com/GeoscienceAustralia/dea-notebooks/blob/develop/DEA_notebooks_template.ipynb) and repo directory structure (Beginners guide, Frequently used code etc...)
-- Update notebooks to point to same set of test datasets and spatial extents/time periods to make the tests run easier and get full test coverage, e.g. specific tiles from 2020
+- Update notebooks to point to same set of test datasets and spatial extents/time periods to make the tests run easier and get full test coverage, e.g. 
+    - one tile in Canberra (urban, rural, forest)
+    - one coastal tile (Queensland somewhere?)
+    - one inland water tile (Menindee lakes)
+    - Then index all e.g. 2020 data for those tiles into test datacube
 - Think about the[ANU DEA training course](https://github.com/ANU-WALD/dea_course) and whether it could come into the repo[dea training video by Pablo](https://geoscienceau.sharepoint.com/sites/DEAEngagementAndInnovation/Shared%20Documents/Forms/AllItems.aspx?id=%2Fsites%2FDEAEngagementAndInnovation%2FShared%20Documents%2FTraining%2FNov2022&viewid=d4d29677%2D6c30%2D4558%2Da52f%2D787dc59f51e9)
 - Conceptualising how CMI and other DEA documentation could be incorporated into dea docs including what future docs should/could look like
 - Testing porting CMI docs to dea-notebooks/other?
 - Define ideal high level architecture for notebooks
-- Plan/improve how DEA/dea\_notebooks interacts with stackexchange to engage with external users
+- Plan/improve how DEA Notebooks interacts with stackexchange to engage with external users
 - Drag interactive notebooks out into a new subfolder (with an alphabetical name? "Interactive\_apps")
 - Develop more interactive notebooks and promote amongst relevant stakeholders
-- Brainstorm dea.tools and add/wishlist (issues) relevant functionality (any useful functions? tools? ideas?) – prepare for v1.0.0 release
+- Brainstorm `dea.tools` and add/wishlist (issues) relevant functionality (any useful functions? tools? ideas?) – prepare for v1.0.0 release
 - Triage old issues
 - Get more ideas!
 
@@ -52,7 +56,5 @@
 - Demo of interactive stuff in notebooks
 - Do we have wishlists from previous hackathons?
 - Dea docs and DEA notebooks kind of the same thing
-- Do we want to release version 1 of DEA-tools?
+- Do we want to release version 1.0.0 of DEA-tools?
 - Bex to consider inviting the 2023 grads
-
-**Insert document title here 1**
