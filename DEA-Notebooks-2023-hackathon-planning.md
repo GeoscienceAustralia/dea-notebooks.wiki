@@ -34,6 +34,7 @@
     - GeoMAD notebook
     - Mangroves (https://github.com/GeoscienceAustralia/dea-notebooks/issues/901)
     - ITEM, NIDEM, HLTC (https://github.com/GeoscienceAustralia/dea-notebooks/issues/668)
+    - WIT (https://github.com/GeoscienceAustralia/dea-notebooks/issues/902)
 - Review the [DEA notebooks template](https://github.com/GeoscienceAustralia/dea-notebooks/blob/develop/DEA_notebooks_template.ipynb) and repo directory structure (Beginners guide, Frequently used code etc...)
     - One idea:
         - `Beginners_guide`
