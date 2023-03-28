@@ -36,23 +36,26 @@
     - ITEM, NIDEM, HLTC (https://github.com/GeoscienceAustralia/dea-notebooks/issues/668)
 - Review the [DEA notebooks template](https://github.com/GeoscienceAustralia/dea-notebooks/blob/develop/DEA_notebooks_template.ipynb) and repo directory structure (Beginners guide, Frequently used code etc...)
     - One idea:
-        - Beginners_guide
-        - DEA_products (rename from "DEA_datasets")
-        - Interactive_apps (interactive widgets moved from other folders)
-        - How_to_guides (rename of "Frequently_used_code" to move this after "Interactive apps")
-        - Real_world_examples
+        - `Beginners_guide`
+        - `DEA_products` (rename from "DEA_datasets")
+        - `Interactive_apps` (interactive widgets moved from other folders)
+        - `How_to_guides` (rename of "Frequently_used_code" to move this after "Interactive apps" alphabetically)
+        - `Real_world_examples`
 - Update notebooks to point to same set of test datasets and spatial extents/time periods to make the tests run easier and get full test coverage, e.g. 
     - one tile in Canberra (urban, rural, forest)
     - one coastal tile (Queensland somewhere?)
     - one inland water tile (Menindee lakes)
     - Then index all e.g. 2020 data for those tiles into test datacube
-- Think about the[ANU DEA training course](https://github.com/ANU-WALD/dea_course) and whether it could come into the repo[dea training video by Pablo](https://geoscienceau.sharepoint.com/sites/DEAEngagementAndInnovation/Shared%20Documents/Forms/AllItems.aspx?id=%2Fsites%2FDEAEngagementAndInnovation%2FShared%20Documents%2FTraining%2FNov2022&viewid=d4d29677%2D6c30%2D4558%2Da52f%2D787dc59f51e9)
-- Conceptualising how CMI and other DEA documentation could be incorporated into dea docs including what future docs should/could look like
-- Testing porting CMI docs to dea-notebooks/other?
+- Training course
+    - Think about the[ANU DEA training course](https://github.com/ANU-WALD/dea_course) and whether it could come into the repo[dea training video by Pablo](https://geoscienceau.sharepoint.com/sites/DEAEngagementAndInnovation/Shared%20Documents/Forms/AllItems.aspx?id=%2Fsites%2FDEAEngagementAndInnovation%2FShared%20Documents%2FTraining%2FNov2022&viewid=d4d29677%2D6c30%2D4558%2Da52f%2D787dc59f51e9)
+- CMI and User Guide
+    - Conceptualising how CMI and other DEA documentation could be incorporated into dea docs including what future docs should/could look like
+    - Testing porting CMI docs to dea-notebooks/other?
 - Define ideal high level architecture for notebooks
 - Plan/improve how DEA Notebooks interacts with stackexchange to engage with external users
-- Drag interactive notebooks out into a new subfolder (with an alphabetical name? "Interactive\_apps")
-- Develop more interactive notebooks and promote amongst relevant stakeholders
+- Interactive notebooks
+    - Drag interactive notebooks out into a new subfolder (with an alphabetical name? "Interactive\_apps")
+    - Develop more interactive notebooks and promote amongst relevant stakeholders
 - Brainstorm `dea.tools` and add/wishlist (issues) relevant functionality (any useful functions? tools? ideas?) – prepare for v1.0.0 release
 - Triage old issues
 - Get more ideas!
