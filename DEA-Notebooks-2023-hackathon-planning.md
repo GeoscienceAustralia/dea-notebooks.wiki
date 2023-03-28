@@ -1,0 +1,58 @@
+# DEA Hackathon Planning
+
+## DEA notebooks purposes:
+
+- Training new users
+- Providing code samples for experienced users
+- Providing case studies for how DEA can help answer questions
+- Serving a whole range of users
+- Resources for education
+- Providing documentation in conjunction with dea-docs & backend code for dea-docs
+- Quick answers for skilled stakeholders
+- Integration testing for DEA Sandbox
+
+## DEA notebooks Hackathon purposes:
+
+- Goal: expanding contributors,
+- Upskilling people
+- Making any big changes/improvement
+- Developing/drafting a work-program related to the notebooks
+
+## Hackathon plan:
+
+- Ask Claire K to give an intro?
+- 5-10 min Robbi gives an intro to the repo and what's there
+- Free time to explore and try out repo - focus on new and beginner users learning in a peer- supported environment
+- Show the github hackathon kanban board and get people to use it in the hackathon
+- Hack!
+
+## Hackathon ideas:
+
+- Showcase of things in the Africa notebooks that we might like to have e.g. interactive notebooks
+- Tagging notebooks/issues for newer users to engage with
+- Port notebooks to DEA
+- Add missing DEA products notebooks to the [DEA Datasets](https://github.com/GeoscienceAustralia/dea-notebooks/tree/develop/DEA_datasets) github folder
+- Review the [DEA notebooks template](https://github.com/GeoscienceAustralia/dea-notebooks/blob/develop/DEA_notebooks_template.ipynb) and repo directory structure (Beginners guide, Frequently used code etc...)
+- Update notebooks to point to same set of test datasets and spatial extents/time periods to make the tests run easier and get full test coverage, e.g. specific tiles from 2020
+- Think about the[ANU DEA training course](https://github.com/ANU-WALD/dea_course) and whether it could come into the repo[dea training video by Pablo](https://geoscienceau.sharepoint.com/sites/DEAEngagementAndInnovation/Shared%20Documents/Forms/AllItems.aspx?id=%2Fsites%2FDEAEngagementAndInnovation%2FShared%20Documents%2FTraining%2FNov2022&viewid=d4d29677%2D6c30%2D4558%2Da52f%2D787dc59f51e9)
+- Conceptualising how CMI and other DEA documentation could be incorporated into dea docs including what future docs should/could look like
+- Testing porting CMI docs to dea-notebooks/other?
+- Define ideal high level architecture for notebooks
+- Plan/improve how DEA/dea\_notebooks interacts with stackexchange to engage with external users
+- Drag interactive notebooks out into a new subfolder (with an alphabetical name? "Interactive\_apps")
+- Develop more interactive notebooks and promote amongst relevant stakeholders
+- Brainstorm dea.tools and add/wishlist (issues) relevant functionality (any useful functions? tools? ideas?) – prepare for v1.0.0 release
+- Triage old issues
+- Get more ideas!
+
+## Ideas/thoughts/suggestions
+
+- Support model: Board/working group like opendatacube with cross-team representation
+- Claire's dream: sign into sandbox and have options for what sort of environment it's loading e.g. simple to use interactive notebooks (stakeholder focus), existing dea-notebooks (research and development focus), perhaps a training environment/resource set
+- Demo of interactive stuff in notebooks
+- Do we have wishlists from previous hackathons?
+- Dea docs and DEA notebooks kind of the same thing
+- Do we want to release version 1 of DEA-tools?
+- Bex to consider inviting the 2023 grads
+
+**Insert document title here 1**
