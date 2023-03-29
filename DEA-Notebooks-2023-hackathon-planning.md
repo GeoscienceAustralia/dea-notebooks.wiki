@@ -57,7 +57,9 @@
 - Interactive notebooks
     - Drag interactive notebooks out into a new subfolder (with an alphabetical name? "Interactive\_apps")
     - Develop more interactive notebooks and promote amongst relevant stakeholders
-- Brainstorm `dea.tools` and add/wishlist (issues) relevant functionality (any useful functions? tools? ideas?) – prepare for v1.0.0 release
+- DEA Tools Python package
+    - Brainstorm `dea.tools` and add/wishlist (issues) relevant functionality (any useful functions? tools? ideas?) – prepare for v1.0.0 release
+    - Get DEA Tools on Conda?
 - Triage old issues
 - Get more ideas!
 
