@@ -27,6 +27,9 @@
 - Hack!
 
 ## Hackathon ideas:
+
+Add any ideas here - can be small or huge or everything in between!
+
 - Tagging notebooks/issues for newer users to engage with
 - Showcase of things in the Africa notebooks that we might like to have e.g. interactive notebooks
     - Port notebooks to DEA
@@ -63,9 +66,7 @@
 - Triage old issues
 - Get more ideas!
 
-## Ideas/thoughts/suggestions
-
-Add any ideas here - can be small or huge or everything in between!
+## General thoughts
 
 - Support model: Board/working group like opendatacube with cross-team representation
 - Claire's dream: sign into sandbox and have options for what sort of environment it's loading e.g. simple to use interactive notebooks (stakeholder focus), existing dea-notebooks (research and development focus), perhaps a training environment/resource set
