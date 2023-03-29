@@ -65,6 +65,8 @@
 
 ## Ideas/thoughts/suggestions
 
+Add any ideas here - can be small or huge or everything in between!
+
 - Support model: Board/working group like opendatacube with cross-team representation
 - Claire's dream: sign into sandbox and have options for what sort of environment it's loading e.g. simple to use interactive notebooks (stakeholder focus), existing dea-notebooks (research and development focus), perhaps a training environment/resource set
 - Demo of interactive stuff in notebooks
