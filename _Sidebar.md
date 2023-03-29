@@ -9,3 +9,7 @@
 * [Remote sensing FAQs and links](https://github.com/GeoscienceAustralia/dea-notebooks/wiki/Remote-sensing-FAQs-and-links)
 * [DEA Guide to Using Gadi](https://github.com/GeoscienceAustralia/dea-notebooks/wiki/A-DEA-Guide-for-using-Gadi)
 * [Resources for data visualisation in Python](https://github.com/GeoscienceAustralia/dea-notebooks/wiki/Resources-for-data-visualisation-in-Python)
+
+# DEA Notebooks 2023 Hackathon
+* [Wiki page and ideas](https://github.com/GeoscienceAustralia/dea-notebooks/wiki/DEA-Notebooks-2023-hackathon-planning)
+* [Github projects board](https://github.com/orgs/GeoscienceAustralia/projects/4)
