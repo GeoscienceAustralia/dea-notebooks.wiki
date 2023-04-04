@@ -1,5 +1,17 @@
 # DEA Hackathon Planning
 
+11:30am - Intro from someone
+
+11:40-12:00pm - Demo of DEA Notebooks repo and project board from Robbi
+
+12:00-12:30pm - Open explore of the repo and fill out https://github.com/orgs/GeoscienceAustralia/projects/4/views/1
+## 
+12:30pm - Lunch - Thinking about ideas to work on 
+
+1:00pmish - Work on ideas
+
+
+
 ## DEA notebooks purposes:
 
 - Training new users
