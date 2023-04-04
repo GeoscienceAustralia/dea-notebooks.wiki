@@ -159,10 +159,10 @@ Work can be added to the `develop` branch using a "pull request". A pull request
 
 2. Commit and push any changes you make, which will become part of the open pull request
 
-## Reviewing a pull request
-In a pull request, you can review and discuss commits, changed files, and the differences (or "diff") between the files in the base and compare branches. 
+## Reviewing and approving a pull request
+You will need to review the code before you can approve the request. Ensure that all relevant items in the pull request [checklist](https://github.com/GeoscienceAustralia/dea-notebooks/blob/develop/.github/PULL_REQUEST_TEMPLATE.md) have been ticked off and incorporated into the notebook. A more detailed description on approving pull requests for DEA notebooks can be found [here](https://docs.dea.ga.gov.au/notebooks/README.html). 
 
-A guide on reviewing proposed changes in a pull request can be found [here](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/reviewing-changes-in-pull-requests/reviewing-proposed-changes-in-a-pull-request?tool=webui)
+A general guide on reviewing proposed changes in a pull request can also be found [here](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/reviewing-changes-in-pull-requests/reviewing-proposed-changes-in-a-pull-request?tool=webui)
 
 ## Staying up-to-date
 * You can update your branch by checking it out, then typing `git pull`
