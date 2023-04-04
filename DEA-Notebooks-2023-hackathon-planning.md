@@ -1,6 +1,6 @@
 # DEA Hackathon Planning
 
-11:30am - Intro from someone
+11:30am - Intro
 
 11:40-12:00pm - Demo of DEA Notebooks repo and project board from Robbi
 
