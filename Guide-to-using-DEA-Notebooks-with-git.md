@@ -64,6 +64,30 @@ git pull
 
     `git commit -m "Simple commit message"`
 
+> **warning:** The following message will be shown for the first time `git commit` is run.
+```
+Author identity unknown
+
+*** Please tell me who you are.
+
+Run
+
+  git config --global user.email "you@example.com"
+  git config --global user.name "Your Name"
+
+to set your account's default identity.
+Omit --global to set the identity only in this repository.
+
+fatal: unable to auto-detect email address (got 'jovyan@jupyter-pin-2ejin-40ga-2egov-2eau.(none)')`
+```
+
+4a. Run the following command with your details.
+ 
+```
+   git config --global user.email "you@example.com"
+   git config --global user.name "Your Name"
+```
+
 5. Push your changes by typing `git push`
     * If this is the first push from this branch, you'll need to type:
 
