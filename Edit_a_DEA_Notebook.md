@@ -77,7 +77,9 @@ This guide will walk you through the recommended way for editing a DEA Notebook 
 
     1. Open the [dea-notebooks repository](https://github.com/GeoscienceAustralia/dea-notebooks) &gt; click **Pull requests** &gt; click **New pull request**.
     1. Click the second dropdown and select your branch.
+
     ![On Github, comparing 'your-branch' to the 'develop' branch.](./images/github-compare-branches.png)
+
     1. Click **Create pull request** then follow the instructions inside Github to create the pull request.
     1. Post your pull request to our [Slack channel](https://opendatacube.slack.com/) for feedback.
 
