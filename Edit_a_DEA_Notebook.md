@@ -23,7 +23,7 @@ This guide will walk you through the recommended way for editing a DEA Notebook 
 1. Create a new git branch with a name of your choice.
 
     ```bash
-    git checkout -b your_branch
+    git checkout -b your-branch
     ```
 
 1. In the sidebar of the sandbox, click to open your **dev** folder, then open any notebook. For example, click **How_to_guides** then double-click **Analyse_multiple_polygons.ipynb** to open it in a new tab.
@@ -37,7 +37,7 @@ This guide will walk you through the recommended way for editing a DEA Notebook 
     git status
     git add How_to_guides/Analyse_multiple_polygons.ipynb
     git commit -m "Edited the notebook: Analyse multiple polygons"
-    git push -u origin your_branch
+    git push -u origin your-branch
     ```
 
     You will then need to enter your Github username and password. If you do not have a Github account, [sign up here](https://github.com/signup).
@@ -47,7 +47,7 @@ This guide will walk you through the recommended way for editing a DEA Notebook 
 
     If this is your first time contributing to the 'dea-notebooks' repository, you will probably receive the error: `remote: Permission to GeoscienceAustralia/dea-notebooks.git denied`
 
-    To resolve this, an existing member of the 'dea-notebooks' repository will need to send you an invite. They must go to **dea-notebooks** &gt; **Settings** &gt; **Collaborators and Teams** &gt; **Search by username ...** &gt; **Add Collaborator**.
+    To resolve this, an existing member of the 'dea-notebooks' repository will need to send you an invite. They must go to [dea-notebooks](https://github.com/GeoscienceAustralia/dea-notebooks) &gt; **Settings** &gt; **Collaborators and Teams** &gt; **Search by username ...** &gt; **Add Collaborator**.
     </details>
 
     <details>
@@ -63,10 +63,18 @@ This guide will walk you through the recommended way for editing a DEA Notebook 
     If so, [create a personal access token](https://help.github.com/en/github/authenticating-to-github/creating-a-personal-access-token-for-the-command-line) with the **repo** scope. Save the token to a secure location then retry pushing to the repo except when it asks for your password, enter the token instead. For example ...
 
     ```bash
-    git push -u origin your_branch
+    git push -u origin your-branch
 
     Username: your-username
     Password: 3i4htrou3fgffgyy45tysiduhg6779yho87rtiouhihrego7wery
     ```
     </details>
+1. Continue editing the notebooks and pushing your changes to the branch.
+1. Once you are ready to publish your changes, create a pull request of your branch into the `develop` branch.
+    1. Open the [dea-notebooks repository](https://github.com/GeoscienceAustralia/dea-notebooks) &gt; click **Pull requests** &gt; click **New pull request**.
+    1. Click the second dropdown and select your branch.
+    ![On Github, comparing 'your-branch' to the 'develop' branch.](./images/github-compare-branches.png)
+    1. Click **Create pull request** then follow the instructions inside Github to create the pull request.
+    1. Post your pull request in [our Slack channel](https://opendatacube.slack.com/) to ask for feedback.
 
+After your pull request is reviewed and merged, there will be a brief delay until it is included in the `stable` branch of the repository (in which time it will display in all new sandboxes).
