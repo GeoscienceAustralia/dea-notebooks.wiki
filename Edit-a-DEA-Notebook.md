@@ -31,7 +31,7 @@ You can edit a Notebook easily using the Sandbox &mdash; you don't need to insta
 1. Create a new git branch with a name of your choice.
 
     ```bash
-    git checkout -b your-branch
+    git checkout -b your-branch  # Change this to your branch name
     ```
 
 1. In the sidebar of the sandbox, click to open your **dev** folder, then open any notebook. For example, click **How_to_guides** then double-click **Analyse_multiple_polygons.ipynb** to open it in a new tab.
@@ -45,7 +45,7 @@ You can edit a Notebook easily using the Sandbox &mdash; you don't need to insta
     git status
     git add --all
     git commit -m "Edited the notebook: Analyse multiple polygons"  # Change this to your commit message
-    git push -u origin your-branch
+    git push -u origin your-branch  # Change this to your branch name
     ```
 
     You will then need to enter your Github username and password. If you do not have a Github account, [sign up here](https://github.com/signup).
@@ -79,38 +79,41 @@ You can edit a Notebook easily using the Sandbox &mdash; you don't need to insta
     </details>
 
 1. Continue editing the notebooks and pushing your changes to the branch.
-1. Once you are ready to publish your changes, create a pull request of your branch into the `develop` branch.
+1. Once you are ready to publish your changes, create a pull request to merge your branch into the `develop` branch.
 
     1. Open the [dea-notebooks repository](https://github.com/GeoscienceAustralia/dea-notebooks) &gt; click **Pull requests** &gt; click **New pull request**.
     1. Click the second dropdown and select your branch.
 
-    ![On Github, comparing 'your-branch' to the 'develop' branch.](./images/github-compare-branches.png)
+        ![On Github, comparing 'your-branch' to the 'develop' branch.](./images/github-compare-branches.png)
 
-    1. Click **Create pull request** then follow the instructions inside Github to create the pull request.
-    1. Post your pull request to our [Slack channel](https://opendatacube.slack.com/) for feedback.
+    1. Click **Create pull request** then follow the instructions in Github to create the pull request.
+    1. Post your pull request in our [Slack channel](https://opendatacube.slack.com/) for feedback.
 
     <details>
     <summary><strong>Troubleshooting: Can’t automatically merge</strong></summary>
 
-    This means that you will need to update your branch with the latest changes from the `develop` branch before you merge into it. In the Sandbox's Terminal, run the following commands.
+    This means that you will need to merge the latest `develop` branch into your branch and resolve any 'merge conflicts'. 
 
-    ```bash
-    git checkout develop
-    git pull
-    git checkout your-branch
-    git merge develop
-    ```
+    1. In the Sandbox's Terminal, run the following commands.
 
-    Then, resolve any merge conflicts that occur. Then, ...
+        ```bash
+        git checkout develop
+        git pull
+        git checkout your-branch
+        git merge develop
+        ```
 
-    ```bash
-    git push
-    ```
+    1. Resolve any merge conflicts that occur.
+    1. Push to your branch.
 
-    Then, your pull request should update to say that it is able to be merged.
+        ```bash
+        git push
+        ```
+
+    1. Your pull request should update to say that it is able to be merged.
     </details>
 
-After your pull request is reviewed and merged, please wait some time until it is included in the `stable` branch of the repository.
+After your pull request is reviewed and merged, please wait some time until your changes are included in the `stable` branch of the repository.
 
 ## Advanced: Using the NCI
 
@@ -123,11 +126,14 @@ The above instructions should work for setting up Git on both the DEA Sandbox an
 <summary><strong>Troubleshooting: Firefox web browser freezing</strong></summary>
 
 Some VDI users have encountered an issue with the Firefox browser freezing with an `A webpage is slowing down your browser` error when attempting to launch JupyterLab. This seems to occur when there is a large Git repository (e.g. DEA Notebooks) in JupyterLab's working directory that causes issues with the `jupyterlab_git` extension. A workaround for this issue is to disable this extension: to do this, right click on the "Digital Earth Australia" icon on your desktop, click "Properties", and replace the text in "Command:" with the following:
-```
+
+```bash
 bash -c "module use /g/data/v10/public/modules/modulefiles && module load dea && module load otps && module load ffmpeg && jupyter serverextension disable jupyterlab_git && jupyter lab --notebook-dir=~ --NotebookApp.default_url=lab/tree/dea-notebooks"
 ```
-> Alternatively, run the following line before launching JupyterLab (e.g. in a shell script or on the command line):
-```
+
+Alternatively, run the following line before launching JupyterLab (e.g. in a shell script or on the command line):
+
+```bash
 jupyter serverextension disable jupyterlab_git
 ```
 </details>
