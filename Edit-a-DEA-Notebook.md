@@ -135,8 +135,8 @@ jupyter serverextension disable jupyterlab_git
 </details>
 
 <details>
-<summary><strong>Troubleshooting: Errors after VDI release on 26 Oct 2020</strong></summary>
+<summary><strong>Troubleshooting: Errors after VDI release on 26 October 2020</strong></summary>
 
-Some VDI users have experienced errors after the new VDI release on 26 Oct 2020. Check out the [VDI FAQ](https://opus.nci.org.au/display/Help/4.+VDI+FAQ) for help on this issue
+Some VDI users have experienced errors after the new VDI release on 26 October 2020. Check out the [VDI FAQ](https://opus.nci.org.au/display/Help/4.+VDI+FAQ) for help on this issue
 </details>
 
