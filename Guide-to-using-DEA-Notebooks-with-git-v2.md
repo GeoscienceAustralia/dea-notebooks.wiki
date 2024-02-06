@@ -1,4 +1,6 @@
-This guide will walk you through the recommended way for editing a DEA Notebook and contributing to the [dea-notebooks](https://github.com/GeoscienceAustralia/dea-notebooks) repository. It involves editing the content within the Sandbox which is an interactive online workspace where you can edit and run Jupyter Notebooks. You will edit the content on your own git branch then create a pull request. This entire process can be done in your web browser without installing anything to your computer.
+This guide will walk you through the recommended way for editing a DEA Notebook and contributing to the [dea-notebooks](https://github.com/GeoscienceAustralia/dea-notebooks) repository. It involves editing the content within the Sandbox which is an interactive online workspace where you can edit and run Jupyter Notebooks. You will edit the content on your own git branch then create a pull request. This entire process can be done in your web browser without installing anything to your computer. Advanced users can use the NCI instead of the Sandbox.
+
+## Edit a Notebook
 
 1. Log in or sign up to the [DEA Sandbox](https://app.sandbox.dea.ga.gov.au/).
 
@@ -105,3 +107,20 @@ This guide will walk you through the recommended way for editing a DEA Notebook 
     </details>
 
 After your pull request is reviewed and merged, please wait some time until it is included in the `stable` branch of the repository.
+
+## Advanced: Using the NCI
+
+The above instructions should work for setting up Git on both the DEA Sandbox and the NCI (via the Virtual Desktop Infrastructure or VDI). However, there are some important things to keep in mind:
+
+* To get started with `dea-notebooks` using git on the NCI, the first step is to clone this repository to a suitable location. This will most likely be a location you can access on the VDI, so you can easily work with your notebooks. Note that this repo is likely to become quite large, so make sure you have enough space in the location you clone the repository to (i.e. probably not your home directory, but a directory on `/g/data/` should be perfect). 
+* If you haven't used Git on the VDI before, you will need to set up some SSH keys before you will be able to clone the repository. To set up the SSH keys, follow the instructions [here](https://help.github.com/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent/) to generate an ssh key pair in your home directory on the vdi. You will need to generate the key, register it with your `ssh` agent, and then [add the newly generated id_rsa.pub public key to your GitHub account](https://help.github.com/articles/adding-a-new-ssh-key-to-your-github-account/). 
+
+> **Troubleshooting:** Some VDI users have encountered an issue with the Firefox browser freezing with an `A webpage is slowing down your browser` error when attempting to launch JupyterLab. This seems to occur when there is a large Git repository (e.g. DEA Notebooks) in JupyterLab's working directory that causes issues with the `jupyterlab_git` extension. A workaround for this issue is to disable this extension: to do this, right click on the "Digital Earth Australia" icon on your desktop, click "Properties", and replace the text in "Command:" with the following:
+```
+bash -c "module use /g/data/v10/public/modules/modulefiles && module load dea && module load otps && module load ffmpeg && jupyter serverextension disable jupyterlab_git && jupyter lab --notebook-dir=~ --NotebookApp.default_url=lab/tree/dea-notebooks"
+```
+> Alternatively, run the following line before launching JupyterLab (e.g. in a shell script or on the command line):
+```
+jupyter serverextension disable jupyterlab_git
+```
+> **Troubleshooting:** Some VDI users have experienced errors after the new VDI release on 26/10/2020. Check out the [VDI FAQ](https://opus.nci.org.au/display/Help/4.+VDI+FAQ) for help on this issue
