@@ -1,6 +1,8 @@
-This guide will walk you through the recommended way for editing a DEA Notebook and contributing to the [dea-notebooks](https://github.com/GeoscienceAustralia/dea-notebooks) repository. It involves editing the content within the Sandbox which is an interactive online workspace where you can edit and run Jupyter Notebooks. You will edit the content on your own git branch then create a pull request. This entire process can be done in your web browser without installing anything to your computer. Advanced users can use the NCI instead of the Sandbox.
+This guide will show you the recommended way for editing a DEA Notebook and contributing to the [dea-notebooks](https://github.com/GeoscienceAustralia/dea-notebooks) repository. It involves editing the content within the Sandbox which is an interactive online workspace where you can edit and run Jupyter Notebooks. Advanced users can use the NCI instead of the Sandbox.
 
 ## Edit a Notebook
+
+You can edit a Notebook easily using the Sandbox &mdash; you don't need to install anything to your computer.
 
 1. Log in or sign up to the [DEA Sandbox](https://app.sandbox.dea.ga.gov.au/).
 
