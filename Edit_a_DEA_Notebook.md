@@ -84,7 +84,22 @@ This guide will walk you through the recommended way for editing a DEA Notebook 
     <details>
     <summary>**Troubleshooting: Can’t automatically merge**</summary>
 
-    TODO write this .........
+    This means that you will need to update your branch with the latest changes from the `develop` branch before you merge into it. In the Sandbox's Terminal, run the following commands.
+
+    ```bash
+    git checkout develop
+    git pull
+    git checkout your-branch
+    git merge develop
+    ```
+
+    Then, resolve any merge conflicts that occur. Then, ...
+
+    ```bash
+    git push
+    ```
+
+    Then, your pull request should update to say that it is able to be merged.
     </details>
 
 After your pull request is reviewed and merged, please wait some time until it is included in the `stable` branch of the repository.
