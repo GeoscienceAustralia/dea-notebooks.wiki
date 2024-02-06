@@ -69,8 +69,10 @@ This guide will walk you through the recommended way for editing a DEA Notebook 
     Password: 3i4htrou3fgffgyy45tysiduhg6779yho87rtiouhihrego7wery
     ```
     </details>
+
 1. Continue editing the notebooks and pushing your changes to the branch.
 1. Once you are ready to publish your changes, create a pull request of your branch into the `develop` branch.
+
     1. Open the [dea-notebooks repository](https://github.com/GeoscienceAustralia/dea-notebooks) &gt; click **Pull requests** &gt; click **New pull request**.
     1. Click the second dropdown and select your branch.
     ![On Github, comparing 'your-branch' to the 'develop' branch.](./images/github-compare-branches.png)
