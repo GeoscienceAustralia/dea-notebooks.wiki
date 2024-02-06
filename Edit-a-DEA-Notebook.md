@@ -2,7 +2,7 @@ This guide will show you the recommended way for editing a DEA Notebook and cont
 
 | :blue_book: Making a minor edit? |
 | :--- |
-| You may save time by instead [editing using the Github website](https://github.com/GeoscienceAustralia/dea-notebooks/wiki/Guide-to-using-DEA-Notebooks-with-the-Github-website). |
+| You can save time by instead [editing using the Github website](https://github.com/GeoscienceAustralia/dea-notebooks/wiki/Guide-to-using-DEA-Notebooks-with-the-Github-website). |
 
 ## Edit a Notebook
 
@@ -10,19 +10,15 @@ You can edit a Notebook easily using the Sandbox &mdash; you don't need to insta
 
 1. Log in or sign up to the [DEA Sandbox](https://app.sandbox.dea.ga.gov.au/).
 
-    The sandbox will contain the Notebooks from the `stable` branch of the `dea-notebooks` repository.
+    The sandbox will contain the Notebooks from the `stable` branch of the `dea-notebooks` repository. Learn more about [the DEA Sandbox](https://docs.dea.ga.gov.au/guides/setup/Sandbox/sandbox/).
 
     | :warning: Warning |
     | :--- |
     | Don't edit these Notebooks directly because your changes will not be saved! |
 
-    Learn more about [the DEA Sandbox](https://docs.dea.ga.gov.au/guides/setup/Sandbox/sandbox/).
+1. Click the "**+**" (plus) icon in the top-left to open the **Launcher** then click to open the **Terminal**. This is a Linux terminal for your sandbox environment.
 
-1. Click the "**+**" (plus) icon in the top-left to open the **Launcher** then click to open the **Terminal**.
-
-    This is a Linux terminal for your sandbox environment.
-
-1. Navigate to the home directory then clone the 'dea-notebooks' repository's `develop` branch into a new folder called `dev`. Then, enter the `dev` folder.
+1. Navigate to the home directory then clone the 'dea-notebooks' repository's `develop` branch into a new folder called `dev`. Then, enter the new `dev` folder.
 
     ```bash
     cd ~
@@ -39,16 +35,16 @@ You can edit a Notebook easily using the Sandbox &mdash; you don't need to insta
     ```
 
 1. In the sidebar of the sandbox, click to open your **dev** folder, then open any notebook. For example, click **How_to_guides** then double-click **Analyse_multiple_polygons.ipynb** to open it in a new tab.
-1. Edit the notebook using this interactive editor. (Learn more about [editing Jupyter Notebooks](https://docs.dea.ga.gov.au/notebooks/Beginners_guide/01_Jupyter_notebooks/).)
+1. Edit the notebook using the interactive editor. Learn how to [edit Jupyter Notebooks in the interactive editor](https://docs.dea.ga.gov.au/notebooks/Beginners_guide/01_Jupyter_notebooks/).
 1. Switch back to the **Terminal** tab then commit and push the changes to your branch. But first, you will need to configure a git email and name.
 
     ```bash
-    git config --global user.email "you@example.com"
-    git config --global user.name "Your Name"
+    git config --global user.email "you@example.com"  # Change this to your email
+    git config --global user.name "Your Name"         # Change this to your name
 
     git status
     git add --all
-    git commit -m "Edited the notebook: Analyse multiple polygons"
+    git commit -m "Edited the notebook: Analyse multiple polygons"  # Change this to your commit message
     git push -u origin your-branch
     ```
 
