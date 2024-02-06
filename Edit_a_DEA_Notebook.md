@@ -2,7 +2,9 @@ This guide will walk you through the recommended way for editing a DEA Notebook 
 
 1. Log in or sign up to the [DEA Sandbox](https://app.sandbox.dea.ga.gov.au/).
 
-    The sandbox will contain the Notebooks from the `stable` branch of the `dea-notebooks` repository. However, don't edit these because your content will be overwritten.
+    The sandbox will contain the Notebooks from the `stable` branch of the `dea-notebooks` repository.
+
+    **Warning:** Don't edit these Notebooks because your changes will not be saved!
 
     Learn more about [the DEA Sandbox](https://docs.dea.ga.gov.au/guides/setup/Sandbox/sandbox/).
 
@@ -35,7 +37,7 @@ This guide will walk you through the recommended way for editing a DEA Notebook 
     git config --global user.name "Your Name"
 
     git status
-    git add How_to_guides/Analyse_multiple_polygons.ipynb
+    git add --all
     git commit -m "Edited the notebook: Analyse multiple polygons"
     git push -u origin your-branch
     ```
@@ -77,6 +79,12 @@ This guide will walk you through the recommended way for editing a DEA Notebook 
     1. Click the second dropdown and select your branch.
     ![On Github, comparing 'your-branch' to the 'develop' branch.](./images/github-compare-branches.png)
     1. Click **Create pull request** then follow the instructions inside Github to create the pull request.
-    1. Post your pull request in [our Slack channel](https://opendatacube.slack.com/) to ask for feedback.
+    1. Post your pull request to our [Slack channel](https://opendatacube.slack.com/) for feedback.
 
-After your pull request is reviewed and merged, there will be a brief delay until it is included in the `stable` branch of the repository (in which time it will display in all new sandboxes).
+    <details>
+    <summary>**Troubleshooting: Can’t automatically merge**</summary>
+
+    TODO write this .........
+    </details>
+
+After your pull request is reviewed and merged, please wait some time until it is included in the `stable` branch of the repository.
