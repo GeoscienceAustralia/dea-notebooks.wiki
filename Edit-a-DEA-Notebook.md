@@ -12,7 +12,9 @@ You can edit a Notebook easily using the Sandbox &mdash; you don't need to insta
 
     The sandbox will contain the Notebooks from the `stable` branch of the `dea-notebooks` repository.
 
-    **Warning:** Don't edit these Notebooks because your changes will not be saved!
+    | :warning: Warning |
+    | :--- |
+    | Don't edit these Notebooks directly because your changes will not be saved! |
 
     Learn more about [the DEA Sandbox](https://docs.dea.ga.gov.au/guides/setup/Sandbox/sandbox/).
 
