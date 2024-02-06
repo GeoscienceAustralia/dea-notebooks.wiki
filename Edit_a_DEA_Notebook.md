@@ -1,7 +1,7 @@
 This guide will show you the recommended way for editing a DEA Notebook and contributing to the [dea-notebooks](https://github.com/GeoscienceAustralia/dea-notebooks) repository. It involves editing the content within the Sandbox which is an interactive online workspace where you can edit and run Jupyter Notebooks. Advanced users can use the NCI instead of the Sandbox.
 
 | :blue_book: Making a minor edit? |
-| --- |
+| :--- |
 | You may save time by instead [editing using the Github website](https://github.com/GeoscienceAustralia/dea-notebooks/wiki/Guide-to-using-DEA-Notebooks-with-the-Github-website). |
 
 ## Edit a Notebook
@@ -53,7 +53,7 @@ You can edit a Notebook easily using the Sandbox &mdash; you don't need to insta
     You will then need to enter your Github username and password. If you do not have a Github account, [sign up here](https://github.com/signup).
 
     <details>
-    <summary>**Troubleshooting: Permission denied**</summary>
+    <summary><strong>Troubleshooting: Permission denied</strong></summary>
 
     If this is your first time contributing to the 'dea-notebooks' repository, you will probably receive the error: `remote: Permission to GeoscienceAustralia/dea-notebooks.git denied`
 
@@ -61,7 +61,7 @@ You can edit a Notebook easily using the Sandbox &mdash; you don't need to insta
     </details>
 
     <details>
-    <summary>**Troubleshooting: Invalid username or password**</summary>
+    <summary><strong>Troubleshooting: Invalid username or password</strong></summary>
 
     You may encounter the following error.
 
@@ -92,7 +92,7 @@ You can edit a Notebook easily using the Sandbox &mdash; you don't need to insta
     1. Post your pull request to our [Slack channel](https://opendatacube.slack.com/) for feedback.
 
     <details>
-    <summary>**Troubleshooting: Can’t automatically merge**</summary>
+    <summary><strong>Troubleshooting: Can’t automatically merge</strong></summary>
 
     This means that you will need to update your branch with the latest changes from the `develop` branch before you merge into it. In the Sandbox's Terminal, run the following commands.
 
@@ -121,7 +121,10 @@ The above instructions should work for setting up Git on both the DEA Sandbox an
 * To get started with `dea-notebooks` using git on the NCI, the first step is to clone this repository to a suitable location. This will most likely be a location you can access on the VDI, so you can easily work with your notebooks. Note that this repo is likely to become quite large, so make sure you have enough space in the location you clone the repository to (i.e. probably not your home directory, but a directory on `/g/data/` should be perfect). 
 * If you haven't used Git on the VDI before, you will need to set up some SSH keys before you will be able to clone the repository. To set up the SSH keys, follow the instructions [here](https://help.github.com/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent/) to generate an ssh key pair in your home directory on the vdi. You will need to generate the key, register it with your `ssh` agent, and then [add the newly generated id_rsa.pub public key to your GitHub account](https://help.github.com/articles/adding-a-new-ssh-key-to-your-github-account/). 
 
-> **Troubleshooting:** Some VDI users have encountered an issue with the Firefox browser freezing with an `A webpage is slowing down your browser` error when attempting to launch JupyterLab. This seems to occur when there is a large Git repository (e.g. DEA Notebooks) in JupyterLab's working directory that causes issues with the `jupyterlab_git` extension. A workaround for this issue is to disable this extension: to do this, right click on the "Digital Earth Australia" icon on your desktop, click "Properties", and replace the text in "Command:" with the following:
+<details>
+<summary><strong>Troubleshooting: Firefox web browser freezing</strong></summary>
+
+Some VDI users have encountered an issue with the Firefox browser freezing with an `A webpage is slowing down your browser` error when attempting to launch JupyterLab. This seems to occur when there is a large Git repository (e.g. DEA Notebooks) in JupyterLab's working directory that causes issues with the `jupyterlab_git` extension. A workaround for this issue is to disable this extension: to do this, right click on the "Digital Earth Australia" icon on your desktop, click "Properties", and replace the text in "Command:" with the following:
 ```
 bash -c "module use /g/data/v10/public/modules/modulefiles && module load dea && module load otps && module load ffmpeg && jupyter serverextension disable jupyterlab_git && jupyter lab --notebook-dir=~ --NotebookApp.default_url=lab/tree/dea-notebooks"
 ```
@@ -129,4 +132,11 @@ bash -c "module use /g/data/v10/public/modules/modulefiles && module load dea &&
 ```
 jupyter serverextension disable jupyterlab_git
 ```
-> **Troubleshooting:** Some VDI users have experienced errors after the new VDI release on 26/10/2020. Check out the [VDI FAQ](https://opus.nci.org.au/display/Help/4.+VDI+FAQ) for help on this issue
+</details>
+
+<details>
+<summary><strong>Troubleshooting: Errors after VDI release on 26 Oct 2020</strong></summary>
+
+Some VDI users have experienced errors after the new VDI release on 26 Oct 2020. Check out the [VDI FAQ](https://opus.nci.org.au/display/Help/4.+VDI+FAQ) for help on this issue
+</details>
+
