@@ -40,7 +40,7 @@ You can edit a Notebook easily using the Sandbox &mdash; you don't need to insta
 
     ```bash
     git config --global user.email "you@example.com"  # Change this to your email
-    git config --global user.name "Your Name"         # Change this to your name
+    git config --global user.name "Your Name"  # Change this to your name
 
     git status
     git add --all
