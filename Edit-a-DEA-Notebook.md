@@ -6,7 +6,7 @@ This guide will show you the recommended way for editing a DEA Notebook and cont
 
 ## Edit a Notebook
 
-You can edit a Notebook easily using the Sandbox &mdash; you don't need to install anything to your computer.
+You can edit a Notebook easily using the Sandbox &mdash; you don't need to install anything to your computer. However, you must have a basic understanding of git and Github.
 
 1. Log in or sign up to the [DEA Sandbox](https://app.sandbox.dea.ga.gov.au/).
 
@@ -115,8 +115,7 @@ You can edit a Notebook easily using the Sandbox &mdash; you don't need to insta
     1. Your pull request should update to say that it is able to be merged.
     </details>
 
-1. A reviewer must review your pull request before approving and merging it.
-
+1. A reviewer must review your pull request before approving and merging it. Reviewers can follow this guide to [review pull requests](https://docs.dea.ga.gov.au/notebooks/README/#approving-pull-requests). They must check that all the [checklist](https://github.com/GeoscienceAustralia/dea-notebooks/blob/develop/.github/PULL_REQUEST_TEMPLATE.md) items have been satisfied.
 1. After your pull request is merged, please wait some time until your changes are included in the `stable` branch of the repository.
 
 ## Advanced: Using the NCI
