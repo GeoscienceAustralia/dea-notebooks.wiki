@@ -80,7 +80,7 @@ You can edit a Notebook easily using the Sandbox &mdash; you don't need to insta
 
 1. Continue editing the notebooks and pushing your changes to the branch.
 
-    | :blue_book: Push your changes regularly |
+    | :warning: Push your changes regularly |
     | :--- |
     | If you don't sign in to your Sandbox for three months, it will be deleted. Therefore, push all changes to prevent them becoming lost. |
 
