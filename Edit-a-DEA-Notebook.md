@@ -116,7 +116,7 @@ You can edit a Notebook easily using the Sandbox &mdash; you don't need to insta
     </details>
 
 1. A reviewer must review your pull request before approving and merging it. Reviewers can follow this guide to [review pull requests](https://docs.dea.ga.gov.au/notebooks/README/#approving-pull-requests). They must ensure that all the [checklist](https://github.com/GeoscienceAustralia/dea-notebooks/blob/stable/.github/PULL_REQUEST_TEMPLATE.md) items have been satisfied.
-1. After your pull request is merged, please wait some time until your changes display in new Sandboxes and on the [Notebooks section of the DEA Knowledge Hub](https://docs.dea.ga.gov.au/notebooks/README/).
+1. After your pull request is merged, please wait some time until your changes display in all new Sandboxes and on the [Notebooks section of the DEA Knowledge Hub](https://docs.dea.ga.gov.au/notebooks/README/).
 
 ## Advanced: Using the NCI
 
