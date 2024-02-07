@@ -1,12 +1,10 @@
-This guide will show you the recommended way for editing a DEA Notebook and contributing to the [dea-notebooks](https://github.com/GeoscienceAustralia/dea-notebooks) repository. It involves editing the content within the Sandbox which is an interactive online workspace where you can edit and run Jupyter Notebooks.
+This guide will show you the recommended way for editing a DEA Notebook and contributing to the [dea-notebooks](DeaNotebooksRepo) repository. It involves editing the content within the Sandbox which is an interactive online workspace where you can edit and run Jupyter Notebooks. You don't need to install anything to your computer; however, you must have a basic understanding of git and Github.
 
 | :blue_book: Making a minor edit? |
 | :--- |
 | You can save time by instead [editing using the Github website](https://github.com/GeoscienceAustralia/dea-notebooks/wiki/Guide-to-using-DEA-Notebooks-with-the-Github-website). |
 
 ## Edit a Notebook
-
-You can edit a Notebook easily using the Sandbox &mdash; you don't need to install anything to your computer. However, you must have a basic understanding of git and Github.
 
 1. Log in or sign up to the [DEA Sandbox](https://app.sandbox.dea.ga.gov.au/).
 
@@ -17,7 +15,6 @@ You can edit a Notebook easily using the Sandbox &mdash; you don't need to insta
     | Don't edit these Notebooks directly because your changes will not be saved! |
 
 1. Click the "**+**" (plus) icon in the top-left to open the **Launcher** then click to open the **Terminal**. This is a Linux terminal for your sandbox environment.
-
 1. Navigate to the home directory then clone the 'dea-notebooks' repository's `develop` branch into a new folder called `dev`. Then, enter the new `dev` folder.
 
     ```bash
@@ -55,7 +52,7 @@ You can edit a Notebook easily using the Sandbox &mdash; you don't need to insta
 
     If this is your first time contributing to the 'dea-notebooks' repository, you will probably receive the error: `remote: Permission to GeoscienceAustralia/dea-notebooks.git denied`
 
-    To resolve this, an existing member of the 'dea-notebooks' repository will need to send you an invite. They must go to [dea-notebooks](https://github.com/GeoscienceAustralia/dea-notebooks) &gt; **Settings** &gt; **Collaborators and Teams** &gt; **Search by username ...** &gt; **Add Collaborator**.
+    To resolve this, an existing member of the 'dea-notebooks' repository will need to send you an invite. They must go to [dea-notebooks](DeaNotebooksRepo) &gt; **Settings** &gt; **Collaborators and Teams** &gt; **Search by username ...** &gt; **Add Collaborator**.
     </details>
 
     <details>
@@ -86,7 +83,7 @@ You can edit a Notebook easily using the Sandbox &mdash; you don't need to insta
 
 1. Once you are ready to publish your changes, create a pull request to merge your branch into the `develop` branch.
 
-    1. Open the [dea-notebooks repository](https://github.com/GeoscienceAustralia/dea-notebooks) &gt; click **Pull requests** &gt; click **New pull request**.
+    1. Open the [dea-notebooks repository](DeaNotebooksRepo) &gt; click **Pull requests** &gt; click **New pull request**.
     1. Click the second dropdown and select your branch.
 
         ![On Github, comparing 'your-branch' to the 'develop' branch.](./images/github-compare-branches.png)
@@ -152,3 +149,4 @@ jupyter serverextension disable jupyterlab_git
 Some VDI users have experienced errors after the new VDI release on 26 October 2020. Check out the [VDI FAQ](https://opus.nci.org.au/display/Help/4.+VDI+FAQ) for help on this issue
 </details>
 
+[DeaNotebooksRepo]: https://github.com/GeoscienceAustralia/dea-notebooks
