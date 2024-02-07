@@ -30,7 +30,7 @@ This guide will show you how to create a new DEA Notebook and contribute it to t
 1. Enter the folder where you want to put your new Notebook, then copy the [DEA Notebooks Template](NotebookTemplate) into this folder with a relevant filename.
 
     ```bash
-    cd How_to_guides  # Enter any of the folders
+    cd How_to_guides  # Enter one of the folders
 
     cp ../DEA_notebooks_template.ipynb Your_page.ipynb  # Change this from 'Your_page' to a relevant filename for your page
     ```
