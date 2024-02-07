@@ -87,7 +87,7 @@ You can edit a Notebook easily using the Sandbox &mdash; you don't need to insta
         ![On Github, comparing 'your-branch' to the 'develop' branch.](./images/github-compare-branches.png)
 
     1. Click **Create pull request** then follow the instructions in Github to create the pull request.
-    1. Post your pull request in our [Slack channel](https://opendatacube.slack.com/) for feedback.
+    1. Post your pull request to our [Slack channel](https://opendatacube.slack.com/) for feedback.
 
     <details>
     <summary><strong>Troubleshooting: Can’t automatically merge</strong></summary>
