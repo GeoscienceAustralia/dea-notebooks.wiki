@@ -32,13 +32,13 @@ This guide will show you how to create a new DEA Notebook and contribute it to t
     ```bash
     cd How_to_guides  # Enter one of the folders
 
-    cp ../DEA_notebooks_template.ipynb Your_page.ipynb  # Change this from 'Your_page' to a relevant filename for your page
+    cp ../DEA_notebooks_template.ipynb Your_page.ipynb  # Change 'Your_page' to a relevant filename
     ```
 
     The filename will displays in the URL of your page, so make sure it is relevant and not too long.
 
 1. In the sidebar, double-click the new page to open it in a new tab.
-1. You can now edit the page in the interactive editor. The template will guide you on how to write each section of the content. You must also commit your changes and eventually publish them. Learn how to do this in the [Edit a DEA Notebook](./Edit-a-DEA-Notebook) guide.
+1. You can now edit the page in the interactive editor. The template will guide you on how to write each section of the content. You must regularly commit your changes and eventually make a pull request. Learn how to do this in the [Edit a DEA Notebook](./Edit-a-DEA-Notebook) guide.
 
 [DeaNotebooksRepo]: https://github.com/GeoscienceAustralia/dea-notebooks
 [NotebookTemplate]: https://github.com/GeoscienceAustralia/dea-notebooks/blob/develop/DEA_notebooks_template.ipynb
