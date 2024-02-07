@@ -41,7 +41,7 @@ This guide will show you the recommended way for editing a DEA Notebook and cont
 
     git status
     git add --all
-    git commit -m "Edited the notebook: Analyse multiple polygons"  # Change this to your commit message
+    git commit -m "Edited the notebook: Analyse multiple polygons"  # Change this to a relevant commit message
     git push -u origin your-branch  # Change this to a relevant branch name
     ```
 
