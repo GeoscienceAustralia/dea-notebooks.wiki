@@ -79,6 +79,11 @@ You can edit a Notebook easily using the Sandbox &mdash; you don't need to insta
     </details>
 
 1. Continue editing the notebooks and pushing your changes to the branch.
+
+    | :blue_book: Push your changes regularly |
+    | :--- |
+    | If you don't sign in to your Sandbox for three months, it will be deleted. Therefore, push all changes to prevent them becoming lost. |
+
 1. Once you are ready to publish your changes, create a pull request to merge your branch into the `develop` branch.
 
     1. Open the [dea-notebooks repository](https://github.com/GeoscienceAustralia/dea-notebooks) &gt; click **Pull requests** &gt; click **New pull request**.
