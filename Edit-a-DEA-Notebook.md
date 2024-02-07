@@ -103,6 +103,8 @@ You can edit a Notebook easily using the Sandbox &mdash; you don't need to insta
         git merge develop
         ```
 
+        You will be prompted to name the merge commit. Accept the default name by pressing `Esc` on your keyboard, then type `:wq` followed by `Enter`.
+
     1. Resolve any merge conflicts that occur.
     1. Push to your branch.
 
