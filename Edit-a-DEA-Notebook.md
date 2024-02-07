@@ -103,7 +103,7 @@ You can edit a Notebook easily using the Sandbox &mdash; you don't need to insta
         git merge develop
         ```
 
-        You will be prompted to name the merge commit. Accept the default name by pressing `Esc` on your keyboard, then type `:wq` followed by `Enter`.
+        You will be prompted to name the merge commit. Accept the default name by pressing `Esc` on your keyboard, then type `:wq` followed by `Enter`. (This prompt uses the Vim editor.)
 
     1. Resolve any merge conflicts that occur.
     1. Push to your branch.
@@ -115,7 +115,9 @@ You can edit a Notebook easily using the Sandbox &mdash; you don't need to insta
     1. Your pull request should update to say that it is able to be merged.
     </details>
 
-After your pull request is reviewed and merged, please wait some time until your changes are included in the `stable` branch of the repository.
+1. A reviewer must review your pull request before approving and merging it.
+
+1. After your pull request is merged, please wait some time until your changes are included in the `stable` branch of the repository.
 
 ## Advanced: Using the NCI
 
