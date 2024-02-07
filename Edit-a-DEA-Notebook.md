@@ -14,7 +14,7 @@ This guide will show you the recommended way for editing a DEA Notebook and cont
     | :--- |
     | Don't edit these Notebooks directly because your changes will not be saved! |
 
-1. Click the "**+**" (plus) icon in the top-left to open the **Launcher** then click to open the **Terminal**. This is a Linux terminal for your sandbox environment.
+1. Click the "**+**" (plus) icon in the top-left to open the **Launcher** then click to open the **Terminal**. This is a Linux terminal for your Sandbox environment.
 1. Navigate to the home directory then clone the 'dea-notebooks' repository's `develop` branch into a new folder called `dev`. Then, enter the new `dev` folder.
 
     ```bash
@@ -28,7 +28,7 @@ This guide will show you the recommended way for editing a DEA Notebook and cont
 1. Create a new git branch with a name of your choice.
 
     ```bash
-    git checkout -b your-branch  # Change this to your branch name
+    git checkout -b your-branch  # Change this to a relevant branch name
     ```
 
 1. In the sidebar of the sandbox, click to open your **dev** folder, then open any notebook. For example, click **How_to_guides** then double-click **Analyse_multiple_polygons.ipynb** to open it in a new tab.
@@ -42,7 +42,7 @@ This guide will show you the recommended way for editing a DEA Notebook and cont
     git status
     git add --all
     git commit -m "Edited the notebook: Analyse multiple polygons"  # Change this to your commit message
-    git push -u origin your-branch  # Change this to your branch name
+    git push -u origin your-branch  # Change this to a relevant branch name
     ```
 
     You will then need to enter your Github username and password. If you do not have a Github account, [sign up here](https://github.com/signup).
