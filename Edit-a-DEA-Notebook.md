@@ -88,7 +88,7 @@ This guide will show you the recommended way for editing a DEA Notebook and cont
 
         ![On Github, comparing 'your-branch' to the 'develop' branch.](./images/github-compare-branches.png)
 
-    1. Click **Create pull request** then follow the instructions in Github to create the pull request.
+    1. Click **Create pull request** then follow the instructions in Github to create the pull request and ensure to complete all [checklist](PrChecklist) items.
     1. Post your pull request to our [Slack channel](https://opendatacube.slack.com/) for feedback.
 
     <details>
@@ -117,7 +117,7 @@ This guide will show you the recommended way for editing a DEA Notebook and cont
     1. Your pull request should update to say that it is able to be merged.
     </details>
 
-1. A reviewer must review your pull request before approving and merging it. Reviewers can follow this guide to [review pull requests](https://docs.dea.ga.gov.au/notebooks/README/#approving-pull-requests). They must ensure that all the [checklist](https://github.com/GeoscienceAustralia/dea-notebooks/blob/stable/.github/PULL_REQUEST_TEMPLATE.md) items have been satisfied.
+1. A reviewer must review your pull request before approving and merging it. Reviewers can follow this guide to [review pull requests](https://docs.dea.ga.gov.au/notebooks/README/#approving-pull-requests). They must ensure that all the [checklist](PrChecklist) items have been satisfied.
 1. After your pull request is merged, please wait some time until your changes display in all new Sandboxes and on the [Notebooks section of the DEA Knowledge Hub](https://docs.dea.ga.gov.au/notebooks/README/).
 
 ## Advanced: Using the NCI
@@ -150,3 +150,4 @@ Some VDI users have experienced errors after the new VDI release on 26 October 2
 </details>
 
 [DeaNotebooksRepo]: https://github.com/GeoscienceAustralia/dea-notebooks
+[PrChecklist]: https://github.com/GeoscienceAustralia/dea-notebooks/blob/stable/.github/PULL_REQUEST_TEMPLATE.md
