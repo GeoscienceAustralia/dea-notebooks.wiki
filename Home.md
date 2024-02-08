@@ -1,5 +1,12 @@
 # Digital Earth Australia Notebooks wiki
 
+<!-- ## Getting started -->
+<!--  -->
+<!-- To get started, see either of these articles. -->
+<!--  -->
+<!-- * [Create a DEA Notebook](/GeoscienceAustralia/dea-notebooks/wiki/Create-a-DEA-Notebook) -->
+<!-- * [Edit a DEA Notebook](/GeoscienceAustralia/dea-notebooks/wiki/Edit-a-DEA-Notebook) -->
+
 ## Useful links
 
 * The [Digital Earth Australia User Guide](https://docs.dea.ga.gov.au/)
