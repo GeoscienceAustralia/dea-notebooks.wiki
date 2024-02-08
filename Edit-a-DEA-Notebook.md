@@ -14,7 +14,10 @@ This guide will show you the recommended way for editing a DEA Notebook and cont
     | :--- |
     | Don't edit these Notebooks directly because your changes will not be saved! |
 
-1. Click the "**+**" (plus) icon in the top-left to open the **Launcher** then click to open the **Terminal**. This is a Linux terminal for your Sandbox environment.
+1. Click the blue "**+**" (New Launcher) button in the top-left corner to open the **Launcher** then click to open the **Terminal**. This is a Linux terminal for your Sandbox environment.
+
+    ![The Launcher application in the Sandbox. The notebooks are listed in the sidebar.](./images/sandbox-launcher.png)
+
 1. Navigate to the home directory then clone the 'dea-notebooks' repository's `develop` branch into a new folder called `dev`. Then, enter the new `dev` folder.
 
     ```bash
