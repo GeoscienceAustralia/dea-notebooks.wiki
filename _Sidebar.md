@@ -2,7 +2,7 @@
 
 * [Create a DEA Notebook](/GeoscienceAustralia/dea-notebooks/wiki/Create-a-DEA-Notebook)
 * [Edit a DEA Notebook](/GeoscienceAustralia/dea-notebooks/wiki/Edit-a-DEA-Notebook)
-* [List of Jupyter Notebook tags](https://github.com/GeoscienceAustralia/dea-notebooks/wiki/List-of-tags)
+* [List of tags](https://github.com/GeoscienceAustralia/dea-notebooks/wiki/List-of-tags)
 
 # More ...
 
