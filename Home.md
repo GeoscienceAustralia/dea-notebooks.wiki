@@ -7,19 +7,6 @@ To get started, see either of these articles.
 * [Create a DEA Notebook](/GeoscienceAustralia/dea-notebooks/wiki/Create-a-DEA-Notebook)
 * [Edit a DEA Notebook](/GeoscienceAustralia/dea-notebooks/wiki/Edit-a-DEA-Notebook)
 
-## Useful links
-
-* The [Digital Earth Australia User Guide](https://docs.dea.ga.gov.au/)
-* The [Digital Earth Australia Glossary](https://docs.dea.ga.gov.au/about/glossary.html)
-* Join the [Open Data Cube slack](https://opendatacube.slack.com). This is a friendly and active community of Open Data Cube users who are always happy to help answer any questions about DEA, Open Data Cube, `xarray` and Python!
-* The DEA NCI and Sandbox environments both contain slightly different datasets. To see what data is available, use:
-    * [DEA Explorer](https://explorer.dea.ga.gov.au/) for browsing the data that is available within DEA's NCI environment
-    * [DEA Sandbox Explorer](https://explorer.sandbox.dea.ga.gov.au) for browsing the data that is available within DEA's Sandbox environment
-* Explore DEA products in [DEA Maps](https://maps.dea.ga.gov.au/)
-
-### External links
-* Very extensive page of resources for performing [deep learning on satellite imagery](https://github.com/robmarkcole/satellite-image-deep-learning)
-
 ## Getting started on the NCI/Virtual Desktop Infrastructure
 
 1. Register for an account on the NCI [using the guide here](https://docs.dea.ga.gov.au/setup/NCI/account.html)
@@ -38,3 +25,19 @@ To get started, see either of these articles.
 ## DEA Notebooks template notebook
 
 When writing notebooks for your own analyses, copy and rename the [DEA Notebooks template notebook](https://github.com/GeoscienceAustralia/dea-notebooks/blob/master/DEA_notebooks_template.ipynb). This template has been developed to make it easier to create new notebooks that meet all pull request checklist requirements. The template notebook contains a simple structure and useful general advice on writing and formatting Jupyter notebooks. 
+
+## Other resources
+
+Useful links:
+
+* The [Digital Earth Australia User Guide](https://docs.dea.ga.gov.au/)
+* The [Digital Earth Australia Glossary](https://docs.dea.ga.gov.au/about/glossary.html)
+* Join the [Open Data Cube slack](https://opendatacube.slack.com). This is a friendly and active community of Open Data Cube users who are always happy to help answer any questions about DEA, Open Data Cube, `xarray` and Python!
+* The DEA NCI and Sandbox environments both contain slightly different datasets. To see what data is available, use:
+    * [DEA Explorer](https://explorer.dea.ga.gov.au/) for browsing the data that is available within DEA's NCI environment
+    * [DEA Sandbox Explorer](https://explorer.sandbox.dea.ga.gov.au) for browsing the data that is available within DEA's Sandbox environment
+* Explore DEA products in [DEA Maps](https://maps.dea.ga.gov.au/)
+
+External links:
+
+* Very extensive page of resources for performing [deep learning on satellite imagery](https://github.com/robmarkcole/satellite-image-deep-learning)
