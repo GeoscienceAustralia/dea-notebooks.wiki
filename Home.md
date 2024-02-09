@@ -1,4 +1,6 @@
-# Digital Earth Australia Notebooks wiki
+# DEA Notebooks Wiki
+
+Welcome to the Wiki for the Jupyter Notebooks of Digital Earth Australia.
 
 ## Getting started
 
