@@ -52,6 +52,8 @@ This guide will show you the recommended way for editing a DEA Notebook and cont
     <details>
     <summary><strong>Troubleshooting: Permission denied</strong></summary>
 
+    <br />
+
     If this is your first time contributing to the 'dea-notebooks' repository, you will probably receive the error: `remote: Permission to GeoscienceAustralia/dea-notebooks.git denied`
 
     To resolve this, an existing member of the 'dea-notebooks' repository will need to send you an invite. They must go to [dea-notebooks](DeaNotebooksRepo) &gt; **Settings** &gt; **Collaborators and Teams** &gt; **Search by username ...** &gt; **Add Collaborator**.
@@ -59,6 +61,8 @@ This guide will show you the recommended way for editing a DEA Notebook and cont
 
     <details>
     <summary><strong>Troubleshooting: Invalid username or password</strong></summary>
+
+    <br />
 
     You may encounter the following error.
 
@@ -96,6 +100,8 @@ This guide will show you the recommended way for editing a DEA Notebook and cont
     <details>
     <summary><strong>Troubleshooting: Can’t automatically merge</strong></summary>
 
+    <br />
+
     This means that you will need to merge the latest `develop` branch into your branch and resolve any 'merge conflicts'. 
 
     1. In the Sandbox's Terminal, run the following commands.
@@ -132,6 +138,8 @@ Advanced users can use the NCI via the Virtual Desktop Infrastructure (VDI) inst
 <details>
 <summary><strong>Troubleshooting: Firefox web browser freezing</strong></summary>
 
+<br />
+
 Some VDI users have encountered an issue with the Firefox browser freezing with an `A webpage is slowing down your browser` error when attempting to launch JupyterLab. This seems to occur when there is a large Git repository (e.g. DEA Notebooks) in JupyterLab's working directory that causes issues with the `jupyterlab_git` extension. A workaround for this issue is to disable this extension: to do this, right click on the "Digital Earth Australia" icon on your desktop, click "Properties", and replace the text in "Command:" with the following:
 
 ```bash
@@ -147,6 +155,8 @@ jupyter serverextension disable jupyterlab_git
 
 <details>
 <summary><strong>Troubleshooting: Errors after VDI release on 26 October 2020</strong></summary>
+
+<br />
 
 Some VDI users have experienced errors after the new VDI release on 26 October 2020. Check out the [VDI FAQ](https://opus.nci.org.au/display/Help/4.+VDI+FAQ) for help on this issue
 </details>
