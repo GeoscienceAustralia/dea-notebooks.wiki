@@ -4,7 +4,9 @@
 * [Edit a DEA Notebook](/GeoscienceAustralia/dea-notebooks/wiki/Edit-a-DEA-Notebook)
 * [List of Jupyter Notebook tags](https://github.com/GeoscienceAustralia/dea-notebooks/wiki/List-of-tags)
 
-# Other resources
+# More ...
+
+Other resources:
 
 * [DEA User Guide](https://docs.dea.ga.gov.au/)
 * [DEA Glossary](https://docs.dea.ga.gov.au/about/glossary.html)
@@ -12,7 +14,7 @@
 * [DEA Guide to Using Gadi](https://github.com/GeoscienceAustralia/dea-notebooks/wiki/A-DEA-Guide-for-using-Gadi)
 * [Resources for data visualisation in Python](https://github.com/GeoscienceAustralia/dea-notebooks/wiki/Resources-for-data-visualisation-in-Python)
 
-# DEA Notebooks 2023 Hackathon
+DEA Notebooks 2023 Hackathon:
 
 * [Wiki page and ideas](https://github.com/GeoscienceAustralia/dea-notebooks/wiki/DEA-Notebooks-2023-hackathon-planning)
 * [Github projects board](https://github.com/orgs/GeoscienceAustralia/projects/4)
