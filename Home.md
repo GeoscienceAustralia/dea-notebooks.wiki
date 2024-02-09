@@ -9,7 +9,9 @@ To get started, see either of these articles.
 * [Create a DEA Notebook](/GeoscienceAustralia/dea-notebooks/wiki/Create-a-DEA-Notebook)
 * [Edit a DEA Notebook](/GeoscienceAustralia/dea-notebooks/wiki/Edit-a-DEA-Notebook)
 
-## Getting started on the NCI/Virtual Desktop Infrastructure
+## More ...
+
+### Getting started on the NCI/Virtual Desktop Infrastructure
 
 1. Register for an account on the NCI [using the guide here](https://docs.dea.ga.gov.au/setup/NCI/account.html)
     * Pay particular attention to the [NCI Data Access Groups](https://docs.dea.ga.gov.au/setup/NCI/account.html#id2) step of the guide. Joining these NCI projects allows you to have access to DEA's satellite datasets and derived products.
@@ -24,7 +26,7 @@ To get started, see either of these articles.
    * If you run into problems with the VDI, check the latest [FAQ](https://opus.nci.org.au/display/Help/4.+VDI+FAQ)
 3. Follow the instructions in [Using git with DEA Notebooks](https://github.com/GeoscienceAustralia/dea-notebooks/wiki/Guide-to-using-DEA-Notebooks-with-git) to start writing your own notebooks or contribute back to the repository using `git` or Github.
 
-## Other resources
+### Other resources
 
 Useful links:
 
