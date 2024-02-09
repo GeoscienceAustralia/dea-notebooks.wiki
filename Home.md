@@ -1,11 +1,11 @@
 # Digital Earth Australia Notebooks wiki
 
-<!-- ## Getting started -->
-<!--  -->
-<!-- To get started, see either of these articles. -->
-<!--  -->
-<!-- * [Create a DEA Notebook](/GeoscienceAustralia/dea-notebooks/wiki/Create-a-DEA-Notebook) -->
-<!-- * [Edit a DEA Notebook](/GeoscienceAustralia/dea-notebooks/wiki/Edit-a-DEA-Notebook) -->
+## Getting started
+
+To get started, see either of these articles.
+
+* [Create a DEA Notebook](/GeoscienceAustralia/dea-notebooks/wiki/Create-a-DEA-Notebook)
+* [Edit a DEA Notebook](/GeoscienceAustralia/dea-notebooks/wiki/Edit-a-DEA-Notebook)
 
 ## Useful links
 
@@ -19,13 +19,6 @@
 
 ### External links
 * Very extensive page of resources for performing [deep learning on satellite imagery](https://github.com/robmarkcole/satellite-image-deep-learning)
-
-
-## Getting started on the DEA Sandbox
-
-1. Sign up to the DEA Sandbox JupyterLab environment using your email and log in [using the guide here](https://docs.dea.ga.gov.au/setup/Sandbox/sandbox.html). This may take ~5 minutes if this is the first time signing in to the Sandbox.
-2. One you are logged in to the Sandbox, you will be presented with a selection of ready-made Jupyter notebooks in the Sandbox's built-in file browser which will walk you through getting started with DEA. Browse to find a notebook you want to run (e.g. `Beginners_guide/Jupyter_notebooks.ipynb`) and double-click to launch it.
-3. Follow the instructions in [Using git with DEA Notebooks](https://github.com/GeoscienceAustralia/dea-notebooks/wiki/Guide-to-using-DEA-Notebooks-with-git) to start writing your own notebooks or contribute back to the repository using `git` or Github.
 
 ## Getting started on the NCI/Virtual Desktop Infrastructure
 
