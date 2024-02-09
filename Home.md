@@ -2,7 +2,7 @@
 
 Welcome to the Wiki for the Jupyter Notebooks of Digital Earth Australia.
 
-## Getting started
+## How to contribute
 
 To get started, see either of these articles.
 
