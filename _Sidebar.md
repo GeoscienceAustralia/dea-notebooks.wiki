@@ -9,6 +9,8 @@
 <details>
 <summary>Other resources</summary>
 
+<br />
+
 * [DEA User Guide](https://docs.dea.ga.gov.au/)
 * [DEA Glossary](https://docs.dea.ga.gov.au/about/glossary.html)
 * [Remote sensing FAQs and links](https://github.com/GeoscienceAustralia/dea-notebooks/wiki/Remote-sensing-FAQs-and-links)
@@ -18,6 +20,8 @@
 
 <details>
 <summary>DEA Notebooks 2023 Hackathon</summary>
+
+<br />
 
 * [Wiki page and ideas](https://github.com/GeoscienceAustralia/dea-notebooks/wiki/DEA-Notebooks-2023-hackathon-planning)
 * [Github projects board](https://github.com/orgs/GeoscienceAustralia/projects/4)
