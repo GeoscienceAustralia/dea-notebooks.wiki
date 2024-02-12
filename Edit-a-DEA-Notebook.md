@@ -108,7 +108,7 @@ This guide will show you the recommended way for editing a DEA Notebook and cont
 
         ```bash
         git checkout develop
-        git pull
+        git pull origin develop
         git checkout your-branch
         git merge develop
         ```
@@ -119,7 +119,7 @@ This guide will show you the recommended way for editing a DEA Notebook and cont
     1. Push to your branch.
 
         ```bash
-        git push
+        git push origin your-branch
         ```
 
     1. Your pull request should update to say that it is able to be merged.
