@@ -8,6 +8,7 @@ To get started, see either of these articles.
 
 * [Create a DEA Notebook](/GeoscienceAustralia/dea-notebooks/wiki/Create-a-DEA-Notebook)
 * [Edit a DEA Notebook](/GeoscienceAustralia/dea-notebooks/wiki/Edit-a-DEA-Notebook)
+* [Edit the DEA Tools](/GeoscienceAustralia/dea-notebooks/wiki/Edit-the-DEA-Tools)
 
 ## More ...
 
