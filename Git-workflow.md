@@ -4,29 +4,28 @@ The `dea-notebooks` repository uses 'branches' to manage individuals'
 notebooks, and to allow easy publishing of notebooks ready to be shared.
 There are two main types of branches:
 
--   [develop branch](https://github.com/GeoscienceAustralia/dea-notebooks/tree/develop):
-    The `develop` branch is the **default branch** where notebooks are
-    put as they are being prepared to be shared publicly. Notebooks
-    added to this branch will be periodically merged into the `stable`
-    branch after testing and evaluation. The `develop` branch is
-    protected and requires changes to be approved via a 'pull request'
-    and review checklist before they appear on the branch.
--   [stable branch](https://github.com/GeoscienceAustralia/dea-notebooks/tree/stable):
-    The `stable` branch contains DEA's collection of publicly available
-    notebooks. Notebooks added to this branch will become part of the
-    official DEA documentation and are published on the [DEA Knowledge
-    Hub](https://docs.dea.ga.gov.au/). The `stable` branch is protected,
-    and is periodically updated with new content from the `develop`
-    branch via a 'pull request' (for `develop` \> `stable` pull
-    requests, *merge using the 'Create a merge commit' option*).
--   [Working branches](https://github.com/GeoscienceAustralia/dea-notebooks/branches):
-    All other branches in the repository are working spaces for users of
-    `dea-notebooks`. They have a unique name (typically named after the
-    user, e.g. `ClaireK`, `BexDunn`). The notebooks on these branches
-    can be works-in-progress and do not need to be pretty or complete.
-    By using a working branch, it is easy to use scripts and algorithms
-    from `dea-notebooks` in your own work or share and collaborate on a
-    working version of a notebook or code.
+* [develop branch](https://github.com/GeoscienceAustralia/dea-notebooks/tree/develop):
+  The `develop` branch is the **default branch** where notebooks are
+  put as they are being prepared to be shared publicly. Changes made to this branch will be 
+  merged into the `stable` branch after we review and test the changes. The `develop` branch is
+  protected and requires changes to be approved via a 'pull request'
+  and review checklist before they appear on the branch.
+* [stable branch](https://github.com/GeoscienceAustralia/dea-notebooks/tree/stable):
+  The `stable` branch contains DEA's collection of publicly available
+  notebooks. Notebooks added to this branch will become part of the
+  official DEA documentation and are also published on the [DEA Knowledge
+  Hub](https://docs.dea.ga.gov.au/). The `stable` branch is protected,
+  and is regularly updated with new content from the `develop`
+  branch via a 'pull request' (for `develop` \> `stable` pull
+  requests, *merge using the 'Create a merge commit' option*).
+* [Working branches](https://github.com/GeoscienceAustralia/dea-notebooks/branches):
+  All other branches in the repository are working spaces for users of
+  `dea-notebooks`. They have a unique name (typically named after the
+  user, e.g. `ClaireK`, `BexDunn`). The notebooks on these branches
+  can be works-in-progress and do not need to be pretty or complete.
+  By using a working branch, it is easy to use scripts and algorithms
+  from `dea-notebooks` in your own work or share and collaborate on a
+  working version of a notebook or code.
 
 ## Publishing notebooks to the stable branch
 
@@ -42,7 +41,7 @@ many of these checklist items are complete as possible or leave a
 comment in the pull request asking for help with any remaining checklist
 items.
 
-## Draft pull requests
+### Draft pull requests
 
 For pull requests you would like help with or that are a work in
 progress, consider using Github's [draft pull
@@ -51,7 +50,7 @@ feature. This indicates that your work is still a draft, allowing you to
 get feedback from other DEA users before it is published on the
 `develop` branch.
 
-## DEA Notebooks template notebook
+### DEA Notebooks template notebook
 
 A template notebook has been developed to make it easier to create new
 notebooks that meet all the pull request checklist requirements. The
