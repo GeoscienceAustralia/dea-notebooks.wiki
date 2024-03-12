@@ -42,3 +42,9 @@ This guide will show you how to create a new DEA Notebook and contribute it to t
 
 [DeaNotebooksRepo]: https://github.com/GeoscienceAustralia/dea-notebooks
 [NotebookTemplate]: https://github.com/GeoscienceAustralia/dea-notebooks/blob/develop/DEA_notebooks_template.ipynb
+
+
+
+-   [Supplementary_data](https://github.com/GeoscienceAustralia/dea-notebooks/tree/stable/Supplementary_data):
+    *Supplementary files required for the analyses above (e.g. images,
+    rasters, shapefiles, training data)*

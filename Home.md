@@ -4,7 +4,7 @@ Welcome to the Wiki for the Jupyter Notebooks of Digital Earth Australia.
 
 ## How to contribute
 
-To get started, see either of these articles.
+To get started, see these articles.
 
 * [Git workflow](/GeoscienceAustralia/dea-notebooks/wiki/Git-workflow)
 * [Create a DEA Notebook](/GeoscienceAustralia/dea-notebooks/wiki/Create-a-DEA-Notebook)
