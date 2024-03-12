@@ -1,7 +1,6 @@
+# DEA Notebooks Wiki
+
 * [[Home]]
-
-# How to contribute
-
 * [[Git workflow]]
 * [[Create a DEA Notebook]]
 * [[Edit a DEA Notebook]]
