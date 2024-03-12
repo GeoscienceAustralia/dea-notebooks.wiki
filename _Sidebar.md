@@ -1,3 +1,5 @@
+* [[Home]]
+
 # How to contribute
 
 * [[Git workflow]]
