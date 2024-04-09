@@ -133,4 +133,4 @@ To ensure that an alert box displays correctly on the Knowledge Hub as well as t
 
 This will display as follows.
 
-~[An example of an alert box on the Knowledge Hub.](./images/notebook-alert-box-nbsphinx.png)
+![An example of an alert box on the Knowledge Hub.](./images/notebook-alert-box-nbsphinx.png)
