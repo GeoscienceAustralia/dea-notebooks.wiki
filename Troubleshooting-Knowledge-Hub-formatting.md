@@ -119,3 +119,18 @@ etc
 
 ```
 
+## Alert boxes
+
+To ensure that an alert box displays correctly on the Knowledge Hub as well as the DEA Sandbox, you must use the specific formatting below. There must be blank lines separating the 'div' tags from the content, and Markdown must be used inside the 'div'. (If you don't follow this exact format, the alert box could be stripped of formatting and HTML tags on the Knowledge Hub.)
+
+```markdown
+<div class="alert alert-info">
+
+**Note:** Visit the [DEA Intertidal product description](https://knowledge.dea.ga.gov.au/notebooks/DEA_products/DEA_Intertidal/) for technical information about DEA Intertidal including a comprehensive review of the methods employed in the generation of datasets in this product suite.
+
+</div>
+```
+
+This will display as follows.
+
+~[An example of an alert box on the Knowledge Hub.](./images/notebook-alert-box-nbsphinx.png)
