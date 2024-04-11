@@ -23,7 +23,7 @@
 </details>
 
 <details>
-<summary>DEA Notebooks 2023 Hackathon</summary>
+<summary>DEA Projects Board</summary>
 
 <br />
 
