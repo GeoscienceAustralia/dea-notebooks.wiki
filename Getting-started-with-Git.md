@@ -11,7 +11,7 @@ Read more about [GitHub and Git](https://docs.github.com/en/get-started/start-yo
 
 ## Sign up for a free GitHub.org account
 
-The following [guide](https://docs.github.com/en/get-started/start-your-journey/creating-an-account-on-github) will help you to set up a free account on github.org which will allow you to create personal copies of DEA-notebooks resources and enable you to contribute your own code to the repository.
+The guide '[Creating an account on GitHub](https://docs.github.com/en/get-started/start-your-journey/creating-an-account-on-github)' will help you to set up a free account on github.org which will allow you to create personal copies of DEA-notebooks resources and enable you to contribute your own code to the repository.
 To work with Git and the dea-notebooks repository, you can complete your Git-related actions directly in the github.com browser and via the command line in the DEA Sandbox and NCI environment. 
 DEA Sandbox also has a Git API in the left hand workbench menu that simplifies many git tasks, eliminating most of the need to work on the command line.
 
