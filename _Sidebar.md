@@ -27,7 +27,6 @@
 
 <br />
 
-* [Wiki page and ideas](https://github.com/GeoscienceAustralia/dea-notebooks/wiki/DEA-Notebooks-2023-hackathon-planning)
 * [Github projects board](https://github.com/orgs/GeoscienceAustralia/projects/4)
 </details>
 
