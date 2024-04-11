@@ -7,11 +7,12 @@
 * [[Create a DEA Notebook]]
 * [[Edit a DEA Notebook]]
 * [[Contributing and reviewing DEA Notebooks]]
+
+# More ...
+
 * [[Edit the DEA Tools]]
 * [[Troubleshooting Knowledge Hub formatting]]
 * [[List of tags]]
-
-# More ...
 
 <details>
 <summary>Other resources</summary>
