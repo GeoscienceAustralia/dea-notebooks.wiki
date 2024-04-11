@@ -1,6 +1,7 @@
 # DEA Notebooks Wiki
 
 * [[Home]]
+* [[Getting started on the NCI Virtual Desktop Infrastructure]]
 * [[Git workflow]]
 * [[Create a DEA Notebook]]
 * [[Edit a DEA Notebook]]
