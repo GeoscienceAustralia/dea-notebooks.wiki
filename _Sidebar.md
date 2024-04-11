@@ -4,9 +4,9 @@
 * [Getting started on the DEA Sandbox](https://knowledge.dea.ga.gov.au/guides/setup/Sandbox/sandbox/)
 * [[Getting started on the NCI Virtual Desktop Infrastructure]]
 * [[Getting started with Git]]
-* [[Git workflow]]
 * [[Create a DEA Notebook]]
 * [[Edit a DEA Notebook]]
+* [[Contributing and reviewing DEA Notebooks]]
 * [[Edit the DEA Tools]]
 * [[Troubleshooting Knowledge Hub formatting]]
 * [[List of tags]]
