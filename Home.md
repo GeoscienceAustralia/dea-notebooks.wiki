@@ -6,9 +6,9 @@ Welcome to the Wiki for the Jupyter Notebooks of Digital Earth Australia.
 
 To get started, see these articles.
 
-* [[Git workflow]]
 * [[Create a DEA Notebook]]
 * [[Edit a DEA Notebook]]
+* [[Contributing and reviewing DEA Notebooks]]
 * [[Edit the DEA Tools]]
 
 ## More ...
