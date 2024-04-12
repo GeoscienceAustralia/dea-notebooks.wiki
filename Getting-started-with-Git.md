@@ -15,7 +15,7 @@ The guide '[Creating an account on GitHub](https://docs.github.com/en/get-starte
 To work with Git and the dea-notebooks repository, you can complete your Git-related actions directly in the github.com browser and via the command line in the DEA Sandbox and NCI environment. 
 DEA Sandbox also has a Git API in the left hand workbench menu that simplifies many git tasks, eliminating most of the need to work on the command line.
 
-## Getting your own copy dea-notebooks
+## Getting your own copy of dea-notebooks
 
 To avoid losing your work between DEA Sandbox (or NCI) sessions, you will need to:
 
