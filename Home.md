@@ -9,6 +9,7 @@ To get started, see these articles.
 * [[Create a DEA Notebook]]
 * [[Edit a DEA Notebook]]
 * [[Contributing and reviewing DEA Notebooks]]
+* [[Open Data Cube Cheatsheet]]
 
 ## More ...
 
