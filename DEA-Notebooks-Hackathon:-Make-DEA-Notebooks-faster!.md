@@ -2,7 +2,7 @@
 
 Our aim is to make DEA Notebooks faster and more efficient so they run more quickly for our users and in our integration tests.
 
-This will lead to an improved user experience, and allow us to expand our test coverage so that the entire DEA Notebooks repository is covered by tests. This will free us up from having to manually check and test notebooks for broken code, and make sure we fix issues before they impact our users.
+More efficient notebooks will lead to an improved user experience, and allow us to expand our test coverage across the entire DEA Notebooks repository. This will free us up from having to manually check and test notebooks for broken code, and make sure we fix issues before they impact our users.
 
 ## Guidance and suggested approach
 
