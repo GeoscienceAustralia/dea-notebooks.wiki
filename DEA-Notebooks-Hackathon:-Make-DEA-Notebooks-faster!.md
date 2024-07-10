@@ -28,6 +28,9 @@ Change to time, extents and products should be enough for most notebooks. Some o
 
 4. Re-run the entire notebook, then commit it back into the repo for review! (see Git details below)
 
+> [!TIP]
+> If you can't find an easy way to update the notebook without impacting its purpose, that's completely fine - some will be easier or harder than others! Feel free to skip it and move onto something new. 🙂 
+
 ## Technical guide to editing notebooks
 
 1. Open the DEA Sandbox: https://app.sandbox.dea.ga.gov.au/
