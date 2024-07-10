@@ -44,3 +44,7 @@ Changes to time/spatial extents/products should be enough for most notebooks. So
 ## Technical guide to editing notebooks
 
 If it is your first time editing a notebook, follow this guide to setting up DEA Notebooks with Git: https://github.com/GeoscienceAustralia/dea-notebooks/wiki/Edit-a-DEA-Notebook
+
+More details about using the DEA Sandbox and DEA Notebooks are available here:
+* https://knowledge.dea.ga.gov.au/guides/setup/Sandbox/sandbox/
+* https://github.com/GeoscienceAustralia/dea-notebooks/wiki
