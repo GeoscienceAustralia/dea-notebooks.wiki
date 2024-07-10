@@ -5,7 +5,7 @@
 Our aim is to make DEA Notebooks faster and more efficient so they run more quickly for our users and in our integration tests.
 
 > [!IMPORTANT]  
-> **We want to preserve the overall "purpose" of our notebooks.**
+> **We want to preserve the overall "purpose" of our notebooks when making changes.**
 
 Ideally, we should only make changes if we can do it without making our examples less useful or informative to our users:
 
