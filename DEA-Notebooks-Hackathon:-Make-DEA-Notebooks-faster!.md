@@ -15,17 +15,15 @@ We should only make changes if we can do it without making our examples less use
 
 ![image](https://github.com/GeoscienceAustralia/dea-notebooks/assets/17680388/ca7d97f5-3d28-4afe-8f7c-c363f95644cf)
 
-2. Open the DEA Sandbox: https://app.sandbox.dea.ga.gov.au/
-
-3. Launch the "Default environment 2 Cores, 16G Memory" server option (this is what our external users use, and is most similar to how we run our tests)
+2. Open the DEA Sandbox (https://app.sandbox.dea.ga.gov.au/), and launch the `Default environment 2 Cores, 16G Memory` server option (this is what our external users use, and is most similar to how we run our tests)
 
 ![image](https://github.com/GeoscienceAustralia/dea-notebooks/assets/17680388/1f84fd0b-9222-436b-9054-744121319136)
 
-4. If you haven't edited DEA Notebooks before, follow the [technical guide below to get started with Git on the DEA Sandbox](#technical-guide-to-editing-notebooks).
+3. If you haven't edited DEA Notebooks before, follow the [technical guide below to get started with Git on the DEA Sandbox](#technical-guide-to-editing-notebooks).
 
-5. Launch your notebook on the DEA Sandbox. Before making any changes, **read through and run each cell in your notebook carefully**. Try and understand its overall purpose or message, i.e. what is it trying to convey to our users? What functionality is it showing off? What do we need to keep so make sure the example is still useful?
+4. Launch your notebook on the DEA Sandbox. Before making any changes, **read through and run each cell in your notebook carefully**. Try and understand its overall purpose or message, i.e. what is it trying to convey to our users? What functionality is it showing off? What do we need to keep so make sure the example is still useful?
 
-6. Once you understand the purpose and approach of the notebook, look for places where we can make it faster to run without affecting its overall purpose. For most notebooks, these will be the most important things to look at:
+5. Once you understand the purpose and approach of the notebook, look for places where we can make it faster to run without affecting its overall purpose. For most notebooks, these will be the most important things to look at:
 
 > * Reducing the time period, e.g. `time=...` (can the notebook be run one one year of data instead of two without affecting its conclusions?)
 > * Reducing the area/extent, e.g. `x=..., y=...` (can we load data for a smaller area and still demonstrate the same functionality?)
@@ -36,9 +34,9 @@ Changes to time/spatial extents/products should be enough for most notebooks. So
 > * Filtering to less cloudy images by metadata (e.g. `cloud_cover=(0, 10)`) to load only clear images
 > * Updating code to be more efficient (e.g. using built-in `xarray` or `numpy` tools instead of for-loops etc)
 
-7. Once you have made some changes to the notebook, double check that the notebook markdown cells still correctly match and describe the analysis (e.g. update references to time periods/locations to match your new values).
+6. Once you have made some changes to the notebook, double check that the notebook markdown cells still correctly match and describe the analysis (e.g. update references to time periods/locations to match your new values).
 
-8. Re-run the entire notebook, then commit it back into the repo for review! (see Git details below)
+7. Re-run the entire notebook, then commit it back into the repo for review! (see Git details below)
 
 > [!TIP]
 > If you can't find an easy way to update the notebook without impacting its purpose, that's completely fine - some will be easier or harder than others! Feel free to skip it and move onto something new. 🙂 
