@@ -8,21 +8,18 @@ Most important principle: **we want to preserve the overall "purpose" of the Not
 
 1. Before making any changes, read through and run each cell in the notebook carefully. Try and get an idea of its overall purpose or message, i.e. what is it trying to convey to our users? What functionality is it showing off? What do we need to keep so make sure the example is still useful?
 
-2. Once you have a good idea of the purpose and approach of the notebook, look for places where we can make it faster to run without affecting its overall purpose. For most notebooks, this will be:
+2. Once you have a good idea of the purpose and approach of the notebook, look for places where we can make it faster to run without affecting its overall purpose. For most notebooks, the main changes we should look at include:
 
 > * Reducing the time period (e.g. can the notebook be run one one year of data instead of two?)
 > * Reducing the area/extent (e.g. can we load data for a smaller area?)
 > * Loading fewer products (e.g. do we have to load data from Landsat 7 and 8 if just Landsat 8 will do?)
 
-Other more advanced things to change could be:
+Some other completely optional/more advanced ideas include:
 
 > * Filtering to less cloudy images by metadata (e.g. `cloud_cover=(0, 10)`) to load only clear images
 > * Updating code to be more efficient (e.g. using built-in `xarray` or `numpy` tools instead of for-loops etc)
 
-3. Once you have made some changes 
-
-
-
+3. Once you have made some changes, double check that the notebook markdown cells/descriptions still match the analysis (e.g. update references to the time period and location to match the new values you have chosen).
 
 
 ## Technical guide to editing notebooks
