@@ -9,7 +9,7 @@ Our aim is to make DEA Notebooks faster and more efficient so they run more quic
 
 Ideally, we should only make changes if we can do it without making our examples less useful or informative to our users:
 
-1. Before making any changes, read through and run each cell in the notebook carefully. Try and understand its overall purpose or message, i.e. what is it trying to convey to our users? What functionality is it showing off? What do we need to keep so make sure the example is still useful?
+1. Before making any changes, **read through and run each cell in the notebook carefully**. Try and understand its overall purpose or message, i.e. what is it trying to convey to our users? What functionality is it showing off? What do we need to keep so make sure the example is still useful?
 
 2. Once you understand the purpose and approach of the notebook, look for places where we can make it faster to run without affecting its overall purpose. For most notebooks, the main changes we should look at include:
 
