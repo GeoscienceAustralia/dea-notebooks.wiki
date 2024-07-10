@@ -11,7 +11,7 @@ More efficient notebooks will lead to an improved user experience, and allow us 
 
 We should only make changes if we can do it without making our examples less useful or informative to our users. The guide below provides an example workflow you can follow on the day!
 
-1. [Look at the spreadsheet here](https://geoscienceau.sharepoint.com/:x:/s/DEAEngagementAndInnovation/EQGPgb4QZkZLthC4eNmUxCEB3Gy1TxskTHZQaklnJsd8nA?e=hVQGZo), and choose a notebook to focus on from the "Longest running notebooks" column.
+1. [Look at the spreadsheet here](https://geoscienceau.sharepoint.com/:x:/s/DEAEngagementAndInnovation/EQGPgb4QZkZLthC4eNmUxCEB3Gy1TxskTHZQaklnJsd8nA?e=hVQGZo), and choose a notebook to focus on from the "Longest running notebooks" column (you can [view the notebooks on Knowledge Hub](https://knowledge.dea.ga.gov.au/notebooks/README/) to help you choose)
 
 ![image](https://github.com/GeoscienceAustralia/dea-notebooks/assets/17680388/ca7d97f5-3d28-4afe-8f7c-c363f95644cf)
 
