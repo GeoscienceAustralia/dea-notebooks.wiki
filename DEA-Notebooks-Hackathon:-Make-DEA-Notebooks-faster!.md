@@ -1,28 +1,30 @@
-# 
-
-# Aim and guidance for the Hackathon
+# Hackathon aim 
 
 Our aim is to make DEA Notebooks faster and more efficient so they run more quickly for our users and in our integration tests.
+
+This will lead to an improved user experience, and allow us to expand our test coverage so that the entire DEA Notebooks repository is covered by tests. This will free us up from having to manually check and test notebooks for broken code, and make sure we fix issues before they impact our users.
+
+## Guidance and suggested approach
 
 > [!IMPORTANT]  
 > **We want to preserve the overall "purpose" of our notebooks when making changes.**
 
-Ideally, we should only make changes if we can do it without making our examples less useful or informative to our users:
+We should only make changes if we can do it without making our examples less useful or informative to our users:
 
 1. Before making any changes, **read through and run each cell in the notebook carefully**. Try and understand its overall purpose or message, i.e. what is it trying to convey to our users? What functionality is it showing off? What do we need to keep so make sure the example is still useful?
 
 2. Once you understand the purpose and approach of the notebook, look for places where we can make it faster to run without affecting its overall purpose. For most notebooks, the main changes we should look at include:
 
-> * Reducing the time period (e.g. can the notebook be run one one year of data instead of two without affecting its conclusions?)
-> * Reducing the area/extent (e.g. can we load data for a smaller area and still demonstrate the same functionality?)
-> * Loading fewer products (e.g. do we have to load data from Landsat 7 and 8 if just Landsat 8 will do?)
+> * Reducing the time period, e.g. `time=...` (can the notebook be run one one year of data instead of two without affecting its conclusions?)
+> * Reducing the area/extent, e.g. `x=..., y=...` (can we load data for a smaller area and still demonstrate the same functionality?)
+> * Loading fewer products, e.g. `products=...` (e.g. do we have to load data from Landsat 7 and 8 if just Landsat 8 will do?)
 
-Some other completely optional/more advanced ideas include:
+Change to time, extents and products should be enough for most notebooks. Some other more advanced ideas include:
 
 > * Filtering to less cloudy images by metadata (e.g. `cloud_cover=(0, 10)`) to load only clear images
 > * Updating code to be more efficient (e.g. using built-in `xarray` or `numpy` tools instead of for-loops etc)
 
-3. Once you have made some changes to the notebook, double check that the notebook markdown cells/descriptions still match the analysis (e.g. update references to the time period and location to match the new values you have chosen).
+3. Once you have made some changes to the notebook, double check that the notebook markdown cells still correctly match and describe the analysis (e.g. update references to time periods/locations to match your new values).
 
 4. Re-run the entire notebook, then commit it back into the repo for review! (see Git details below)
 
