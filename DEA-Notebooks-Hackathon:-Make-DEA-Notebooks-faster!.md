@@ -17,7 +17,7 @@ We should only make changes if we can do it without making our examples less use
 
 2. If you haven't edited DEA Notebooks before, follow the [technical guide below to get started with Git on the DEA Sandbox](#technical-guide-to-editing-notebooks).
 
-3. Before making any changes, **read through and run each cell in the notebook carefully**. Try and understand its overall purpose or message, i.e. what is it trying to convey to our users? What functionality is it showing off? What do we need to keep so make sure the example is still useful?
+3. Launch your notebook on the DEA Sandbox. Before making any changes, **read through and run each cell in your notebook carefully**. Try and understand its overall purpose or message, i.e. what is it trying to convey to our users? What functionality is it showing off? What do we need to keep so make sure the example is still useful?
 
 4. Once you understand the purpose and approach of the notebook, look for places where we can make it faster to run without affecting its overall purpose. For most notebooks, the main changes we should look at include:
 
