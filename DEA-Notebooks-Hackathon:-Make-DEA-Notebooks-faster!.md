@@ -1,17 +1,31 @@
 # 
 
-# Guide to updating Notebooks
+# Aim and guidance for the Hackathon
 
-Our aim is to make DEA Notebooks faster and more efficient by 
+Our aim is to make DEA Notebooks faster and more efficient by removing unnecessary data loading.
 
 Most important principle: **we want to preserve the overall "purpose" of the Notebook**. 🙂 Ideally, we should only make changes if we can do it without making our examples less useful or informative to our users.
 
+1. Before making any changes, read through and run each cell in the notebook carefully. Try and get an idea of its overall purpose or message, i.e. what is it trying to convey to our users? What functionality is it showing off? What do we need to keep so make sure the example is still useful?
 
-1. Before making any changes, read through and run each cell in the notebook carefully. Try and get an idea of its overall purpose or message, i.e. what is it trying to convey to our users? What functionality is it showing off? What do we need to keep 
+2. Once you have a good idea of the purpose and approach of the notebook, look for places where we can make it faster to run without affecting its overall purpose. For most notebooks, this will be:
+
+> * Reducing the time period (e.g. can the notebook be run one one year of data instead of two?)
+> * Reducing the area/extent (e.g. can we load data for a smaller area?)
+> * Loading fewer products (e.g. do we have to load data from Landsat 7 and 8 if just Landsat 8 will do?)
+
+Other more advanced things to change could be:
+
+> * Filtering to less cloudy images by metadata (e.g. `cloud_cover=(0, 10)`) to load only clear images
+> * Updating code to be more efficient (e.g. using built-in `xarray` or `numpy` tools instead of for-loops etc)
+
+3. Once you have made some changes 
 
 
 
-## Editing notebooks
+
+
+## Technical guide to editing notebooks
 
 1. Open the DEA Sandbox: https://app.sandbox.dea.ga.gov.au/
 2. Launch the "Default environment 2 Cores, 16G Memory" server option (this is what our external users use, and is most similar to how we run our tests)
