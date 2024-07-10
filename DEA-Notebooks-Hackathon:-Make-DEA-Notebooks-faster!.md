@@ -19,7 +19,7 @@ We should only make changes if we can do it without making our examples less use
 
 3. Launch your notebook on the DEA Sandbox. Before making any changes, **read through and run each cell in your notebook carefully**. Try and understand its overall purpose or message, i.e. what is it trying to convey to our users? What functionality is it showing off? What do we need to keep so make sure the example is still useful?
 
-4. Once you understand the purpose and approach of the notebook, look for places where we can make it faster to run without affecting its overall purpose. For most notebooks, the main changes we should look at include:
+4. Once you understand the purpose and approach of the notebook, look for places where we can make it faster to run without affecting its overall purpose. For most notebooks, these will be the most important things to look at:
 
 > * Reducing the time period, e.g. `time=...` (can the notebook be run one one year of data instead of two without affecting its conclusions?)
 > * Reducing the area/extent, e.g. `x=..., y=...` (can we load data for a smaller area and still demonstrate the same functionality?)
