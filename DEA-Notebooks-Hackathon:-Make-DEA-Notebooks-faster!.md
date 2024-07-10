@@ -36,7 +36,7 @@ Changes to time/spatial extents/products should be enough for most notebooks. So
 
 6. Once you have made some changes to the notebook, double check that the notebook markdown cells still correctly match and describe the analysis (e.g. update references to time periods/locations to match your new values).
 
-7. Re-run the entire notebook, then commit it back into the repo for review! (see Git details below)
+7. Re-run the entire notebook (`Kernel > Restart kernel and run all cells`), then commit it back into the repo for review! (see Git details below)
 
 > [!TIP]
 > If you can't find an easy way to update the notebook without impacting its purpose, that's completely fine - some will be easier or harder than others! Feel free to skip it and move onto something new. 🙂 
