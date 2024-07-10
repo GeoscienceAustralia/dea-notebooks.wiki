@@ -19,7 +19,7 @@ We should only make changes if we can do it without making our examples less use
 > * Reducing the area/extent, e.g. `x=..., y=...` (can we load data for a smaller area and still demonstrate the same functionality?)
 > * Loading fewer products, e.g. `products=...` (e.g. do we have to load data from Landsat 7 and 8 if just Landsat 8 will do?)
 
-Change to time, extents and products should be enough for most notebooks. Some other more advanced ideas include:
+Changes to time/spatial extents/products should be enough for most notebooks. Some other more advanced ideas include:
 
 > * Filtering to less cloudy images by metadata (e.g. `cloud_cover=(0, 10)`) to load only clear images
 > * Updating code to be more efficient (e.g. using built-in `xarray` or `numpy` tools instead of for-loops etc)
