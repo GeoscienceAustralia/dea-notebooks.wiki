@@ -51,7 +51,7 @@ def era5_area_crop(ds, lat, lon):
     """
 ```
 
-The docstring contains a summary section followed by a list of `Parameters` (with data types) followed by a list of `Returns` (return values). It's important to document all of the function's parameters (`ds`, `lat`, and `lon`). To learn more about this format and its full capabilities, see the [Numpy Style Guide](https://numpydoc.readthedocs.io/en/latest/format.html).
+The docstring contains a summary section followed by a list of `Parameters` (with data types) followed by a list of `Returns` (return values). It's important to document all of the function's parameters (in this case `ds`, `lat`, and `lon`). To learn more about this format and its full capabilities, see the [Numpy Style Guide](https://numpydoc.readthedocs.io/en/latest/format.html).
 
 ## How it works
 
