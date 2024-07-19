@@ -59,6 +59,6 @@ The docstring contains a summary section followed by a list of `Parameters` foll
 This section explains the technical details of how the [DEA Tools documentation](https://knowledge.dea.ga.gov.au/notebooks/Tools/) pages are generated on the Knowledge Hub. This site uses several Sphinx extensions to do this.
 
 * [sphinx.ext.autodoc](https://www.sphinx-doc.org/en/master/usage/extensions/autodoc.html) &mdash; The Autodoc extension pulls in the docstrings from the Python modules.
-* `sphinx.ext.autosummary` &mdash; The Autosummary extension generates lists of links pointing to the various pages and their functions and other software constructs.
-* `sphinx.ext.napoleon` &mdash; The Napoleon extension allows us to write docstrings in the Numpy format instead of the default format.
+* [sphinx.ext.autosummary](https://www.sphinx-doc.org/en/master/usage/extensions/autosummary.html) &mdash; The Autosummary extension generates lists of links pointing to the various pages and their functions and other software constructs.
+* [sphinx.ext.napoleon](https://sphinxcontrib-napoleon.readthedocs.io/en/latest/) &mdash; The Napoleon extension allows us to write docstrings in the Numpy format instead of the default format.
 
