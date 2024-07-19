@@ -12,7 +12,7 @@
 
 * [[Open Data Cube Cheatsheet]]
 * [GitHub Git Cheatsheet](https://training.github.com/downloads/github-git-cheat-sheet/)
-* [[Edit the DEA Tools]]
+* [[Edit the DEA Tools documentation]]
 * [[Troubleshooting Knowledge Hub formatting]]
 * [[List of tags]]
 * [DEA User Guide](https://docs.dea.ga.gov.au/)
