@@ -54,13 +54,11 @@ def era5_area_crop(ds, lat, lon):
 
 The docstring contains a summary section followed by a list of `Parameters` followed by a list of `Returns` (return values). To learn more about this format and its various features, see the [Numpy Style Guide](https://numpydoc.readthedocs.io/en/latest/format.html).
 
-## How the pages are generated
+## How it works
 
 This section explains the technical details of how the [DEA Tools documentation](https://knowledge.dea.ga.gov.au/notebooks/Tools/) pages are generated on the Knowledge Hub. This site uses several Sphinx extensions to do this.
 
-* `sphinx.ext.autodoc` &mdash; The Autodoc extension processes the 
-* `sphinx.ext.autosummary` &mdash; The Autosummary extension
-* `sphinx.ext.napoleon` &mdash; the Napoleon extension
-
-The autodoc extension imports the `dea-tools` Python modules and processes the docstrings into pages of content on the Knowledge Hub. The autosummary extension adds an automatically generated list of links to the content pages to link to each of the modules and functions. The napoleon extension allows us to write docstrings using Numpy format instead of the standard docstring format.
+* [sphinx.ext.autodoc](https://www.sphinx-doc.org/en/master/usage/extensions/autodoc.html) &mdash; The Autodoc extension pulls in the docstrings from the Python modules.
+* `sphinx.ext.autosummary` &mdash; The Autosummary extension generates lists of links pointing to the various pages and their functions and other software constructs.
+* `sphinx.ext.napoleon` &mdash; The Napoleon extension allows us to write docstrings in the Numpy format instead of the default format.
 
