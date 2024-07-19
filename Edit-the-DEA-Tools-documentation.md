@@ -8,6 +8,11 @@ The [DEA Tools documentation](https://knowledge.dea.ga.gov.au/notebooks/Tools/) 
 1. Edit any of the docstrings in this file. (Learn about the docstring format below.)
 1. Push your changes. Once they are eventually merged into the `stable` branch, the Knowledge Hub will automatically rebuild to display your changes.
 
+
+
+* If you add a new dependency to [setup.py](https://github.com/GeoscienceAustralia/dea-notebooks/blob/stable/Tools/setup.py), you must also remember to add it to [mock_imports.txt](https://github.com/GeoscienceAustralia/dea-docs/blob/main/docs/mock_imports.txt) in the dea-docs repository. (It's inside the `docs` folder.) If you forget to do this, the relevant [API documentation](https://docs.dea.ga.gov.au/notebooks/Tools/) pages will disappear from the Knowledge Hub!
+
+
 ## Docstring format (Numpy)
 
 The docstring format is the syntax for writing docstrings that allows you to define the parameters and return values of functions, as well as other software constructs. The DEA Tools package uses the Numpy format for docstrings (instead of the default 'Restructured Text' format).
@@ -51,29 +56,8 @@ The docstring contains a summary section followed by a list of `Parameters` foll
 This section explains the technical details of how the [DEA Tools documentation](https://knowledge.dea.ga.gov.au/notebooks/Tools/) pages are generated on the Knowledge Hub. This site uses several Sphinx extensions to do this.
 
 * `sphinx.ext.autodoc` &mdash; The Autodoc extension processes the 
-* `sphinx.ext.autosummary` &mdash; 
-* `sphinx.ext.napoleon` &mdash; 
-
+* `sphinx.ext.autosummary` &mdash; The Autosummary extension
+* `sphinx.ext.napoleon` &mdash; the Napoleon extension
 
 The autodoc extension imports the `dea-tools` Python modules and processes the docstrings into pages of content on the Knowledge Hub. The autosummary extension adds an automatically generated list of links to the content pages to link to each of the modules and functions. The napoleon extension allows us to write docstrings using Numpy format instead of the standard docstring format.
 
-Therefore, to edit the DEA Tools documentation, you'll need to edit the docstings in the code.
-
-We use Numpy style docstrings.
-
-
-
-
-
-
-
-
-
-This guide will give you some helpful advice for editing the documentation of the [DEA Tools Python package](https://github.com/GeoscienceAustralia/dea-notebooks/tree/stable/Tools) and its accompanying [API documentation](https://docs.dea.ga.gov.au/notebooks/Tools/).
-
-
-
-
-* If you add a new dependency to [setup.py](https://github.com/GeoscienceAustralia/dea-notebooks/blob/stable/Tools/setup.py), you must also remember to add it to [mock_imports.txt](https://github.com/GeoscienceAustralia/dea-docs/blob/main/docs/mock_imports.txt) in the dea-docs repository. (It's inside the `docs` folder.) If you forget to do this, the relevant [API documentation](https://docs.dea.ga.gov.au/notebooks/Tools/) pages will disappear from the Knowledge Hub!
-
-## Editing the DEA Tools documentation
