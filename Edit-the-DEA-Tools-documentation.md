@@ -8,7 +8,7 @@ The [DEA Tools documentation](https://knowledge.dea.ga.gov.au/notebooks/Tools/) 
 1. Edit any of the docstrings in this file. (Learn about the docstring format below.)
 1. Push your changes. Once they are eventually merged into the `stable` branch, the Knowledge Hub will automatically rebuild to display your changes.
 
-## Docstring format
+## Docstring format (Numpy)
 
 The docstring format is the syntax for writing docstrings that allows you to define the parameters and return values of functions, as well as other software constructs. The DEA Tools package uses the Numpy format for docstrings (instead of the default 'Restructured Text' format).
 
@@ -30,10 +30,10 @@ def era5_area_crop(ds, lat, lon):
     ds : xarray dataset
         A dataset containing ERA5 variables of interest.
 
-    lat: tuple or list
+    lat : tuple or list
         Latitude range for query.
 
-    lon: tuple or list
+    lon : tuple or list
         Longitude range for query.
 
     Returns
@@ -44,16 +44,18 @@ def era5_area_crop(ds, lat, lon):
     """
 ```
 
+The docstring contains a summary section followed by a list of `Parameters` followed by a list of `Returns` (return values). To learn more about this format and its various features, see the [Numpy Style Guide](https://numpydoc.readthedocs.io/en/latest/format.html).
+
+## How the pages are generated
+
+This section explains the technical details of how the [DEA Tools documentation](https://knowledge.dea.ga.gov.au/notebooks/Tools/) pages are generated on the Knowledge Hub. This site uses several Sphinx extensions to do this.
+
+* `sphinx.ext.autodoc` &mdash; The Autodoc extension processes the 
+* `sphinx.ext.autosummary` &mdash; 
+* `sphinx.ext.napoleon` &mdash; 
 
 
-
-
-
-
-
-
-
-The [DEA Tools documentation](https://knowledge.dea.ga.gov.au/notebooks/Tools/) is located on the Knowledge Hub. Since it is a Python API reference documentation, it is generated from the source code automatically, using Sphinx extensions. The Sphinx extensions used are `sphinx.ext.autodoc` and `sphinx.ext.autosummary` and `sphinx.ext.napoleon`. The autodoc extension imports the `dea-tools` Python modules and processes the docstrings into pages of content on the Knowledge Hub. The autosummary extension adds an automatically generated list of links to the content pages to link to each of the modules and functions. The napoleon extension allows us to write docstrings using Numpy format instead of the standard docstring format.
+The autodoc extension imports the `dea-tools` Python modules and processes the docstrings into pages of content on the Knowledge Hub. The autosummary extension adds an automatically generated list of links to the content pages to link to each of the modules and functions. The napoleon extension allows us to write docstrings using Numpy format instead of the standard docstring format.
 
 Therefore, to edit the DEA Tools documentation, you'll need to edit the docstings in the code.
 
