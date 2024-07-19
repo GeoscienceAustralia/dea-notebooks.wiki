@@ -2,22 +2,25 @@ The [DEA Tools documentation](https://knowledge.dea.ga.gov.au/notebooks/Tools/) 
 
 ## Edit the documentation
 
+Firstly, here's what you will need to do to edit the documentation for an existing function in the code.
+
 1. Create a new branch. (You'll need to use the same Git workflow as when [editing a DEA Notebook](https://github.com/GeoscienceAustralia/dea-notebooks/wiki/Edit-a-DEA-Notebook).)
 1. In the dea-notebooks repository, navigate to [Tools/dea_tools](https://github.com/GeoscienceAustralia/dea-notebooks/tree/stable/Tools/dea_tools). This folder contains a file for each module of the DEA Tools package. You'll notice that each of these files has its own documentation page on the Knowledge Hub.
 1. Open any file in your text editor. In this example, we will open `climate.py` which has the documentation page [dea_tools.climate](https://knowledge.dea.ga.gov.au/notebooks/Tools/gen/dea_tools.climate/).
 1. Edit any of the docstrings in this file. (Learn about the docstring format below.)
 1. Push your changes. Once they are eventually merged into the `stable` branch, the Knowledge Hub will automatically rebuild to display your changes.
 
+Whenever you add a new function to the DEA Tools package, you should remember to write a docstring. Otherwise, the function won't be documented!
 
-
-* If you add a new dependency to [setup.py](https://github.com/GeoscienceAustralia/dea-notebooks/blob/stable/Tools/setup.py), you must also remember to add it to [mock_imports.txt](https://github.com/GeoscienceAustralia/dea-docs/blob/main/docs/mock_imports.txt) in the dea-docs repository. (It's inside the `docs` folder.) If you forget to do this, the relevant [API documentation](https://docs.dea.ga.gov.au/notebooks/Tools/) pages will disappear from the Knowledge Hub!
-
+| :warning: Warning |
+| :--- |
+| Whenever you add a new dependency to the project in [setup.py](https://github.com/GeoscienceAustralia/dea-notebooks/blob/stable/Tools/setup.py), you must also remember to add it to [mock_imports.txt](https://github.com/GeoscienceAustralia/dea-notebooks/blob/develop/Tools/mock_imports.txt). Otherwise, pages of the DEA Tools documentation that rely on this dependency will disappear! |
 
 ## Docstring format (Numpy)
 
 The docstring format is the syntax for writing docstrings that allows you to define the parameters and return values of functions, as well as other software constructs. The DEA Tools package uses the Numpy format for docstrings (instead of the default 'Restructured Text' format).
 
-Here's an example &mdash; the docstring for the [era5_area_crop](https://knowledge.dea.ga.gov.au/notebooks/Tools/gen/dea_tools.climate/#dea_tools.climate.era5_area_crop) method in the 'climate' module.
+Here's an example &mdash; the docstring for the [era5_area_crop](https://knowledge.dea.ga.gov.au/notebooks/Tools/gen/dea_tools.climate/#dea_tools.climate.era5_area_crop) function in the 'climate' module.
 
 ```python
 def era5_area_crop(ds, lat, lon):
