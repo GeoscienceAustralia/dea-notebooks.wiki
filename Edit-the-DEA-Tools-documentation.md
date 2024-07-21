@@ -14,7 +14,7 @@ Whenever you add a new function to the DEA Tools package, you should remember to
 
 | :warning: Warning |
 | :--- |
-| Whenever you add a new dependency to the project in [setup.py](https://github.com/GeoscienceAustralia/dea-notebooks/blob/stable/Tools/setup.py), you must also remember to add the dependency to [mock_imports.txt](https://github.com/GeoscienceAustralia/dea-notebooks/blob/develop/Tools/mock_imports.txt). Otherwise, pages of the DEA Tools documentation that rely on this dependency will disappear! |
+| Whenever you add a new dependency to the project in [setup.py](https://github.com/GeoscienceAustralia/dea-notebooks/blob/stable/Tools/setup.py), you must also remember to add the dependency to [mock_imports.txt](https://github.com/GeoscienceAustralia/dea-notebooks/blob/develop/Tools/mock_imports.txt). Otherwise, pages of the DEA Tools documentation that rely on the new dependency will disappear! |
 
 ## Docstring format (Numpy)
 
@@ -51,7 +51,9 @@ def era5_area_crop(ds, lat, lon):
     """
 ```
 
-The docstring contains a summary section followed by a list of `Parameters` (with data types) followed by a list of `Returns` (return values). It's important to document all of the function's parameters (in this case `ds`, `lat`, and `lon`). To learn more about this format and its full capabilities, see the [Numpy Style Guide](https://numpydoc.readthedocs.io/en/latest/format.html).
+    The docstring contains a summary section followed by a list of `Parameters` (with data types) followed by a list of `Returns` (return values). It's important to document all of the function's parameters (in this case `ds`, `lat`, and `lon`). Restructured Text formatting can be used including `\`\`monospace font\`\`` and `\`hyperlinks <https://example.com/>_\``.
+
+To learn more about this format and its full capabilities, see the [Numpy Style Guide](https://numpydoc.readthedocs.io/en/latest/format.html).
 
 ## How it works
 
