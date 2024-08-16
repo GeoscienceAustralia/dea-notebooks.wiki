@@ -1,0 +1,1 @@
+![](https://www.kdnuggets.com/wp-content/uploads/Mehreen_Cheatsheet_Jupyter_Notebook_Magic_Methods_Cheat_Sheet.png)
