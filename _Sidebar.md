@@ -12,6 +12,7 @@
 
 * [[Open Data Cube Cheatsheet]]
 * [GitHub Git Cheatsheet](https://training.github.com/downloads/github-git-cheat-sheet/)
+* [Ipython magics cheatsheet]
 * [[Edit the DEA Tools documentation]]
 * [[Troubleshooting Knowledge Hub formatting]]
 * [[List of tags]]
