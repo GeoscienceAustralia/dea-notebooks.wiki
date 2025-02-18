@@ -1,4 +1,4 @@
-This guide will show you how to create a new DEA Notebook and contribute it to the [dea-notebooks](DeaNotebooksRepo) repository. The [DEA Notebooks Template](NotebookTemplate) will be the basis of your page. You don't need to install anything to your computer; however, you must have a basic understanding of git and Github.
+This guide will show you how to create a new DEA Notebook and contribute it to the [dea-notebooks](DeaNotebooksRepo) repository. The [DEA Notebooks Template](https://github.com/GeoscienceAustralia/dea-notebooks/blob/stable/DEA_notebooks_template.ipynb) will be the basis of your page. You don't need to install anything to your computer; however, you must have a basic understanding of git and Github.
 
 ## Create a Notebook
 
@@ -41,8 +41,6 @@ This guide will show you how to create a new DEA Notebook and contribute it to t
 1. You can now edit the page in the interactive editor. The template will guide you on how to write each section of the content. You must regularly commit your changes and eventually make a pull request. Learn how to do this in the [Edit a DEA Notebook](./Edit-a-DEA-Notebook) guide.
 
 [DeaNotebooksRepo]: https://github.com/GeoscienceAustralia/dea-notebooks
-[NotebookTemplate]: https://github.com/GeoscienceAustralia/dea-notebooks/blob/develop/DEA_notebooks_template.ipynb
-
 
 
 -   [Supplementary_data](https://github.com/GeoscienceAustralia/dea-notebooks/tree/stable/Supplementary_data):
