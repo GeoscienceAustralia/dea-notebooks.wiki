@@ -1,4 +1,4 @@
-This guide will show you the recommended way for editing a DEA Notebook and contributing to the [dea-notebooks](DeaNotebooksRepo) repository. It involves editing the content within the Sandbox which is an interactive online workspace where you can edit and run Jupyter Notebooks. You don't need to install anything to your computer; however, you must have a basic understanding of git and Github.
+This guide will show you the recommended way for editing an existing DEA Notebook and contributing to the [dea-notebooks](DeaNotebooksRepo) repository. It involves editing the content within the Sandbox which is an interactive online workspace where you can edit and run Jupyter Notebooks. You don't need to install anything to your computer; however, you must have a basic understanding of git and Github.
 
 | :blue_book: Making a minor edit? |
 | :--- |
@@ -39,7 +39,7 @@ This guide will show you the recommended way for editing a DEA Notebook and cont
 
 1. In the sidebar of the sandbox, click to open your **dev** folder, then open any notebook. For example, click **How_to_guides** then double-click **Analyse_multiple_polygons.ipynb** to open it in a new tab.
 1. Edit the notebook using the interactive editor. Learn how to [edit Jupyter Notebooks in the interactive editor](https://docs.dea.ga.gov.au/notebooks/Beginners_guide/01_Jupyter_notebooks/).
-1. Once your edits are complete, re-run the entire notebook by clicking `Kernel > Restart Kernel and Run All Cells`.
+1. Once your edits are complete, re-run the entire notebook by clicking `Kernel > Restart Kernel and Run All Cells`. This ensures that the notebook contains all the correct outputs.
 1. Switch back to the **Terminal** tab then "commit" and "push" the changes to your branch up to the Github website:
 
     ```bash
