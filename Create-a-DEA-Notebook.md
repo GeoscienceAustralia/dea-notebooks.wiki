@@ -31,7 +31,7 @@ This guide will show you how to create a new DEA Notebook and contribute it to t
 1. If you have not already done so, create a new git branch with a name of your choice. Ideally, choose a short descriptive name that describes your changes (e.g. `add_new_notebook`).
 
     ```bash
-    git checkout -b your-branch develop  # Change this to a relevant branch name
+    git checkout -b your-branch develop  # Change `your-branch` to a relevant branch name
     ```
 
 1. Enter the folder where you want to put your new Notebook, then copy the [DEA Notebooks Template](NotebookTemplate) into this folder with a filename of your choice. (The filename will display in the URL of the Notebook, so make sure it is relevant and not too long.)
