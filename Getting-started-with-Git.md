@@ -20,7 +20,7 @@ DEA Sandbox also has a Git API in the left hand workbench menu that simplifies m
 To avoid losing your work between DEA Sandbox (or NCI) sessions, you will need to:
 
 * "Clone" or create a copy of the `dea-notebooks` repository into a new folder
-* Create a new "branch" of the repo which will track your work until you are ready to submit it back to `dea-notebooks`
+* Create a new "branch" of the repo which serves as a personal workspace where you can work on code until you are ready to submit it back to `dea-notebooks`
 
 To do this inside the DEA Sandbox:
 
