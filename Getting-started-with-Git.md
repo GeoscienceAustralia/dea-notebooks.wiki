@@ -2,10 +2,10 @@
 
 ## Saving your work on dea-notebooks
 
-If you are accessing dea-notebooks resources via the [DEA Sandbox](https://app.sandbox.dea.ga.gov.au/) or [National Computational Infrastructure](https://knowledge.dea.ga.gov.au/guides/setup/NCI/basics/) and wish to save your work between sessions, you will need to either clone a copy of our default resources or download your work each session.
+If you are accessing `dea-notebooks` via the [DEA Sandbox](https://app.sandbox.dea.ga.gov.au/) or [National Computational Infrastructure](https://knowledge.dea.ga.gov.au/guides/setup/NCI/basics/) and wish to save your work between sessions, you will need to either clone a copy of our default resources or download your work each session.
 This is required because changes made to Jupyter notebooks in the DEA Sandbox or NCI environment may be overwritten as part of regular automatic updating, meaning any changes you make may be lost.
 
-To create a personal copy of the default notebooks, you will need to get started with Git - a version control system that supports collaboration on code-based projects by intelligently tracking changes in files.
+To create a personal copy of `dea-notebooks`, you will need to get started with Git - a version control system that supports collaboration on code-based projects by intelligently tracking changes in files.
 
 Read more about [GitHub and Git](https://docs.github.com/en/get-started/start-your-journey/about-github-and-git).
 
@@ -15,42 +15,48 @@ The guide '[Creating an account on GitHub](https://docs.github.com/en/get-starte
 To work with Git and the dea-notebooks repository, you can complete your Git-related actions directly in the github.com browser and via the command line in the DEA Sandbox and NCI environment. 
 DEA Sandbox also has a Git API in the left hand workbench menu that simplifies many git tasks, eliminating most of the need to work on the command line.
 
-## Getting your own copy of dea-notebooks
+## Getting your own copy of `dea-notebooks`
 
 To avoid losing your work between DEA Sandbox (or NCI) sessions, you will need to:
 
-* Create a folder in the directory structure and
-* Create a copy of the dea-notebooks into it (this is called creating a 'branch' of the dea-notebooks repository).
+* "Clone" or create a copy of the `dea-notebooks` repository into a new folder
+* Create a new "branch" of the repo which will track your work until you are ready to submit it back to `dea-notebooks`
 
 To do this inside the DEA Sandbox:
 
-1. Ensure you are logged in to the DEA Sandbox
-1. Open a new command-line terminal by clicking the blue "+" (New Launcher) button in the top-left corner to open the Launcher then click to open the Terminal. This is a Linux terminal for your Sandbox environment.
-1. Navigate to your home directory by typing the following:
+1. Log in or sign up to the [DEA Sandbox](https://app.sandbox.dea.ga.gov.au/).
+
+    The sandbox will contain the Notebooks from the `stable` branch of the `dea-notebooks` repository. Learn more about [the DEA Sandbox](https://docs.dea.ga.gov.au/guides/setup/Sandbox/sandbox/).
+
+    ![The Launcher application in the Sandbox. The notebooks are listed in the sidebar.](./images/sandbox-launcher.png)
+
+2. Open a new command-line terminal by clicking the blue "+" (New Launcher) button in the top-left corner to open the Launcher then click to open the Terminal. This is a Linux terminal for your Sandbox environment.
+
+3. Navigate to your home directory by typing the following:
 
     ```bash
     cd ~
     ```
 
-1. Clone a copy of dea-notebooks 'develop' branch into a new folder called `dev` by typing the following:
+4. Clone a copy of dea-notebooks 'develop' branch into a new folder called `dev` by typing the following:
 
     ```bash
     git clone --depth 1 --branch develop https://github.com/GeoscienceAustralia/dea-notebooks.git dev
     ```
 
-1. Then, change into this folder as follows:
+5. Then, change into this folder as follows:
 
     ```bash
     cd dev
     ```
 
-1. Finally, create a new branch (copy) of the files with a name of your choice (replace 'your-branch' with a relevant branch name to you):
+6. Finally, create a new branch (copy) of the files with a name of your choice (replace 'your-branch' with a relevant branch name to you):
 
     ```bash
-    git checkout -b your-branch
+    git checkout -b your-branch develop
     ```
 
-You will now have a persistent version of the dea notebooks that will not be overwritten by automatic updates.
+You will now have a persistent version of `dea-notebooks` that will not be overwritten by automatic updates.
 Don't forget to regularly compare to the default notebooks to check for updates and changes.
 You can do this by manually comparing to the top level notebooks in your DEA Sandbox directory or you can explore Git options to do this.
 This Git [cheatsheet](https://training.github.com/downloads/github-git-cheat-sheet/) can help you get started.
