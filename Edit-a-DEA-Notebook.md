@@ -16,7 +16,7 @@ This guide will show you the recommended way for editing a DEA Notebook and cont
 
     ![The Launcher application in the Sandbox. The notebooks are listed in the sidebar.](./images/sandbox-launcher.png)
 
-1. If you haven't already, complete the [**Getting started with Git**](https://github.com/GeoscienceAustralia/dea-notebooks/wiki/Getting-started-with-Git/) guide to clone the `dea-notebooks` repository into a new folder called `dev`.
+1. If you haven't already done so, complete the [**Getting started with Git**](https://github.com/GeoscienceAustralia/dea-notebooks/wiki/Getting-started-with-Git/) guide to clone the `dea-notebooks` repository into a new folder called `dev`.
 
 1. Click the blue "**+**" (New Launcher) button in the top-left corner to open the **Launcher** then click to open the **Terminal**. This is a Linux terminal for your Sandbox environment.
 1. Navigate to the home directory then enter your `dev` folder.
