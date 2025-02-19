@@ -27,11 +27,11 @@ To do this inside the DEA Sandbox:
 
 1. Log in or sign up to the [DEA Sandbox](https://app.sandbox.dea.ga.gov.au/).
 
-    The sandbox will contain the Notebooks from the `stable` branch of the `dea-notebooks` repository. Learn more about [the DEA Sandbox](https://docs.dea.ga.gov.au/guides/setup/Sandbox/sandbox/).
+    The sandbox will contain default Notebooks from the `stable` branch of the `dea-notebooks` repository. Learn more about [the DEA Sandbox](https://docs.dea.ga.gov.au/guides/setup/Sandbox/sandbox/).
 
     | :warning: Warning |
     | :--- |
-    | Changes to these notebooks will not be saved, so we have to create a new copy of them for our work. |
+    | Changes to these default Notebooks **will not be saved**, so we have to create a new copy of them for our work. |
 
     ![The Launcher application in the Sandbox. The notebooks are listed in the sidebar.](./images/sandbox-launcher.png)
 
