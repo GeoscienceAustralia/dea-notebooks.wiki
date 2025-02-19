@@ -31,7 +31,7 @@ To do this inside the DEA Sandbox:
 
     | :warning: Warning |
     | :--- |
-    | Don't create your Notebook in any of these folders because your changes will not be saved! |
+    | Changes to these notebooks will not be saved, so we have to create a new copy of them for our work. |
 
     ![The Launcher application in the Sandbox. The notebooks are listed in the sidebar.](./images/sandbox-launcher.png)
 
