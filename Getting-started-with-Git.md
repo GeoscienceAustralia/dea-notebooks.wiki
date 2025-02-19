@@ -38,7 +38,7 @@ To do this inside the DEA Sandbox:
     cd ~
     ```
 
-4. Clone a copy of dea-notebooks 'develop' branch into a new folder called `dev` by typing the following:
+4. Clone a copy of `dea-notebook`'s 'develop' branch into a new folder called `dev` by typing the following:
 
     ```bash
     git clone --depth 1 --branch develop https://github.com/GeoscienceAustralia/dea-notebooks.git dev
@@ -50,13 +50,13 @@ To do this inside the DEA Sandbox:
     cd dev
     ```
 
-6. Finally, create a new branch (copy) of the files with a name of your choice (replace 'your-branch' with a relevant branch name to you):
+6. Finally, create a new branch with a name of your choice (replace 'your-branch' with a relevant branch name to you).
 
     ```bash
     git checkout -b your-branch develop
     ```
 
-You will now have a persistent version of `dea-notebooks` that will not be overwritten by automatic updates.
+You will now have a persistent version of `dea-notebooks` where your changes will not be overwritten by automatic updates.
 Don't forget to regularly compare to the default notebooks to check for updates and changes.
 You can do this by manually comparing to the top level notebooks in your DEA Sandbox directory or you can explore Git options to do this.
 This Git [cheatsheet](https://training.github.com/downloads/github-git-cheat-sheet/) can help you get started.
