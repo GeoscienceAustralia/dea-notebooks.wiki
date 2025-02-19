@@ -25,7 +25,7 @@ This guide will show you the recommended way for editing a DEA Notebook and cont
     cd ~
     cd dev
     ```
-1. Check what branch you are on and whether you have any unsaved ("unstaged" or "uncommitted") changes:
+1. It is good practice to always check what branch you are on and whether you have any unsaved ("unstaged" or "uncommitted") changes:
 
     ```bash
     git status
