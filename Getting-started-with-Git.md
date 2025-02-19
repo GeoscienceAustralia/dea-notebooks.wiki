@@ -71,7 +71,7 @@ You will now have a persistent version of `dea-notebooks` where your changes wil
 ## Keeping up to date
 
 Don't forget to regularly compare to the default notebooks to check for updates and changes.
-You can do this by manually comparing to the top level notebooks in your DEA Sandbox directory or you can use git to check out the latest version of the files automatically:
+You can do this by manually comparing to the top level notebooks in your DEA Sandbox directory or you can use git to check out the latest version of the files automatically and "merge" them into your branch:
 
 ```bash
 git checkout develop
