@@ -29,6 +29,10 @@ To do this inside the DEA Sandbox:
 
     The sandbox will contain the Notebooks from the `stable` branch of the `dea-notebooks` repository. Learn more about [the DEA Sandbox](https://docs.dea.ga.gov.au/guides/setup/Sandbox/sandbox/).
 
+    | :warning: Warning |
+    | :--- |
+    | Don't create your Notebook in any of these folders because your changes will not be saved! |
+
     ![The Launcher application in the Sandbox. The notebooks are listed in the sidebar.](./images/sandbox-launcher.png)
 
 2. Open a new command-line terminal by clicking the blue "+" (New Launcher) button in the top-left corner to open the Launcher then click to open the Terminal. This is a Linux terminal for your Sandbox environment.
