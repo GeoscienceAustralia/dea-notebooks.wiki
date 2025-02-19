@@ -29,7 +29,7 @@ To do this inside the DEA Sandbox:
 
     | :warning: Warning |
     | :--- |
-    | Changes to these default Notebooks **will not be saved**, so we have to create a new copy of them for our work. |
+    | Changes to these default Notebooks **will not be saved**, so we have to create our own copy of them to work on. |
 
     ![The Launcher application in the Sandbox. The notebooks are listed in the sidebar.](./images/sandbox-launcher.png)
 
