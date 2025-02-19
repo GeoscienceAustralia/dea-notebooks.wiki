@@ -76,6 +76,7 @@ You can do this by manually comparing to the top level notebooks in your DEA San
 ```bash
 git checkout develop
 git pull
+git status
 ```
 
 This Git [cheatsheet](https://training.github.com/downloads/github-git-cheat-sheet/) can help you get started.
