@@ -68,13 +68,16 @@ To do this inside the DEA Sandbox:
 
 You will now have a persistent version of `dea-notebooks` where your changes will not be overwritten by automatic updates. When you are ready, changes you make to this branch can be sumbitted back to `dea-notebooks` as a "pull request".
 
+## Keeping up to date
+
 Don't forget to regularly compare to the default notebooks to check for updates and changes.
 You can do this by manually comparing to the top level notebooks in your DEA Sandbox directory or you can use git to check out the latest version of the files automatically:
 
 ```bash
 git checkout develop
 git pull
-git status
+git checkout your-branch  # replace 'your-branch' with the name of the branch you created above
+git merge develop
 ```
 
 This Git [cheatsheet](https://training.github.com/downloads/github-git-cheat-sheet/) can help you get started.
