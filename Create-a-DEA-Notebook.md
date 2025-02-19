@@ -12,21 +12,26 @@ This guide will show you how to create a new DEA Notebook and contribute it to t
 
     ![The Launcher application in the Sandbox. The notebooks are listed in the sidebar.](./images/sandbox-launcher.png)
 
+1. If you haven't already done so, complete the [**Getting started with Git**](https://github.com/GeoscienceAustralia/dea-notebooks/wiki/Getting-started-with-Git/) guide to clone the `dea-notebooks` repository into a new folder called `dev`.
+
 1. Click the blue "**+**" (New Launcher) button in the top-left corner to open the **Launcher** then click to open the **Terminal**. This is a Linux terminal for your Sandbox environment.
-1. Navigate to the home directory then clone the 'dea-notebooks' repository's `develop` branch into a new folder called `dev`. Then, enter the new `dev` folder.
+
+1. Navigate to the home directory then enter your `dev` folder.
 
     ```bash
     cd ~
-
-    git clone --depth 1 --branch develop https://github.com/GeoscienceAustralia/dea-notebooks.git dev
-
     cd dev
     ```
-
-1. Create a new git branch with a name of your choice.
+1. It is good practice to always check what branch you are on and whether you have any unsaved ("unstaged" or "uncommitted") changes:
 
     ```bash
-    git checkout -b your-branch  # Change this to a relevant branch name
+    git status
+    ```
+
+1. If you have not already done so, create a new git branch with a name of your choice. Ideally, choose a short descriptive name that describes your changes (e.g. `add_new_notebook`).
+
+    ```bash
+    git checkout -b your-branch develop  # Change this to a relevant branch name
     ```
 
 1. Enter the folder where you want to put your new Notebook, then copy the [DEA Notebooks Template](NotebookTemplate) into this folder with a filename of your choice. (The filename will display in the URL of the Notebook, so make sure it is relevant and not too long.)
