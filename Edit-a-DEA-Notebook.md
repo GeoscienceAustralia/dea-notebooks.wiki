@@ -130,5 +130,5 @@ This guide will show you the recommended way for editing a DEA Notebook and cont
     1. Your pull request should update to say that it is able to be merged.
     </details>
 
-1. A reviewer must review your pull request before approving and merging it. Reviewers can follow this guide to [review pull requests](https://docs.dea.ga.gov.au/notebooks/README/#approving-pull-requests). They must ensure that all the [checklist](PrChecklist) items have been satisfied.
+1. A reviewer must review your pull request before approving and merging it. Reviewers can follow this guide to [review pull requests](https://docs.dea.ga.gov.au/notebooks/README/#approving-pull-requests). They must ensure that all the [checklist](https://github.com/GeoscienceAustralia/dea-notebooks/blob/develop/.github/PULL_REQUEST_TEMPLATE.md) items have been satisfied.
 1. After your pull request is merged, please wait some time until your changes display in all new Sandboxes and on the [Notebooks section of the DEA Knowledge Hub](https://docs.dea.ga.gov.au/notebooks/README/).
