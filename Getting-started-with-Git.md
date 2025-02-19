@@ -13,7 +13,7 @@ Read more about [GitHub and Git](https://docs.github.com/en/get-started/start-yo
 
 The [Creating an account on GitHub](https://docs.github.com/en/get-started/start-your-journey/creating-an-account-on-github) guide will help you to set up a free GitHub account, allowing you to create personal copies of `dea-notebooks` and contribute your own code back to the repository.
 
-To work with Git and the `dea-notebooks`, you can complete your Git-related actions directly in the github.com browser and via the command line in the DEA Sandbox and NCI environment. 
+To work with Git and `dea-notebooks`, you can complete your Git-related actions directly in the github.com browser and via the command line in the DEA Sandbox and NCI environment. 
 DEA Sandbox also has a Git toolbar in the left-hand workbench menu that simplifies many git tasks, eliminating most of the need to work on the command line.
 
 ## Getting your own copy of `dea-notebooks`
