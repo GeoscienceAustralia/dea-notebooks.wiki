@@ -40,12 +40,9 @@ This guide will show you the recommended way for editing a DEA Notebook and cont
 1. In the sidebar of the sandbox, click to open your **dev** folder, then open any notebook. For example, click **How_to_guides** then double-click **Analyse_multiple_polygons.ipynb** to open it in a new tab.
 1. Edit the notebook using the interactive editor. Learn how to [edit Jupyter Notebooks in the interactive editor](https://docs.dea.ga.gov.au/notebooks/Beginners_guide/01_Jupyter_notebooks/).
 1. Once your edits are complete, re-run the entire notebook by clicking `Kernel > Restart Kernel and Run All Cells`.
-1. Switch back to the **Terminal** tab then "commit" and "push" the changes to your branch up to the Github website. But first, you will need to configure a git email and name.
+1. Switch back to the **Terminal** tab then "commit" and "push" the changes to your branch up to the Github website:
 
     ```bash
-    git config --global user.email "you@example.com"  # Change this to your email
-    git config --global user.name "Your Name"  # Change this to your name
-
     git status
     git add --all
     git commit -m "Edited the notebook: Analyse multiple polygons"  # Change this to a short but descriptive commit message
