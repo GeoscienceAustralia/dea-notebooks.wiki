@@ -46,24 +46,23 @@ To do this inside the DEA Sandbox:
     ```bash
     git clone --depth 1 --branch develop https://github.com/GeoscienceAustralia/dea-notebooks.git dev
     ```
+5. Configure a git email and name (email should match the email you used to sign up to Github):
 
-5. Then, navigate into this folder as follows:
+    ```bash
+    git config --global user.email "you@example.com"  # Change this to your email
+    git config --global user.name "Your Name"  # Change this to your name
+    ```
+
+6. Then, navigate into this folder as follows:
 
     ```bash
     cd dev
     ```
 
-6. Create a new branch with a name of your choice (replace 'your-branch' with a relevant branch name to you).
+7. Create a new branch with a name of your choice (replace 'your-branch' with a relevant branch name to you).
 
     ```bash
     git checkout -b your-branch develop
-    ```
-
-7. Configure a git email and name (email should match the email you used to sign up to Github):
-
-    ```bash
-    git config --global user.email "you@example.com"  # Change this to your email
-    git config --global user.name "Your Name"  # Change this to your name
     ```
 
 You will now have a persistent version of `dea-notebooks` where your changes will not be overwritten by automatic updates. When you are ready, changes you make to this branch can be sumbitted back to `dea-notebooks` as a "pull request".
