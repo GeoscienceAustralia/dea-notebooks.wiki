@@ -16,21 +16,25 @@ This guide will show you the recommended way for editing a DEA Notebook and cont
 
     ![The Launcher application in the Sandbox. The notebooks are listed in the sidebar.](./images/sandbox-launcher.png)
 
+1. If you haven't already, complete the [**Getting started with Git**](https://github.com/GeoscienceAustralia/dea-notebooks/wiki/Getting-started-with-Git/) guide to clone the `dea-notebooks` repository into a new folder called `dev`.
+
 1. Click the blue "**+**" (New Launcher) button in the top-left corner to open the **Launcher** then click to open the **Terminal**. This is a Linux terminal for your Sandbox environment.
-1. Navigate to the home directory then clone the 'dea-notebooks' repository's `develop` branch into a new folder called `dev`. Then, enter the new `dev` folder.
+1. Navigate to the home directory then enter your `dev` folder.
 
     ```bash
     cd ~
-
-    git clone --depth 1 --branch develop https://github.com/GeoscienceAustralia/dea-notebooks.git dev
-
     cd dev
+    ```
+1. Check what branch you are on and whether you have any unsaved ("unstaged" or "uncommitted") changes:
+
+    ```bash
+    git status
     ```
 
 1. Create a new git branch with a name of your choice.
 
     ```bash
-    git checkout -b your-branch  # Change this to a relevant branch name
+    git checkout -b your-branch develop  # Change this to a relevant branch name
     ```
 
 1. In the sidebar of the sandbox, click to open your **dev** folder, then open any notebook. For example, click **How_to_guides** then double-click **Analyse_multiple_polygons.ipynb** to open it in a new tab.
