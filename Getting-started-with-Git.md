@@ -45,7 +45,7 @@ To do this inside the DEA Sandbox:
     git clone --depth 1 --branch develop https://github.com/GeoscienceAustralia/dea-notebooks.git dev
     ```
 
-5. Then, change into this folder as follows:
+5. Then, navigate into this folder as follows:
 
     ```bash
     cd dev
@@ -57,7 +57,15 @@ To do this inside the DEA Sandbox:
     git checkout -b your-branch develop
     ```
 
-You will now have a persistent version of `dea-notebooks` where your changes will not be overwritten by automatic updates.
+You will now have a persistent version of `dea-notebooks` where your changes will not be overwritten by automatic updates. When you are ready, changes you make to this branch can be sumbitted back to `dea-notebooks` as a "pull request".
+
 Don't forget to regularly compare to the default notebooks to check for updates and changes.
 You can do this by manually comparing to the top level notebooks in your DEA Sandbox directory or you can explore Git options to do this.
 This Git [cheatsheet](https://training.github.com/downloads/github-git-cheat-sheet/) can help you get started.
+
+## Next steps
+
+Now that you have cloned `dea-notebooks` and set up a new branch, you can follow the guides below to:
+
+* [Edit an existing Notebook](https://github.com/GeoscienceAustralia/dea-notebooks/wiki/Edit-a-DEA-Notebook), or
+* [Create a new Notebook](https://github.com/GeoscienceAustralia/dea-notebooks/wiki/Create-a-DEA-Notebook)
