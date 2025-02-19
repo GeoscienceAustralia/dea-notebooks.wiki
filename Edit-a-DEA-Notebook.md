@@ -31,7 +31,7 @@ This guide will show you the recommended way for editing a DEA Notebook and cont
     git status
     ```
 
-1. If you have not already done so, create a new git branch with a name of your choice. It is most useful if you make this name specific to the edits you are planning to make (e.g. `update_notebook_x`).
+1. If you have not already done so, create a new git branch with a name of your choice. Ideally, choose a short descriptive name that describes your changes (e.g. `update_notebook_x`).
 
     ```bash
     git checkout -b your-branch develop  # Change this to a relevant branch name
