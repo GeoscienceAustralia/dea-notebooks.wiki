@@ -73,7 +73,7 @@ This guide will show you the recommended way for editing an existing DEA Noteboo
     fatal: Authentication failed for 'https://github.com/GeoscienceAustralia/dea-notebooks.git/'
     ```
 
-    If so, [create a personal access token](https://help.github.com/en/github/authenticating-to-github/creating-a-personal-access-token-for-the-command-line) with the **repo** scope. Save the token to a secure location then retry pushing to the repo except when it asks for your password, enter the token instead. For example ...
+    If so, [create a "classic" personal access token](https://help.github.com/en/github/authenticating-to-github/creating-a-personal-access-token-for-the-command-line) with the **repo** scope. Save the token to a secure location (e.g. on your local PC, not on the Sandbox) then retry pushing to the repo except when it asks for your password, enter the token instead. For example ...
 
     ```bash
     git push -u origin your-branch
