@@ -41,10 +41,10 @@ To do this inside the DEA Sandbox:
     cd ~
     ```
 
-4. Clone a copy of `dea-notebook`'s 'develop' branch into a new folder called `dev` by typing the following:
+4. Clone a copy of `dea-notebooks` into a new folder called `dev` by typing the following:
 
     ```bash
-    git clone --depth 1 --branch develop https://github.com/GeoscienceAustralia/dea-notebooks.git dev
+    git clone https://github.com/GeoscienceAustralia/dea-notebooks.git dev
     ```
 5. Configure a git email and name (email should match the email you used to sign up to Github):
 
