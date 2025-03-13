@@ -1,10 +1,13 @@
 # Getting started with Git
 
-If you are accessing `dea-notebooks` via the [DEA Sandbox](https://app.sandbox.dea.ga.gov.au/) or [National Computational Infrastructure](https://knowledge.dea.ga.gov.au/guides/setup/NCI/basics/) and wish to save your work between sessions, you will need to either create a copy of our default resources to work on, or download your work each session. This is required because the default Jupyter notebooks that appear when you log into the DEA Sandbox or NCI environment are regularly overwritten as part of automatic updates. This means any changes you make to these default Jupyter notebooks may be lost.
+If you are accessing `dea-notebooks` via the [DEA Sandbox](https://app.sandbox.dea.ga.gov.au/) or [National Computational Infrastructure](https://knowledge.dea.ga.gov.au/guides/setup/NCI/basics/) and wish to save your work between sessions, you will need to either create a personal copy of our default resources to work on, or download your work each session. This is required because the default Jupyter notebooks that appear when you log into the DEA Sandbox or NCI environment are regularly overwritten as part of automatic updates. This means any changes you make to these default notebooks may be lost.
 
 To create a personal copy of `dea-notebooks`, you will need to get started with Git - a version control system that supports collaboration on code-based projects by intelligently tracking changes in files.
 
 Read more about [GitHub and Git](https://docs.github.com/en/get-started/start-your-journey/about-github-and-git).
+
+> [!TIP]
+> Only default notebooks are overwritten by automatic updates. New or renamed files will not be modified.
 
 ## Sign up for a free GitHub.org account
 
