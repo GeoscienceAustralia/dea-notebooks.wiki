@@ -5,7 +5,7 @@ If you are accessing `dea-notebooks` via the [DEA Sandbox](https://app.sandbox.d
 To create a personal copy of `dea-notebooks`, you will need to get started with Git - a version control system that supports collaboration on code-based projects by intelligently tracking changes in files. Read more about [GitHub and Git here](https://docs.github.com/en/get-started/start-your-journey/about-github-and-git).
 
 > [!TIP]
-> Only default notebooks and files are overwritten by automatic updates. New or renamed files or files located in a new folder will not be modified.
+> Only default notebooks and files will be overwritten by automatic updates. New or renamed files or directories will never be modified.
 
 ## Sign up for a free GitHub.org account
 
