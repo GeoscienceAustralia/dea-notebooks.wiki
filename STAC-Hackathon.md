@@ -119,7 +119,7 @@ Instead of using the sandbox environments, you can also **launch a GitHub CodeSp
 
 > [!WARNING]  
 > When you open a Codespace, the compute time is billed to **your own GitHub account** (using your free monthly allowance or any paid plan you may have).
-> [Free users](https://docs.github.com/en/billing/concepts/product-billing/github-codespaces) get 120 compute hours per month. The compute size set up for this repo is **4 cores, 16GB RAM, 15GB of storage.** On a free account, this means you have 30 free hours of usage per month.
+> [Free users](https://docs.github.com/en/billing/concepts/product-billing/github-codespaces) get 120 compute hours per month. The compute size set up for this repo is **4 cores, 16GB RAM, 15GB of storage.** On a free account, this means you have 30 free hours of usage per month. You can change these settings before launching the codespaces, but keep in mind this will affect the total number of hours you can use for free.
 
 ### Opening Codespaces using VS Code (Desktop)
 If you work within vs code, you can open codespaces within your IDE rather than in a web UI. To do this, you must:
