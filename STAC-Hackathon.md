@@ -55,13 +55,9 @@ The primary goal of the hackathon is to transition [DEA-Notebooks](https://githu
 * [`odc-stac` docs page](https://odc-stac.readthedocs.io/en/latest/)
 * [Introduction to STAC (with the Brazilian DataCube)](https://github.com/brazil-data-cube/code-gallery/blob/master/jupyter/Python/stac/stac-introduction.ipynb)
 
-## ✅ Notebook Conversion Checklist
-* Importing STAC tools: odc.stac.load(), configure_s3_access(), and pystac_client.Client
-* Setup cell/s that:
-   * Creates a STAC client connection (e.g., catalog or stac_client)
-   * Runs configure_s3_access() so the data can be loaded
-* A search cell that 
-   * Uses pystac-client to find data (e.g. by area + date)
-* A load cell that:
-   * Uses odc.stac.load() to turn the search results into an xarray dataset
-
+## ✅ Generalised Notebook Conversion Checklist
+* odc-stac `load()` and `configure_s3_access` imported
+* `pystac_client` `Client` imported
+* environment setup includes `catalog`, `stac_client` and `configure_s3_access()`
+* cell that searched a collection for items with `pystac-client`
+* cell that loads discovered items into an xarray with `odc-stac`
