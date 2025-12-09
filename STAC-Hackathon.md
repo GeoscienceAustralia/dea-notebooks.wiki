@@ -4,21 +4,21 @@ Thanks for joining our two-day hackathon to help improve Digital Earth Australia
 
 ## 🏆 What’s the goal of this hackathon?
 
-The primary goal of the hackathon is to transition [DEA-Notebooks](https://github.com/GeoscienceAustralia/dea-notebooks) to use [odc-stac](https://odc-stac.readthedocs.io/en/latest/). This will be the first full repository refresh of DEA Notebooks since 2019. A more detailed list of hackathon goals is outlined below.
+The primary goal of the hackathon is to transition [DEA-Notebooks](https://github.com/GeoscienceAustralia/dea-notebooks) to use [odc-stac](https://odc-stac.readthedocs.io/en/latest/). This will be the first full repository refresh of DEA-Notebooks since 2019. A more detailed list of hackathon goals is outlined below.
 
-* Convert DEA Notebooks repo to use `odc-stac.load` rather than `datacube.load​`
+* Convert DEA-Notebooks repo to use `odc-stac.load` rather than `datacube.load​`
 * Develop skills and knowledge on `odc-stac` (and STAC more generally) ​
 * Further test, refine, and document alternate access patterns for DEA (e.g. CodeSpaces, Colab)
 * Develop communications and KH articles on the update to DEA-Notebooks
-* Address backlog DEA Notebooks tasks (‘Issues’)
-* Add/ update documentation and guides to the Dea-Notebooks wiki on accessing DEA data via Sandbox, GitHub Codespaces, Google Colab and local environments
+* Address backlog DEA-Notebooks tasks (‘Issues’)
+* Add/ update documentation and guides to the Dea-Notebooks wiki on accessing DEA data via sandbox, GitHub Codespaces, Google Collab and local environments
 
 ## 🗓️ Hackathon Structure
 **Day 1**
 
 9am 
 * Introduction
-* Assign yourself (or small team) to tasks in the [STAC-hack project board](https://github.com/orgs/GeoscienceAustralia/projects/9/views/1)
+* Assign yourself (or small team) to tasks in the [Hackathon project board](https://github.com/orgs/GeoscienceAustralia/projects/9/views/1)
 * Get started!
 
 **Day 2**
@@ -28,7 +28,7 @@ The primary goal of the hackathon is to transition [DEA-Notebooks](https://githu
 
 3.30pm
 * Showcase of work
-* Discuss next steps and timeline for approval and deployment of updated DEA Notebooks
+* Discuss next steps and timeline for approval and deployment of updated DEA-Notebooks
 * Publication of JOSS paper timeline?
 
 
@@ -101,11 +101,8 @@ The primary goal of the hackathon is to transition [DEA-Notebooks](https://githu
 9. Raise a pull request in the DEA Notebooks repository, setting the "base branch" as `develop_stac`:
 <img width="604" height="93" alt="image" src="https://github.com/user-attachments/assets/8bc45c43-c815-4766-b500-9923f58a026b" />
 
-### Github Codespaces
+### Github CodeSpaces
 
 TBA!
-
-<img width="1259" height="408" alt="image" src="https://github.com/user-attachments/assets/f59a2e73-a7cc-453a-8c5d-7cab387cc9cf" />
-
 
 
