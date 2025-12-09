@@ -17,7 +17,7 @@ The primary goal of the hackathon is to transition [DEA-Notebooks](https://githu
 
 9am 
 * Introduction
-* Assign yourself (or small team) to tasks
+* Assign yourself (or small team) to tasks in the [STAC-hack project board](https://github.com/orgs/GeoscienceAustralia/projects/9/views/1)
 * Get started!
 
 **Day 2**
