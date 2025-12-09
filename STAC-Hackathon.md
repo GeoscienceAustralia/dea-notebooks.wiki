@@ -56,8 +56,11 @@ The primary goal of the hackathon is to transition [DEA-Notebooks](https://githu
 * [Introduction to STAC (with the Brazilian DataCube)](https://github.com/brazil-data-cube/code-gallery/blob/master/jupyter/Python/stac/stac-introduction.ipynb)
 
 ## ✅ Generalised Notebook Conversion Checklist
-* odc-stac `load()` and `configure_s3_access` imported
-* `pystac_client` `Client` imported
-* environment setup includes `catalog`, `stac_client` and `configure_s3_access()`
-* cell that searched a collection for items with `pystac-client`
-* cell that loads discovered items into an xarray with `odc-stac`
+* Notebook updated to follow [updated DEA Notebooks template format](https://github.com/GeoscienceAustralia/dea-notebooks/blob/develop_stac/DEA_notebooks_template.ipynb)
+* For STAC loading:
+    * odc-stac `load()` and `configure_s3_access` imported
+    * `pystac_client` `Client` imported
+    * Environment setup includes `catalog`, `stac_client` and `configure_s3_access()`
+    * Cell that searched a collection for items with `pystac-client`
+    * Cell that loads discovered items into an xarray with `odc-stac`
+* Notebook no longer requires `datacube`
