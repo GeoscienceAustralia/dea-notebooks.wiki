@@ -4,14 +4,14 @@ Thanks for joining our two-day hackathon to help improve Digital Earth Australia
 
 ## 🏆 What’s the goal of this hackathon?
 
-The primary goal of the hackathon is to transition [DEA-Notebooks](https://github.com/GeoscienceAustralia/dea-notebooks) to use [odc-stac](https://odc-stac.readthedocs.io/en/latest/). This will be the first full repository refresh of DEA-Notebooks since 2019. A more detailed list of hackathon goals is outlined below.
+The primary goal of the hackathon is to transition [DEA Notebooks](https://github.com/GeoscienceAustralia/dea-notebooks) to use [odc-stac](https://odc-stac.readthedocs.io/en/latest/). This will be the first full repository refresh of DEA Notebooks since 2019. A more detailed list of hackathon goals is outlined below.
 
-* Convert DEA-Notebooks repo to use `odc-stac.load` rather than `datacube.load​`
+* Convert DEA Notebooks repo to use `odc-stac.load` rather than `datacube.load​`
 * Develop skills and knowledge on `odc-stac` (and STAC more generally) ​
 * Further test, refine, and document alternate access patterns for DEA (e.g. CodeSpaces, Colab)
-* Develop communications and KH articles on the update to DEA-Notebooks
-* Address backlog DEA-Notebooks tasks (‘Issues’)
-* Add/ update documentation and guides to the Dea-Notebooks wiki on accessing DEA data via sandbox, GitHub Codespaces, Google Collab and local environments
+* Develop communications and KH articles on the update to DEA Notebooks
+* Address backlog DEA Notebooks tasks (‘Issues’)
+* Add/update documentation and guides to the DEA Notebooks wiki on accessing DEA data via sandbox, GitHub Codespaces, Google Colab and local environments
 
 ## 🗓️ Hackathon Structure
 **Day 1**
@@ -36,17 +36,18 @@ The primary goal of the hackathon is to transition [DEA-Notebooks](https://githu
 
 ### Planning tools
 * [Hackathon project board](https://github.com/orgs/GeoscienceAustralia/projects/9/views/1): See what needs doing, and what others are working on 
-* [Prioritised notebook list](https://geoscienceau.sharepoint.com/:x:/s/DEA/EW0DRYJkV8VOmcofu0bi5a8BJ_wSC6_-0tpIE752C_9eVQ?wdOrigin=TEAMS-MAGLEV.p2p_ns.rwc&wdExp=TEAMS-TREATMENT&wdhostclicktime=1765242258668&web=1): Shows which notebooks are highest priority for updating 
+* [Prioritised notebook list](https://geoscienceau.sharepoint.com/:x:/s/DEA/EW0DRYJkV8VOmcofu0bi5a8BJ_wSC6_-0tpIE752C_9eVQ?wdOrigin=TEAMS-MAGLEV.p2p_ns.rwc&wdExp=TEAMS-TREATMENT&wdhostclicktime=1765242258668&web=1): Shows which notebooks are highest priority for updating (but feel free to pick any!)
 
 ### Getting set up
-* [Set up instructions](#%EF%B8%8F-dea-sandbox-set-up-instructions): How to get your environment running - see below 
+* [Set up instructions](#%EF%B8%8F-dea-sandbox-set-up-instructions): How to get your environment running - see below
 * [`develop_stac` branch](https://github.com/GeoscienceAustralia/dea-notebooks/tree/develop_stac): The branch we're working in - make sure you're on it!
 * [DEA_notebooks_template](https://github.com/GeoscienceAustralia/dea-notebooks/blob/develop_stac/DEA_notebooks_template.ipynb): The latest notebook layout and style we are standardising on
 
 ### Example notebooks already coverted to STAC and new notebooks template
 * [Introduction to loading data with STAC](https://github.com/GeoscienceAustralia/dea-notebooks/blob/develop_stac/Beginners_guide/04a_Loading_data_STAC.ipynb)
-* [Using "load_ard" to load and cloud mask Landsat and Sentinel-2](https://github.com/GeoscienceAustralia/dea-notebooks/blob/develop_stac/How_to_guides/Using_load_ard.ipynb)
 * [Introduction to DEA Surface Reflectance (Landsat, Collection 3)](https://github.com/GeoscienceAustralia/dea-notebooks/blob/develop_stac/DEA_products/DEA_Landsat_Surface_Reflectance.ipynb)
+* [Using "load_ard" to load and cloud mask Landsat and Sentinel-2](https://github.com/GeoscienceAustralia/dea-notebooks/blob/develop_stac/How_to_guides/Using_load_ard.ipynb)
+* [Generating satellite imagery animations](https://github.com/GeoscienceAustralia/dea-notebooks/blob/develop_stac/Interactive_apps/Generating_satellite_animations.ipynb)
 * [Monitoring coastal erosion along Australia's coastline](https://github.com/GeoscienceAustralia/dea-notebooks/blob/develop_stac/Real_world_examples/Coastal_erosion.ipynb)
 
 ### Other resources
@@ -95,6 +96,9 @@ The primary goal of the hackathon is to transition [DEA-Notebooks](https://githu
     ```
     pip install -e .
     ```
+> [!IMPORTANT]  
+> This step is important to make sure you can access any newly updated functions in DEA Tools.
+
 7. Update your notebook to use STAC and the new DEA Notebooks template
 8. When ready, commit and push your changes:
     ```
