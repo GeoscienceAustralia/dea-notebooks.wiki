@@ -1,0 +1,56 @@
+## 🌏 Welcome to the DEA Notebooks ODC-STAC Hackathon!
+
+Thanks for joining our two-day hackathon to help improve Digital Earth Australia’s (DEA) Notebooks!
+
+## 🏆 What’s the goal of this hackathon?
+
+The primary goal of the hackathon is to transition [DEA-Notebooks](https://github.com/GeoscienceAustralia/dea-notebooks) to use [odc-stac](https://odc-stac.readthedocs.io/en/latest/). This will be the first full repository refresh of DEA-Notebooks since 2019. A more detailed list of hackathon goals is outlined below.
+
+* Convert DEA-Notebooks repo to use `odc-stac.load` rather than `datacube.load​`
+* Develop skills and knowledge on `odc-stac` (and STAC more generally) ​
+* Further test, refine, and document alternate access patterns for DEA (e.g. CodeSpaces, Colab)
+* Develop communications and KH articles on the update to DEA-Notebooks
+* Address backlog DEA-Notebooks tasks (‘Issues’)
+
+## 🗓️ Hackathon Structure
+**Day 1**
+
+9am 
+* Introduction
+* Assign yourself (or small team) to tasks
+* Get started!
+
+**Day 2**
+
+9am 
+* Open discussion on any issues encountered on Day 1
+
+3.30pm
+* Showcase of work
+* Discuss next steps and timeline for approval and deployment of updated DEA-Notebooks
+* Publication of JOSS paper timeline?
+
+
+## 🔧 Helpful Resources
+
+### Planning tools
+* [Hackathon project board](https://github.com/orgs/GeoscienceAustralia/projects/9/views/1): See what needs doing, and what others are working on 
+* [Prioritised notebook list](https://geoscienceau.sharepoint.com/:x:/s/DEA/EW0DRYJkV8VOmcofu0bi5a8BJ_wSC6_-0tpIE752C_9eVQ?wdOrigin=TEAMS-MAGLEV.p2p_ns.rwc&wdExp=TEAMS-TREATMENT&wdhostclicktime=1765242258668&web=1): Shows which notebooks are highest priority for updating 
+
+### Getting set up
+* [Set up instructions](https://github.com/GeoscienceAustralia/dea-notebooks/issues/1141#issuecomment-3604868074): How to get your environment running 
+* [`develop_stac` branch](https://github.com/GeoscienceAustralia/dea-notebooks/tree/develop_stac): The branch we're working in - make sure you're on it!
+* [DEA_notebooks_template](https://github.com/GeoscienceAustralia/dea-notebooks/blob/develop_stac/DEA_notebooks_template.ipynb): The latest notebook layout and style we are standardising on
+
+### Example notebooks already coverted to STAC and new notebooks template
+* [Introduction to loading data with STAC](https://github.com/GeoscienceAustralia/dea-notebooks/blob/develop_stac/Beginners_guide/04a_Loading_data_STAC.ipynb)
+* [Using "load_ard" to load and cloud mask Landsat and Sentinel-2](https://github.com/GeoscienceAustralia/dea-notebooks/blob/develop_stac/How_to_guides/Using_load_ard.ipynb)
+* [Introduction to DEA Surface Reflectance (Landsat, Collection 3)](https://github.com/GeoscienceAustralia/dea-notebooks/blob/develop_stac/DEA_products/DEA_Landsat_Surface_Reflectance.ipynb)
+* [Monitoring coastal erosion along Australia's coastline](https://github.com/GeoscienceAustralia/dea-notebooks/blob/develop_stac/Real_world_examples/Coastal_erosion.ipynb)
+
+### Other resources
+* [Knowledge Hub article on STAC](https://knowledge.dea.ga.gov.au/guides/setup/gis/stac/) 
+* [DEAfrica `odc-stac` conversion repository](https://github.com/digitalearthafrica/deafrica-direct-access)
+* [FrontierSI `odc-stac` example notebooks](https://github.com/frontiersi/eo-insights)
+* [`odc-stac` docs page](https://odc-stac.readthedocs.io/en/latest/)
+* [Introduction to STAC (with the Brazilian DataCube)](https://github.com/brazil-data-cube/code-gallery/blob/master/jupyter/Python/stac/stac-introduction.ipynb)
