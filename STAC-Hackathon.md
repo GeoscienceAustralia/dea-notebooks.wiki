@@ -110,7 +110,7 @@ The primary goal of the hackathon is to transition [DEA Notebooks](https://githu
 
 ### Github CodeSpaces
 
-Instead of using the sandbox environments, you can also **launch a GitHub CodeSpace** cloud instance by clicking the badge below.
+Instead of using the sandbox environments, you can also **launch a GitHub CodeSpace** cloud instance by clicking the badge below. If you are accessing DEA notebooks from outside the Geoscience Australia organisation, you should use this option.
 
 [![Open in GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/GeoscienceAustralia/dea-notebooks/tree/develop_stac)
 
@@ -121,4 +121,16 @@ Instead of using the sandbox environments, you can also **launch a GitHub CodeSp
 > [!WARNING]  
 > When you open a Codespace, the compute time is billed to **your own GitHub account** (using your free monthly allowance or any paid plan you may have).
 > [Free users](https://docs.github.com/en/billing/concepts/product-billing/github-codespaces) get 120 compute hours per month. The compute size set up for this repo is **4 cores, 16GB RAM, 15GB of storage.** On a free account, this means you have 30 free hours of usage per month.
+
+### Opening Codespaces using VS Code (Desktop)
+If you work within vs code, you can open codespaces within your IDE rather than in a web UI. To do this, you must:
+* have vs code installed
+* install the codespaces extension from the vs code extensions tab
+* Set the default editor to VS Code (Desktop) by:
+> * In the upper-right corner of any page on GitHub, click your profile picture, then click **Settings**
+> * In the "Code, planning, and automation" section of the sidebar, click **Codespaces**
+> * Under "Editor preference", select the option you want
+
+
+You can also find instructions for setting up codespaces to open in vs code [here](https://docs.github.com/en/codespaces/developing-in-a-codespace/using-github-codespaces-in-visual-studio-code).
 
