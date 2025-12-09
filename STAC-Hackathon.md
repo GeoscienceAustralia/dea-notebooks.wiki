@@ -54,6 +54,9 @@ The primary goal of the hackathon is to transition [DEA-Notebooks](https://githu
 * [DEAfrica `odc-stac` conversion repository](https://github.com/digitalearthafrica/deafrica-direct-access)
 * [FrontierSI `odc-stac` example notebooks](https://github.com/frontiersi/eo-insights)
 * [`odc-stac` docs page](https://odc-stac.readthedocs.io/en/latest/)
+* [`pystac-client` docs page](https://pystac-client.readthedocs.io/en/stable/)
+* [`pystac` docs page](https://pystac-client.readthedocs.io/en/stable/)
+* [STAC spec](https://stacspec.org/)
 * [Introduction to STAC (with the Brazilian DataCube)](https://github.com/brazil-data-cube/code-gallery/blob/master/jupyter/Python/stac/stac-introduction.ipynb)
 
 ## ✅ Generalised Notebook Conversion Checklist
