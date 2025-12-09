@@ -92,12 +92,12 @@ The primary goal of the hackathon is to transition [DEA Notebooks](https://githu
     ```
     git checkout -b my_new_branch develop_stac
     ```
-6. Install latest version of DEA Tools:
+6. Install latest local version of DEA Tools:
     ```
     pip install -e .
     ```
 > [!IMPORTANT]  
-> This step is important to make sure you can access any newly updated functions in DEA Tools.
+> Installing DEA Tools with `pip install -e .` is important to make sure you can access any functions we update during the hack.
 
 7. Update your notebook to use STAC and the new DEA Notebooks template
 8. When ready, commit and push your changes:
