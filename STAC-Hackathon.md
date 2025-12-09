@@ -125,7 +125,9 @@ Instead of using the sandbox environments, you can also **launch a GitHub CodeSp
 ### Opening Codespaces using VS Code (Desktop)
 If you work within vs code, you can open codespaces within your IDE rather than in a web UI. To do this, you must:
 * have vs code installed
-* install the codespaces extension from the vs code extensions tab
+* install the codespaces extension from the vs code extensions tab: 
+<img width="388" height="143" alt="image" src="https://github.com/user-attachments/assets/177b39c6-4364-48e3-8c75-5b251e7091bd" />
+
 * Set the default editor to VS Code (Desktop) by:
 > * In the upper-right corner of any page on GitHub, click your profile picture, then click **Settings**
 > * In the "Code, planning, and automation" section of the sidebar, click **Codespaces**
