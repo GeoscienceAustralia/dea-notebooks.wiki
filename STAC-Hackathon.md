@@ -54,3 +54,13 @@ The primary goal of the hackathon is to transition [DEA-Notebooks](https://githu
 * [FrontierSI `odc-stac` example notebooks](https://github.com/frontiersi/eo-insights)
 * [`odc-stac` docs page](https://odc-stac.readthedocs.io/en/latest/)
 * [Introduction to STAC (with the Brazilian DataCube)](https://github.com/brazil-data-cube/code-gallery/blob/master/jupyter/Python/stac/stac-introduction.ipynb)
+
+## Checklist 
+* `odc-stac load()` and `configure_s3_access` imported
+* `pystac_client` `Client` imported
+* environment setup includes `catalog`, `stac_client` and `configure_s3_access()`
+* cell that searched a collection for items with `pystac-client`
+* cell that loads discovered items into an `xarray` with `odc-stac`
+
+
+
