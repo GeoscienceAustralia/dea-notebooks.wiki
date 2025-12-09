@@ -89,4 +89,14 @@ The primary goal of the hackathon is to transition [DEA-Notebooks](https://githu
     ```
     pip install -e .
     ```
+7. Update your notebook to use STAC and the new DEA Notebooks template
+8. When ready, commit and push your changes:
+    ```
+    git commit -am 'I made some changes woooo'
+    git push
+    ```
+9. Raise a pull request in the DEA Notebooks repository, setting the "base branch" as `develop_stac`:
+<img width="604" height="93" alt="image" src="https://github.com/user-attachments/assets/8bc45c43-c815-4766-b500-9923f58a026b" />
+
+
 
