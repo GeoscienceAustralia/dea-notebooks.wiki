@@ -55,7 +55,7 @@ The primary goal of the hackathon is to transition [DEA-Notebooks](https://githu
 * [`odc-stac` docs page](https://odc-stac.readthedocs.io/en/latest/)
 * [Introduction to STAC (with the Brazilian DataCube)](https://github.com/brazil-data-cube/code-gallery/blob/master/jupyter/Python/stac/stac-introduction.ipynb)
 
-## Checklist 
+## ✅ Notebook Conversion Checklist
 * `odc-stac load()` and `configure_s3_access` imported
 * `pystac_client` `Client` imported
 * environment setup includes `catalog`, `stac_client` and `configure_s3_access()`
