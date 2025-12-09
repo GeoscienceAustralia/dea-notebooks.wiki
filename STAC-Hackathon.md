@@ -64,3 +64,4 @@ The primary goal of the hackathon is to transition [DEA-Notebooks](https://githu
     * Cell that searched a collection for items with `pystac-client`
     * Cell that loads discovered items into an xarray with `odc-stac`
 * Notebook no longer requires `datacube`
+* Notebook no longer does `sys.path.insert(1, '../Tools/')`
