@@ -32,6 +32,17 @@ The primary goal of the hackathon is to transition [DEA Notebooks](https://githu
 * Publication of JOSS paper timeline?
 
 
+## ✅ Generalised Notebook Conversion Checklist
+* Notebook updated to follow [updated DEA Notebooks template format](https://github.com/GeoscienceAustralia/dea-notebooks/blob/develop_stac/DEA_notebooks_template.ipynb)
+* For STAC loading:
+    * odc-stac `load()` and `configure_s3_access` imported
+    * `pystac_client` `Client` imported
+    * Environment setup includes `catalog`, `stac_client` and `configure_s3_access()`
+    * Cell that searched a collection for items with `pystac-client`
+    * Cell that loads discovered items into an xarray with `odc-stac`
+* Notebook no longer requires `datacube`
+* Notebook no longer does `sys.path.insert(1, '../Tools/')`
+
 ## 🔧 Helpful Resources
 
 ### Planning tools
@@ -59,17 +70,6 @@ The primary goal of the hackathon is to transition [DEA Notebooks](https://githu
 * [`pystac` docs page](https://pystac-client.readthedocs.io/en/stable/)
 * [STAC spec](https://stacspec.org/)
 * [Introduction to STAC (with the Brazilian DataCube)](https://github.com/brazil-data-cube/code-gallery/blob/master/jupyter/Python/stac/stac-introduction.ipynb)
-
-## ✅ Generalised Notebook Conversion Checklist
-* Notebook updated to follow [updated DEA Notebooks template format](https://github.com/GeoscienceAustralia/dea-notebooks/blob/develop_stac/DEA_notebooks_template.ipynb)
-* For STAC loading:
-    * odc-stac `load()` and `configure_s3_access` imported
-    * `pystac_client` `Client` imported
-    * Environment setup includes `catalog`, `stac_client` and `configure_s3_access()`
-    * Cell that searched a collection for items with `pystac-client`
-    * Cell that loads discovered items into an xarray with `odc-stac`
-* Notebook no longer requires `datacube`
-* Notebook no longer does `sys.path.insert(1, '../Tools/')`
 
 ## ⚙️ Set up instructions
 
