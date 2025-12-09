@@ -38,7 +38,7 @@ The primary goal of the hackathon is to transition [DEA-Notebooks](https://githu
 * [Prioritised notebook list](https://geoscienceau.sharepoint.com/:x:/s/DEA/EW0DRYJkV8VOmcofu0bi5a8BJ_wSC6_-0tpIE752C_9eVQ?wdOrigin=TEAMS-MAGLEV.p2p_ns.rwc&wdExp=TEAMS-TREATMENT&wdhostclicktime=1765242258668&web=1): Shows which notebooks are highest priority for updating 
 
 ### Getting set up
-* [Set up instructions](https://github.com/GeoscienceAustralia/dea-notebooks/issues/1141#issuecomment-3604868074): How to get your environment running 
+* [Set up instructions](https://github.com/GeoscienceAustralia/dea-notebooks/issues/1141#issuecomment-3604868074): How to get your environment running - see below 
 * [`develop_stac` branch](https://github.com/GeoscienceAustralia/dea-notebooks/tree/develop_stac): The branch we're working in - make sure you're on it!
 * [DEA_notebooks_template](https://github.com/GeoscienceAustralia/dea-notebooks/blob/develop_stac/DEA_notebooks_template.ipynb): The latest notebook layout and style we are standardising on
 
@@ -65,3 +65,28 @@ The primary goal of the hackathon is to transition [DEA-Notebooks](https://githu
     * Cell that loads discovered items into an xarray with `odc-stac`
 * Notebook no longer requires `datacube`
 * Notebook no longer does `sys.path.insert(1, '../Tools/')`
+
+## ⚙️ DEA Sandbox set up instructions
+
+1. Start up an "unstable" Sandbox server
+2. Navigate to where you have cloned your repo, e.g.:
+    ```
+    cd dev/dea-notebooks
+    ```
+3. Make sure you have the latest copy of the repo:
+    ```
+    git pull
+    ```
+4. Check out `develop_stac` branch:
+    ```
+    git checkout --track origin/develop_stac
+    ```
+5. Create a copy of `develop_stac` to do your work:
+    ```
+    git checkout -b my_new_branch develop_stac
+    ```
+6. Install latest version of DEA Tools:
+    ```
+    pip install -e .
+    ```
+
