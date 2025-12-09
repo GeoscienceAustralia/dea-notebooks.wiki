@@ -11,6 +11,7 @@ The primary goal of the hackathon is to transition [DEA-Notebooks](https://githu
 * Further test, refine, and document alternate access patterns for DEA (e.g. CodeSpaces, Colab)
 * Develop communications and KH articles on the update to DEA-Notebooks
 * Address backlog DEA-Notebooks tasks (‘Issues’)
+* Add/ update documentation and guides to the Dea-Notebooks wiki on accessing DEA data via sandbox, GitHub Codespaces, Google Collab and local environments
 
 ## 🗓️ Hackathon Structure
 **Day 1**
