@@ -38,7 +38,7 @@ The primary goal of the hackathon is to transition [DEA-Notebooks](https://githu
 * [Prioritised notebook list](https://geoscienceau.sharepoint.com/:x:/s/DEA/EW0DRYJkV8VOmcofu0bi5a8BJ_wSC6_-0tpIE752C_9eVQ?wdOrigin=TEAMS-MAGLEV.p2p_ns.rwc&wdExp=TEAMS-TREATMENT&wdhostclicktime=1765242258668&web=1): Shows which notebooks are highest priority for updating 
 
 ### Getting set up
-* [Set up instructions](https://github.com/GeoscienceAustralia/dea-notebooks/issues/1141#issuecomment-3604868074): How to get your environment running - see below 
+* [Set up instructions](#%EF%B8%8F-dea-sandbox-set-up-instructions): How to get your environment running - see below 
 * [`develop_stac` branch](https://github.com/GeoscienceAustralia/dea-notebooks/tree/develop_stac): The branch we're working in - make sure you're on it!
 * [DEA_notebooks_template](https://github.com/GeoscienceAustralia/dea-notebooks/blob/develop_stac/DEA_notebooks_template.ipynb): The latest notebook layout and style we are standardising on
 
