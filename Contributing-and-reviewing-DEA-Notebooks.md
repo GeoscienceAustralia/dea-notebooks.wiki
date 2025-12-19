@@ -65,7 +65,7 @@ notebooks on `develop` in the future.
 
 ## Approving pull requests
 
-Anyone with admin access to the `dea-notebooks` repository can approve
+Anyone with '_maintain_' role access to the `dea-notebooks` repository can approve
 'pull requests'. You can see a list of the 'pull requests' ready for
 review in the [Pull requests tab at the top of the
 repository](https://github.com/GeoscienceAustralia/dea-notebooks/pulls).
